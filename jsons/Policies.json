@@ -452,7 +452,7 @@
 				"uniques": [
 					"Free [Great Admiral] appears",
 					"[Great Admiral] is earned [+50]% faster",
-					"Comment [[Great Admiral] gains [2] movement]" // @see Units.json
+					"Comment [[Great Admiral] gains [+2] movement]" // @see Units.json
 				],
 				"requires": [
 					"Naval Tradition"
