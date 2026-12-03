@@ -320,7 +320,7 @@
 				],
 				"uniques": [
 					// TODO: +2 Gold for trade routes with City-States
-					"[+2 Gold] from each Trade Route <in [in City-State cities] cities>"
+					"[+10]% Gold from Great Merchant trade missions"
 				],
 				"row": 3,
 				"column": 4
