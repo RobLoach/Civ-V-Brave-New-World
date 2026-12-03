@@ -175,7 +175,7 @@
 		"name": "[Caravansary] ability",
 		"uniques": [
 			"[+10]% Gold from Great Merchant trade missions", // TODO: Produce an additional 2 Gold when connecting to another civilization.
-			"[1] Movement", // 50% increase in range?
+			"[+1] Movement", // 50% increase in range?
 			// Influence bonus is not a thing, but it is gameplay balance
 			"Comment [Double influence when conducting a [Trade Route] in City-States]"
 		],
@@ -269,7 +269,7 @@
 	{
 		"name": "Full Moon Striker",
 		"uniques": [
-			"[1] Movement"
+			"[+1] Movement"
 		]
 	},
 
