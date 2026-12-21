@@ -13,5 +13,17 @@
 			{ "text": "Great Works", "link": "Tutorial/Great Works" },
 			{ "text": "Ideology", "link": "Building/Ideology" }
 		]
+    },
+    {
+        "name": "Diplomatic",
+        "victoryScreenHeader": "Be elected World Leader in the United Nations to win!",
+        "milestones": ["Anyone should build [United Nations]", "Win diplomatic vote"],
+        "victoryString": "You have triumphed over your foes through the art of diplomacy! Your cunning and wisdom have earned you great friends - and divided and sown confusion among your enemies! Forever will you be remembered as the leader who brought peace to this weary world!",
+        "defeatString": "You have been defeated. Your civilization has been overwhelmed by its many foes. But your people do not despair, for they know that one day you shall return - and lead them forward to victory!",
+		"civilopediaText": [
+			{ "text": "To win a [Diplomatic] Victory, you must be elected World Leader in the United Nations. The World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
+			{ "text": "World Congress", "link": "Wonder/World Congress" },
+			{ "text": "United Nations", "link": "Wonder/United Nations" }
+		]
     }
 ]

@@ -22,6 +22,14 @@
 		// World Congress: Founded by the first civilization to discover Printing Press after meeting every other major civilization. @see Buildings.json
 		"Gain a free [World Congress] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Printing Press]> <when number of [Known [Major] Civilizations] is equal to [[Remaining [Major] Civilizations] - 1]> <if [World Congress] is not constructed by anybody> <hidden from users>",
 
+		"Gain a free [World Congress] [in capital] <upon turn start> <for [Major] Civilizations> <starting from the [Industrial era]> <if [World Congress] is not constructed by anybody> <hidden from users>",
+
+		// United Nations: The World Congress becomes the United Nations when any civilization reaches the Information era, or half of the civilizations reach the Atomic era. @see Buildings.json
+		"Gain a free [Atomic Era Reached] [in capital] <upon turn start> <for [Major] Civilizations> <starting from the [Atomic era]> <hidden from users>",
+		"Gain a free [Information Era Reached] [in capital] <upon turn start> <for [Major] Civilizations> <starting from the [Information era]> <hidden from users>",
+		"Gain a free [United Nations] [in capital] <upon turn start> <for [Major] Civilizations> <when [Diplomatic] Victory is enabled> <if [World Congress] is constructed> <if [United Nations] is not constructed by anybody> <when number of [[Information Era Reached] Buildings by [Major] Civilizations] is more than [0]> <hidden from users>",
+		"Gain a free [United Nations] [in capital] <upon turn start> <for [Major] Civilizations> <when [Diplomatic] Victory is enabled> <if [World Congress] is constructed> <if [United Nations] is not constructed by anybody> <when number of [[[Atomic Era Reached] Buildings by [Major] Civilizations] * 2] is more than [[Remaining [Major] Civilizations] - 1]> <hidden from users>",
+
 		// World Congress Announcements: Tell every civilization once. @see Events.json
 		"Triggers a [World Congress Founded] event <upon turn start> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <when number of [[World Congress Member] Buildings] is equal to [0]> <hidden from users>",
 		"Triggers a [World Congress: World's Fair Passed] event <upon turn start> <for [Major] Civilizations> <when number of [[[World's Fair Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]> <when number of [[World's Fair Passed] Buildings] is equal to [0]> <hidden from users>",
