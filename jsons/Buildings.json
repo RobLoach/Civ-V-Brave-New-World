@@ -2062,17 +2062,50 @@
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
-			"Comment [Founded in the capital of the first civilization to discover [Printing Press] after meeting every other major civilization]"
+			"Comment [Founded in the capital of the first civilization to discover [Printing Press] after meeting every other major civilization]",
+			"Comment [Founded when any civilization reaches the [Industrial era], if it has not been founded already]",
+			"Comment [Becomes the [United Nations] when any civilization reaches the [Information era], or half of the civilizations reach the [Atomic era]]"
 		],
 		"requiredTech": "Printing Press",
 		"civilopediaText": [
 			{ "text": "The World Congress is founded in the capital of the first civilization to discover Printing Press after meeting every other major civilization." },
 			{ "text": "Printing Press", "link": "Technology/Printing Press" },
+			{ "text": "If no civilization meets these conditions, the World Congress is founded when any civilization reaches the Industrial era." },
 			{ "separator": true },
 			{ "text": "Every [30] turns the World Congress holds a session, and each major civilization votes on the International Projects that have been proposed. A Resolution passes once more than half of the remaining major civilizations have voted for it, and every civilization can then contribute [Production] towards the project." },
 			{ "text": "World's Fair", "link": "Wonder/World's Fair" },
 			{ "text": "International Games", "link": "Wonder/International Games" },
-			{ "text": "International Space Station Project", "link": "Wonder/International Space Station Project" }
+			{ "text": "International Space Station Project", "link": "Wonder/International Space Station Project" },
+			{ "separator": true },
+			{ "text": "The World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
+			{ "text": "United Nations", "link": "Wonder/United Nations" }
+		]
+	},
+
+	// United Nations: Not a buildable World Wonder in Brave New World. The World Congress becomes the United Nations. @see GlobalUniques.json
+	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)#United_Nations
+	// TODO: World Leader votes every 20 turns. Unciv holds them every 15 turns, scaled by game speed.
+	// TODO: Delegates. In Unciv every civilization and City-State gets 1 vote, City-States vote with their ally, and the United Nations host gets 2.
+	{
+		"name": "United Nations",
+		"buildingType": "Wonder",
+		"isWonder": true, // Fallback for older Unciv versions
+		"uniques": [
+			"Unbuildable",
+			"Triggers voting for the Diplomatic Victory",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Comment [The [World Congress] becomes the United Nations when any civilization reaches the [Information era], or half of the civilizations reach the [Atomic era]]",
+			"Comment [Holds a World Leader vote. Win it to achieve a [Diplomatic] Victory]"
+		],
+		"quote": "'More than ever before in human history, we share a common destiny. We can master it only if we face it together. And that is why we have the United Nations.' - Kofi Annan",
+		"civilopediaText": [
+			{ "text": "In Brave New World, the United Nations is not a World Wonder that can be built. Instead, the World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
+			{ "text": "World Congress", "link": "Wonder/World Congress" },
+			{ "separator": true },
+			{ "text": "From then on, the United Nations regularly holds a World Leader vote. The civilization elected World Leader achieves a Diplomatic Victory." },
+			{ "text": "The host of the United Nations casts [2] votes. City-States vote for their ally." },
+			{ "text": "Diplomatic", "link": "Victory/Diplomatic" }
 		]
 	},
 
@@ -2253,6 +2286,25 @@
 	},
 	{
 		"name": "International Space Station Passed", // The civilization has been told the International Space Station Resolution passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	}
+,
+	{
+		"name": "Atomic Era Reached", // The civilization has reached the Atomic era. Counted to form the United Nations
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Information Era Reached", // The civilization has reached the Information era. Counted to form the United Nations
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
