@@ -1276,5 +1276,124 @@
                 "uniques": ["Mark tutorial [Your Great Works are World-Renowned!] complete"]
             }
         ]
-    }
+    },
+
+	// World Congress Sessions. @see GlobalUniques.json
+	{
+		"name": "World Congress: World's Fair",
+		"text": "World Congress\n\nThe World Congress has convened to vote on the [World's Fair].\n\nThinkers and inventors from around the world come together to share their ideas in the extravagant World's Fair. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Vote Yea",
+				"uniques": [
+					"Gain a free [World's Fair Vote] [in capital] <hidden from users>",
+					"Comment [The Resolution passes once more than half of the remaining major civilizations vote for it]",
+					"[+400]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Vote Nay",
+				"uniques": [
+					"Remove [World's Fair Vote] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: International Games",
+		"text": "World Congress\n\nThe World Congress has convened to vote on the [International Games].\n\nAthletes representing Civilizations from around the world gather to compete in feats of strength, skill and grace. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Vote Yea",
+				"uniques": [
+					"Gain a free [International Games Vote] [in capital] <hidden from users>",
+					"Comment [The Resolution passes once more than half of the remaining major civilizations vote for it]",
+					"[+400]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Vote Nay",
+				"uniques": [
+					"Remove [International Games Vote] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: International Space Station",
+		"text": "World Congress\n\nThe World Congress has convened to vote on the [International Space Station Project].\n\nNations of the world join together to build a habitable station in orbit. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Vote Yea",
+				"uniques": [
+					"Gain a free [International Space Station Vote] [in capital] <hidden from users>",
+					"Comment [The Resolution passes once more than half of the remaining major civilizations vote for it]",
+					"[+400]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Vote Nay",
+				"uniques": [
+					"Remove [International Space Station Vote] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+
+	// World Congress Announcements. @see GlobalUniques.json
+	{
+		"name": "World Congress Founded",
+		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns it will hold a session, and each civilization will vote on the International Projects that have been proposed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [World Congress Member] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World's Fair Passed",
+		"text": "World Congress\n\nThe World Congress has passed the Resolution for the [World's Fair]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [World's Fair Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: International Games Passed",
+		"text": "World Congress\n\nThe World Congress has passed the Resolution for the [International Games]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [International Games Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: International Space Station Passed",
+		"text": "World Congress\n\nThe World Congress has passed the Resolution for the [International Space Station Project]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [International Space Station Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	}
 ]

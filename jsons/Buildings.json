@@ -2048,5 +2048,216 @@
 			"Will not be displayed in Civilopedia",
 			"Moves to new capital when capital changes <hidden from users>"
 		]
+	},
+
+	// World Congress
+	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)
+	// Founded by the first civilization to discover Printing Press after meeting every other major civilization. @see GlobalUniques.json
+	// TODO: Delegates, City-State votes, host bonuses and the other Resolutions. https://github.com/RobLoach/Civ-V-Brave-New-World/issues/23
+	{
+		"name": "World Congress",
+		"buildingType": "Wonder",
+		"isWonder": true, // Fallback for older Unciv versions
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Comment [Founded in the capital of the first civilization to discover [Printing Press] after meeting every other major civilization]"
+		],
+		"requiredTech": "Printing Press",
+		"civilopediaText": [
+			{ "text": "The World Congress is founded in the capital of the first civilization to discover Printing Press after meeting every other major civilization." },
+			{ "text": "Printing Press", "link": "Technology/Printing Press" },
+			{ "separator": true },
+			{ "text": "Every [30] turns the World Congress holds a session, and each major civilization votes on the International Projects that have been proposed. A Resolution passes once more than half of the remaining major civilizations have voted for it, and every civilization can then contribute [Production] towards the project." },
+			{ "text": "World's Fair", "link": "Wonder/World's Fair" },
+			{ "text": "International Games", "link": "Wonder/International Games" },
+			{ "text": "International Space Station Project", "link": "Wonder/International Space Station Project" }
+		]
+	},
+
+	// International Projects
+	// https://civilization.fandom.com/wiki/International_Project_(Civ5)
+	// The cost is per major civilization: [cost] * major civilizations * game speed.
+	// Bronze: Half of a civilization's share. Silver: A full share. Gold: The highest contributor.
+	{
+		"name": "World's Fair",
+		"cost": 350,
+		"buildingType": "International Project",
+		"isWonder": true, // Fallback for older Unciv versions
+		"uniques": [
+			"Only available <when number of [[[World's Fair Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]>",
+			"Comment [Requires a World Congress Resolution]",
+			// Gold: Hosted Fair
+			"[+100]% [Culture] <for [20] turns> <if our contribution is the highest>",
+			// Silver: Groundbreaking Invention
+			"Free Social Policy <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
+			// Bronze: Exhibitor
+			"Instantly gain [500] [Golden Age points] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%>"
+		],
+		"quote": "'Thinkers and inventors from around the world have come together to share their ideas in the extravagant World's Fair.'",
+		"civilopediaText": [
+			{ "text": "International Project. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed." },
+			{ "text": "Requires a Resolution passed in the World Congress", "link": "Wonder/World Congress" },
+			{ "separator": true },
+			{ "text": "Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns", "header": 5 },
+			{ "text": "Groundbreaking Invention (a full share of the cost): Free Social Policy", "header": 5 },
+			{ "text": "Exhibitor (half a share of the cost): [500] [Golden Age points]", "header": 5 }
+		]
+	},
+	{
+		"name": "International Games",
+		"cost": 720,
+		"buildingType": "International Project",
+		"isWonder": true, // Fallback for older Unciv versions
+		"uniques": [
+			"Only available <when number of [[[International Games Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]>",
+			"Comment [Requires a World Congress Resolution]",
+			// Gold: Hosted Games
+			"[+100]% [Tourism] resource production <for [20] turns> <if our contribution is the highest>",
+			"Free Social Policy <if our contribution is the highest>",
+			// Silver: Won Medals
+			"[+3 Happiness] <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
+			// TODO: Silver also gives a one-time +30 Influence with all City-States. Unciv has no unique for this.
+			// Bronze: Parade of Nations
+			"[+3 Happiness] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%>"
+		],
+		"quote": "'Athletes representing Civilizations from around the world have gathered to compete in feats of strength, skill and grace. As the world watches, Civilizations rise to glory with each medal earned in the International Games.'",
+		"civilopediaText": [
+			{ "text": "International Project. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed." },
+			{ "text": "Requires a Resolution passed in the World Congress", "link": "Wonder/World Congress" },
+			{ "text": "Requires a civilization to discover Radio", "link": "Technology/Radio" },
+			{ "separator": true },
+			{ "text": "Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, Free Social Policy", "header": 5 },
+			{ "text": "Won Medals (a full share of the cost): [+3 Happiness]", "header": 5 },
+			{ "text": "Parade of Nations (half a share of the cost): [+3 Happiness]", "header": 5 }
+		]
+	},
+	{
+		"name": "International Space Station Project",
+		"cost": 850,
+		"buildingType": "International Project",
+		"isWonder": true, // Fallback for older Unciv versions
+		"uniques": [
+			"Only available <when number of [[[International Space Station Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]>",
+			"Comment [Requires a World Congress Resolution]",
+			// Gold: Mission Control
+			"Gain a free [International Space Station] [in capital] <if our contribution is the highest>",
+			// Silver: Crew on Board
+			"Free [Great Scientist] appears <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
+			// Bronze: Constructed Parts
+			"Gain [1500] [Science] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%>" // TODO: Civ V gives a one-time boost like a Research Agreement
+		],
+		"quote": "'The International Space Station has been completed and launched into outer space, marking a new frontier in the achievement of mankind.'",
+		"civilopediaText": [
+			{ "text": "International Project. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed." },
+			{ "text": "Requires a Resolution passed in the World Congress", "link": "Wonder/World Congress" },
+			{ "text": "Requires a civilization to discover Satellites", "link": "Technology/Satellites" },
+			{ "separator": true },
+			{ "text": "Mission Control (highest contributor): The International Space Station appears in the capital", "link": "Wonder/International Space Station", "header": 5 },
+			{ "text": "Crew on Board (a full share of the cost): Free [Great Scientist]", "header": 5 },
+			{ "text": "Constructed Parts (half a share of the cost): [1500] [Science]", "header": 5 }
+		]
+	},
+	{
+		"name": "International Space Station",
+		"buildingType": "Wonder",
+		"isWonder": true, // Fallback for older Unciv versions
+		"uniques": [
+			"Unbuildable",
+			"Comment [Granted to the highest contributor of the [International Space Station Project]]",
+			"[+1 Production] from every [Scientist]",
+			"[+1 Science] from every [Engineer]"
+			// TODO: Great Scientists provide 33% more Science when used to discover new technology
+		],
+		"requiredTech": "Satellites",
+		"quote": "'Building one Space Station for everyone was and is insane; we should have built a dozen.' - Larry Niven"
+	},
+
+	// World Congress Markers. @see GlobalUniques.json and Events.json
+	{
+		"name": "International Games Proposal", // A civilization has discovered Radio
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "International Space Station Proposal", // A civilization has discovered Satellites
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "World's Fair Vote", // The civilization voted for the World's Fair
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "International Games Vote", // The civilization voted for the International Games
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "International Space Station Vote", // The civilization voted for the International Space Station
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	}
+,
+	{
+		"name": "World Congress Member", // The civilization has been told the World Congress was founded
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "World's Fair Passed", // The civilization has been told the World's Fair Resolution passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "International Games Passed", // The civilization has been told the International Games Resolution passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "International Space Station Passed", // The civilization has been told the International Space Station Resolution passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
 	}
 ]

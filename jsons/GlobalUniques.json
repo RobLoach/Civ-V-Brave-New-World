@@ -17,7 +17,25 @@
 		"Enables [Great Admiral] units to enter ocean tiles <hidden from users>",
 
 		// Cultural Victory condition. @see VictoryTypes.json
-		"Provides [1] [Accumulated Culture] <for every [[Culture] Per Turn]>"
+		"Provides [1] [Accumulated Culture] <for every [[Culture] Per Turn]>",
+
+		// World Congress: Founded by the first civilization to discover Printing Press after meeting every other major civilization. @see Buildings.json
+		"Gain a free [World Congress] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Printing Press]> <when number of [Known [Major] Civilizations] is equal to [[Remaining [Major] Civilizations] - 1]> <if [World Congress] is not constructed by anybody> <hidden from users>",
+
+		// World Congress Announcements: Tell every civilization once. @see Events.json
+		"Triggers a [World Congress Founded] event <upon turn start> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <when number of [[World Congress Member] Buildings] is equal to [0]> <hidden from users>",
+		"Triggers a [World Congress: World's Fair Passed] event <upon turn start> <for [Major] Civilizations> <when number of [[[World's Fair Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]> <when number of [[World's Fair Passed] Buildings] is equal to [0]> <hidden from users>",
+		"Triggers a [World Congress: International Games Passed] event <upon turn start> <for [Major] Civilizations> <when number of [[[International Games Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]> <when number of [[International Games Passed] Buildings] is equal to [0]> <hidden from users>",
+		"Triggers a [World Congress: International Space Station Passed] event <upon turn start> <for [Major] Civilizations> <when number of [[[International Space Station Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]> <when number of [[International Space Station Passed] Buildings] is equal to [0]> <hidden from users>",
+
+		// World Congress Proposals: Available once any civilization discovers the technology
+		"Gain a free [International Games Proposal] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Radio]> <if [World Congress] is constructed by anybody> <if [International Games Proposal] is not constructed by anybody> <hidden from users>",
+		"Gain a free [International Space Station Proposal] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Satellites]> <if [World Congress] is constructed by anybody> <if [International Space Station Proposal] is not constructed by anybody> <hidden from users>",
+
+		// World Congress Sessions: Every major civilization votes on each proposed Resolution until it passes. @see Events.json
+		"Triggers a [World Congress: World's Fair] event <upon turn start> <every [30] turns> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <when number of [[[World's Fair Vote] Buildings by [Major] Civilizations] * 2] is less than [[Remaining [Major] Civilizations] + 1]> <hidden from users>",
+		"Triggers a [World Congress: International Games] event <upon turn start> <every [30] turns> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <if [International Games Proposal] is constructed by anybody> <when number of [[[International Games Vote] Buildings by [Major] Civilizations] * 2] is less than [[Remaining [Major] Civilizations] + 1]> <hidden from users>",
+		"Triggers a [World Congress: International Space Station] event <upon turn start> <every [30] turns> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <if [International Space Station Proposal] is constructed by anybody> <when number of [[[International Space Station Vote] Buildings by [Major] Civilizations] * 2] is less than [[Remaining [Major] Civilizations] + 1]> <hidden from users>"
 	],
 	"unitUniques": [
 		"May Paradrop to [{Airport} {Friendly}] tiles up to [200] tiles away <for [Land] units> <within [1] tiles of a [{Friendly} {Airport}]>" // @see Buildings.json Airport
