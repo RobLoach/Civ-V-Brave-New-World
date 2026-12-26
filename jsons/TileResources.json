@@ -76,6 +76,7 @@
 		"name": "Nutmeg",
 		"gold": 2,
 		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow"], // Required for "Add [resource] to this tile"
 		"uniques": [
 			"Doesn't generate naturally",
 			"Excluded from map editor"
@@ -96,6 +97,7 @@
 		"name": "Cloves",
 		"gold": 2,
 		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow"], // Required for "Add [resource] to this tile"
 		"uniques": [
 			"Doesn't generate naturally",
 			"Excluded from map editor"
@@ -116,6 +118,7 @@
 		"name": "Pepper",
 		"gold": 2,
 		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow"], // Required for "Add [resource] to this tile"
 		"uniques": [
 			"Doesn't generate naturally",
 			"Excluded from map editor"

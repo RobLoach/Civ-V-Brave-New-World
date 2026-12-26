@@ -196,6 +196,10 @@
 		"innerColor": [167,52,31],
 		"uniqueName": "Spice Islanders",
 		"uniques": [
+			// Each spice is added once, in order, by checking which are already on the map
+			"Add [Cloves] to this tile <upon founding a city> <on foreign continents> <when number of [[Cloves] Tiles] is less than [1]> <hidden from users>",
+			"Add [Nutmeg] to this tile <upon founding a city> <on foreign continents> <when number of [[Cloves] Tiles] is more than [0]> <when number of [[Nutmeg] Tiles] is less than [1]> <hidden from users>",
+			"Add [Pepper] to this tile <upon founding a city> <on foreign continents> <when number of [[Nutmeg] Tiles] is more than [0]> <when number of [[Pepper] Tiles] is less than [1]> <hidden from users>",
 			"Preferred Ideology: Freedom"
 		],
 		"uniqueText": "The first 3 cities founded on continents other than where Indonesia started each provide 2 copies of [Cloves], [Pepper], or [Nutmeg].",
