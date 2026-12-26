@@ -67,7 +67,8 @@
         "gold": 0, // BNW
 		"movementCost": 1,
 		"RGB": [70, 138, 216],
-		"uniques": ["[+2] to Fertility for Map Generation",
+		"uniques": ["Coastal Water",
+            "[+2] to Fertility for Map Generation",
             "Considered [Desirable] when determining start locations <on water maps>",
             "Every [60] tiles with this terrain will receive a major deposit of a strategic resource."]
 	},
