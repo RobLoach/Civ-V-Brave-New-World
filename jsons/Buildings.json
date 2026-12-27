@@ -2063,21 +2063,25 @@
 			"Only available <if [World's Fair Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
 			"[+400]% weight to this choice for AI decisions",
-			// Gold: Hosted Fair
-			"[+100]% [Culture] <for [20] turns> <if our contribution is the highest>",
+			// Gold: Hosted Fair. Unciv only takes a fixed number of turns, so there is one line per game speed
+			"Comment [[+100]% [Culture] for [20] turns, adjusted by game speed, for the highest contributor]",
+			"[+100]% [Culture] <for [13] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is less than [100]> <hidden from users>", // Quick
+			"[+100]% [Culture] <for [20] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is equal to [100]> <hidden from users>", // Standard
+			"[+100]% [Culture] <for [30] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]> <hidden from users>", // Epic
+			"[+100]% [Culture] <for [60] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is more than [299]> <hidden from users>", // Marathon
 			// Silver: Groundbreaking Invention
 			"Free Social Policy <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
 			// Bronze: Exhibitor
-			"Instantly gain [500] [Golden Age points] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%>"
+			"Instantly gain [500] [Golden Age points] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%> <(modified by game speed)>"
 		],
 		"quote": "'Thinkers and inventors from around the world have come together to share their ideas in the extravagant World's Fair.'",
 		"civilopediaText": [
 			{ "text": "International Project. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed." },
 			{ "text": "Requires a Resolution passed in the World Congress", "link": "Wonder/World Congress" },
 			{ "separator": true },
-			{ "text": "Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns", "header": 5 },
+			{ "text": "Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed", "header": 5 },
 			{ "text": "Groundbreaking Invention (a full share of the cost): Free Social Policy", "header": 5 },
-			{ "text": "Exhibitor (half a share of the cost): [500] [Golden Age points]", "header": 5 }
+			{ "text": "Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed", "header": 5 }
 		]
 	},
 	{
@@ -2089,8 +2093,12 @@
 			"Only available <if [International Games Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
 			"[+400]% weight to this choice for AI decisions",
-			// Gold: Hosted Games
-			"[+100]% [Tourism] resource production <for [20] turns> <if our contribution is the highest>",
+			// Gold: Hosted Games. Unciv only takes a fixed number of turns, so there is one line per game speed
+			"Comment [[+100]% [Tourism] for [20] turns, adjusted by game speed, for the highest contributor]",
+			"[+100]% [Tourism] resource production <for [13] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is less than [100]> <hidden from users>", // Quick
+			"[+100]% [Tourism] resource production <for [20] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is equal to [100]> <hidden from users>", // Standard
+			"[+100]% [Tourism] resource production <for [30] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]> <hidden from users>", // Epic
+			"[+100]% [Tourism] resource production <for [60] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is more than [299]> <hidden from users>", // Marathon
 			"Free Social Policy <if our contribution is the highest>",
 			// Silver: Won Medals
 			"Gain a free [Won Medals] [in capital] <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
@@ -2104,7 +2112,7 @@
 			{ "text": "Requires a Resolution passed in the World Congress", "link": "Wonder/World Congress" },
 			{ "text": "Requires a civilization to discover Radio", "link": "Technology/Radio" },
 			{ "separator": true },
-			{ "text": "Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, Free Social Policy", "header": 5 },
+			{ "text": "Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy", "header": 5 },
 			{ "text": "Won Medals (a full share of the cost): [+3 Happiness]", "header": 5 },
 			{ "text": "Parade of Nations (half a share of the cost): [+3 Happiness]", "header": 5 }
 		]
@@ -2123,7 +2131,7 @@
 			// Silver: Crew on Board
 			"Free [Great Scientist] appears <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
 			// Bronze: Constructed Parts
-			"Gain [1500] [Science] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%>" // TODO: Civ V gives a one-time boost like a Research Agreement
+			"Gain [1500] [Science] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%> <(modified by game speed)>" // TODO: Civ V gives a one-time boost like a Research Agreement
 		],
 		"quote": "'The International Space Station has been completed and launched into outer space, marking a new frontier in the achievement of mankind.'",
 		"civilopediaText": [
@@ -2133,7 +2141,7 @@
 			{ "separator": true },
 			{ "text": "Mission Control (highest contributor): The International Space Station appears in the capital", "link": "Wonder/International Space Station", "header": 5 },
 			{ "text": "Crew on Board (a full share of the cost): Free [Great Scientist]", "header": 5 },
-			{ "text": "Constructed Parts (half a share of the cost): [1500] [Science]", "header": 5 }
+			{ "text": "Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed", "header": 5 }
 		]
 	},
 	{
