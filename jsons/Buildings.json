@@ -2007,10 +2007,7 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Comment [Founded in the capital of the first civilization to discover [Printing Press] after meeting every other major civilization]",
-			"Comment [Founded when any civilization reaches the [Industrial era], if it has not been founded already]",
-			"Comment [Becomes the [United Nations] when any civilization reaches the [Information era], or half of the civilizations reach the [Atomic era]]"
+			"Moves to new capital when capital changes <hidden from users>"
 		],
 		"requiredTech": "Printing Press",
 		"civilopediaText": [
@@ -2018,7 +2015,7 @@
 			{ "text": "Printing Press", "link": "Technology/Printing Press" },
 			{ "text": "If no civilization meets these conditions, the World Congress is founded when any civilization reaches the Industrial era." },
 			{ "separator": true },
-			{ "text": "Every [30] turns the World Congress holds a session, and each major civilization votes on the International Projects that have been proposed. A Resolution passes once more than half of the remaining major civilizations have voted for it, and every civilization can then contribute [Production] towards the project." },
+			{ "text": "Every [30] turns, adjusted by game speed, the World Congress holds a session, and each major civilization votes on the International Projects that have been proposed. A Resolution passes once more than half of the remaining major civilizations have voted for it, and every civilization can then contribute [Production] towards the project." },
 			{ "text": "World's Fair", "link": "Wonder/World's Fair" },
 			{ "text": "International Games", "link": "Wonder/International Games" },
 			{ "text": "International Space Station Project", "link": "Wonder/International Space Station Project" },
@@ -2040,9 +2037,7 @@
 			"Unbuildable",
 			"Triggers voting for the Diplomatic Victory",
 			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Comment [The [World Congress] becomes the United Nations when any civilization reaches the [Information era], or half of the civilizations reach the [Atomic era]]",
-			"Comment [Holds a World Leader vote. Win it to achieve a [Diplomatic] Victory]"
+			"Moves to new capital when capital changes <hidden from users>"
 		],
 		"quote": "'More than ever before in human history, we share a common destiny. We can master it only if we face it together. And that is why we have the United Nations.' - Kofi Annan",
 		"civilopediaText": [
@@ -2065,8 +2060,9 @@
 		"buildingType": "International Project",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
-			"Only available <when number of [[[World's Fair Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]>",
+			"Only available <if [World's Fair Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
+			"[+400]% weight to this choice for AI decisions",
 			// Gold: Hosted Fair
 			"[+100]% [Culture] <for [20] turns> <if our contribution is the highest>",
 			// Silver: Groundbreaking Invention
@@ -2090,16 +2086,17 @@
 		"buildingType": "International Project",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
-			"Only available <when number of [[[International Games Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]>",
+			"Only available <if [International Games Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
+			"[+400]% weight to this choice for AI decisions",
 			// Gold: Hosted Games
 			"[+100]% [Tourism] resource production <for [20] turns> <if our contribution is the highest>",
 			"Free Social Policy <if our contribution is the highest>",
 			// Silver: Won Medals
-			"[+3 Happiness] <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
+			"Gain a free [Won Medals] [in capital] <if contribution is above [[100] / [Remaining [Major] Civilizations]]%>",
 			// TODO: Silver also gives a one-time +30 Influence with all City-States. Unciv has no unique for this.
 			// Bronze: Parade of Nations
-			"[+3 Happiness] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%>"
+			"Gain a free [Parade of Nations] [in capital] <if contribution is above [[50] / [Remaining [Major] Civilizations]]%>"
 		],
 		"quote": "'Athletes representing Civilizations from around the world have gathered to compete in feats of strength, skill and grace. As the world watches, Civilizations rise to glory with each medal earned in the International Games.'",
 		"civilopediaText": [
@@ -2118,8 +2115,9 @@
 		"buildingType": "International Project",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
-			"Only available <when number of [[[International Space Station Vote] Buildings by [Major] Civilizations] * 2] is more than [Remaining [Major] Civilizations]>",
+			"Only available <if [International Space Station Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
+			"[+400]% weight to this choice for AI decisions",
 			// Gold: Mission Control
 			"Gain a free [International Space Station] [in capital] <if our contribution is the highest>",
 			// Silver: Crew on Board
@@ -2144,6 +2142,8 @@
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>", // Otherwise lost when the capital is captured
 			"Comment [Granted to the highest contributor of the [International Space Station Project]]",
 			"[+1 Production] from every [Scientist]",
 			"[+1 Science] from every [Engineer]"
@@ -2201,8 +2201,7 @@
 			"Will not be displayed in Civilopedia",
 			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
 		]
-	}
-,
+	},
 	{
 		"name": "World Congress Member", // The civilization has been told the World Congress was founded
 		"uniques": [
@@ -2238,8 +2237,7 @@
 			"Moves to new capital when capital changes <hidden from users>",
 			"Will not be displayed in Civilopedia"
 		]
-	}
-,
+	},
 	{
 		"name": "Atomic Era Reached", // The civilization has reached the Atomic era. Counted to form the United Nations
 		"uniques": [
@@ -2251,6 +2249,28 @@
 	},
 	{
 		"name": "Information Era Reached", // The civilization has reached the Information era. Counted to form the United Nations
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+
+	// International Games Rewards. Buildings, so that the Happiness stays when the number of civilizations changes
+	{
+		"name": "Won Medals", // Silver
+		"happiness": 3,
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Parade of Nations", // Bronze
+		"happiness": 3,
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
