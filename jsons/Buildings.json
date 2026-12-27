@@ -2021,7 +2021,9 @@
 			{ "text": "International Space Station Project", "link": "Wonder/International Space Station Project" },
 			{ "separator": true },
 			{ "text": "The World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
-			{ "text": "United Nations", "link": "Wonder/United Nations" }
+			{ "text": "United Nations", "link": "Wonder/United Nations" },
+			{ "separator": true },
+			{ "text": "At the start of the game, the first human player chooses whether to play with the World Congress. Without it, the United Nations is founded by the first civilization to meet the conditions above." }
 		]
 	},
 
@@ -2062,7 +2064,8 @@
 		"uniques": [
 			"Only available <if [World's Fair Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
-			"[+400]% weight to this choice for AI decisions",
+			"[+400]% weight to this choice for AI decisions <when not at war>",
+			"New [Land] units start with [75] XP [in foreign cities] <hidden from users>", // Has no effect. Unciv's AI doesn't value contribution rewards, so this gives it a reason to contribute
 			// Gold: Hosted Fair. Unciv only takes a fixed number of turns, so there is one line per game speed
 			"Comment [[+100]% [Culture] for [20] turns, adjusted by game speed, for the highest contributor]",
 			"[+100]% [Culture] <for [13] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is less than [100]> <hidden from users>", // Quick
@@ -2092,7 +2095,8 @@
 		"uniques": [
 			"Only available <if [International Games Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
-			"[+400]% weight to this choice for AI decisions",
+			"[+400]% weight to this choice for AI decisions <when not at war>",
+			"New [Land] units start with [75] XP [in foreign cities] <hidden from users>", // Has no effect. Unciv's AI doesn't value contribution rewards, so this gives it a reason to contribute
 			// Gold: Hosted Games. Unciv only takes a fixed number of turns, so there is one line per game speed
 			"Comment [[+100]% [Tourism] for [20] turns, adjusted by game speed, for the highest contributor]",
 			"[+100]% [Tourism] resource production <for [13] turns> <if our contribution is the highest> <when number of [Speed modifier for [Production]] is less than [100]> <hidden from users>", // Quick
@@ -2125,7 +2129,8 @@
 		"uniques": [
 			"Only available <if [International Space Station Passed] is constructed by anybody> <hidden from users>",
 			"Comment [Requires a World Congress Resolution]",
-			"[+400]% weight to this choice for AI decisions",
+			"[+400]% weight to this choice for AI decisions <when not at war>",
+			"New [Land] units start with [75] XP [in foreign cities] <hidden from users>", // Has no effect. Unciv's AI doesn't value contribution rewards, so this gives it a reason to contribute
 			// Gold: Mission Control
 			"Gain a free [International Space Station] [in capital] <if our contribution is the highest>",
 			// Silver: Crew on Board
@@ -2162,6 +2167,24 @@
 	},
 
 	// World Congress Markers. @see GlobalUniques.json and Events.json
+	{
+		"name": "World Congress Enabled", // The first human player chose to play with the World Congress
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "World Congress Disabled", // The first human player chose to play without the World Congress
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
 	{
 		"name": "International Games Proposal", // A civilization has discovered Radio
 		"uniques": [

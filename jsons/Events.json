@@ -1278,6 +1278,28 @@
         ]
     },
 
+	// World Congress Option: Asked once, at the start of the game. @see GlobalUniques.json
+	{
+		"name": "World Congress Option",
+		"text": "World Congress\n\nWould you like to play with the World Congress?\n\nCivilizations vote in it on International Projects, and are rewarded for contributing to them. Your choice applies to every civilization, for the whole game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Play with the World Congress",
+				"uniques": [
+					"Gain a free [World Congress Enabled] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Play without the World Congress",
+				"uniques": [
+					"Gain a free [World Congress Disabled] [in capital] <hidden from users>",
+					"Comment [The United Nations can still be founded, for a Diplomatic Victory]"
+				]
+			}
+		]
+	},
+
 	// World Congress Sessions. @see GlobalUniques.json
 	{
 		"name": "World Congress: World's Fair",
