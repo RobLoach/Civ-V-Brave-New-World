@@ -4,6 +4,20 @@ size: 2048, 1024
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
+BuildingIcons/Airport
+  rotate: false
+  xy: 4, 734
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Airport
+  rotate: false
+  xy: 4, 734
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 BuildingIcons/Artists' Guild
   rotate: false
   xy: 4, 410
@@ -163,6 +177,20 @@ BuildingIcons/Caravansary
   xy: 1378, 920
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Cultural Revolution
+  rotate: false
+  xy: 1596, 508
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Cultural Revolution
+  rotate: false
+  xy: 1596, 508
+  size: 50, 50
+  orig: 50, 50
   offset: 0, 0
   index: -1
 BuildingIcons/Ducal Stable
@@ -333,18 +361,39 @@ BuildingIcons/[Uffizi] [Theming Bonus]
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Airport
+ConstructionIcons/Circle
   rotate: false
-  xy: 4, 734
-  size: 100, 100
-  orig: 100, 100
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
   offset: 0, 0
   index: -1
-BuildingIcons/Airport
+ImprovementIcons/Circle
   rotate: false
-  xy: 4, 734
-  size: 100, 100
-  orig: 100, 100
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+OtherIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+ResourceIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+TechIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
   offset: 0, 0
   index: -1
 ImprovementIcons/Archaeological Dig
@@ -445,310 +494,247 @@ NationIcons/Zulu
   orig: 100, 100
   offset: 0, 0
   index: -1
-OtherIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-ConstructionIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-ResourceIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-TechIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
 PolicyBranchIcons/Aesthetics
   rotate: false
-  xy: 1708, 426
+  xy: 1476, 470
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Aesthetics Complete
   rotate: false
-  xy: 1708, 426
+  xy: 1476, 470
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Autocracy
   rotate: false
-  xy: 1824, 436
+  xy: 1650, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Freedom
   rotate: false
-  xy: 1890, 262
+  xy: 1702, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Order
   rotate: false
-  xy: 1375, 95
+  xy: 1992, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Academy of Sciences
   rotate: false
-  xy: 1650, 426
+  xy: 1476, 586
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Arsenal of Democracy
   rotate: false
-  xy: 1780, 494
+  xy: 1534, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Artistic Genius
   rotate: false
-  xy: 1766, 432
+  xy: 1592, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Avant Garde
   rotate: false
-  xy: 1838, 494
+  xy: 1708, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Capitalism
   rotate: false
-  xy: 1882, 436
+  xy: 1766, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Civil Society
   rotate: false
-  xy: 1766, 374
+  xy: 1824, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Clausewitz's Legacy
   rotate: false
-  xy: 1824, 378
+  xy: 1882, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Consulates
   rotate: false
-  xy: 1188, 322
+  xy: 1528, 412
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Covert Action
   rotate: false
-  xy: 1368, 370
+  xy: 1528, 354
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Creative Expression
   rotate: false
-  xy: 1426, 385
+  xy: 1538, 296
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Cult of Personality
   rotate: false
-  xy: 1426, 327
+  xy: 1538, 238
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Cultural Centers
   rotate: false
-  xy: 1368, 312
+  xy: 1538, 180
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Cultural Exchange
   rotate: false
-  xy: 1484, 317
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-PolicyIcons/Cultural Revolution
-  rotate: false
-  xy: 1426, 269
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-BuildingIcons/Cultural Revolution
-  rotate: false
-  xy: 1426, 269
+  xy: 1538, 508
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Dictatorship of the Proletariat
   rotate: false
-  xy: 1484, 259
+  xy: 1654, 508
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Double Agents
   rotate: false
-  xy: 1542, 310
+  xy: 1712, 508
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Economic Union
   rotate: false
-  xy: 1600, 310
+  xy: 1770, 508
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Elite Forces
   rotate: false
-  xy: 1658, 310
+  xy: 1828, 508
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Entrepreneurship
   rotate: false
-  xy: 1716, 310
+  xy: 1886, 508
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Fine Arts
   rotate: false
-  xy: 1774, 258
+  xy: 1586, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Five-Year Plan
   rotate: false
-  xy: 1944, 618
+  xy: 1586, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Flourishing of the Arts
   rotate: false
-  xy: 1882, 320
+  xy: 1644, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Fortified Borders
   rotate: false
-  xy: 1832, 262
+  xy: 1644, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Futurism
   rotate: false
-  xy: 1832, 204
+  xy: 1702, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Gunboat Diplomacy
   rotate: false
-  xy: 1890, 204
+  xy: 1760, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Hero of the People
   rotate: false
-  xy: 1241, 211
+  xy: 1760, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Industrial Espionage
   rotate: false
-  xy: 1259, 95
+  xy: 1818, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Iron Curtain
   rotate: false
-  xy: 1259, 37
+  xy: 1876, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Lightning Warfare
-  rotate: false
-  xy: 652, 488
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Lightning Warfare
-  rotate: false
-  xy: 652, 488
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
 PolicyIcons/Maritime Infrastructure
   rotate: false
-  xy: 1299, 211
+  xy: 1876, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Media Culture
   rotate: false
-  xy: 1317, 153
+  xy: 1934, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Mercenary Army
   rotate: false
-  xy: 1317, 95
+  xy: 1934, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -762,35 +748,35 @@ PolicyIcons/Merchant Confederacy
   index: -1
 PolicyIcons/Mobilization
   rotate: false
-  xy: 1317, 37
+  xy: 1596, 334
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Navigation School
   rotate: false
-  xy: 1415, 211
+  xy: 1596, 218
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/New Deal
   rotate: false
-  xy: 1375, 153
+  xy: 1596, 160
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Party Leadership
   rotate: false
-  xy: 1375, 37
+  xy: 1992, 392
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Patriotic War
   rotate: false
-  xy: 1473, 201
+  xy: 1654, 276
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -804,126 +790,126 @@ PolicyIcons/Religious Tolerance
   index: -1
 PolicyIcons/Resettlement
   rotate: false
-  xy: 1433, 143
+  xy: 1654, 218
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Skyscrapers
   rotate: false
-  xy: 1433, 27
+  xy: 1331, 102
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Socialist Realism
   rotate: false
-  xy: 1491, 85
+  xy: 1992, 334
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Space Procurements
   rotate: false
-  xy: 1491, 27
+  xy: 1712, 276
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Spaceflight Pioneers
   rotate: false
-  xy: 1531, 201
+  xy: 1712, 218
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Their Finest Hour
   rotate: false
-  xy: 1549, 143
+  xy: 1712, 160
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Third Alternative
   rotate: false
-  xy: 1549, 85
+  xy: 1389, 209
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Treasure Fleets
   rotate: false
-  xy: 1549, 27
+  xy: 1389, 151
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Treaty Organization
   rotate: false
-  xy: 1589, 201
+  xy: 1389, 93
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Universal Healthcare (Autocracy)
   rotate: false
-  xy: 1607, 143
+  xy: 1389, 35
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Universal Healthcare (Freedom)
   rotate: false
-  xy: 1607, 143
+  xy: 1389, 35
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Universal Healthcare (Order)
   rotate: false
-  xy: 1607, 143
+  xy: 1389, 35
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Universal Suffrage
   rotate: false
-  xy: 1607, 85
+  xy: 1447, 159
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Urbanization
   rotate: false
-  xy: 1607, 27
+  xy: 1447, 101
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Volunteer Army
   rotate: false
-  xy: 1647, 252
+  xy: 1447, 43
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Wagon Trains
   rotate: false
-  xy: 1705, 252
+  xy: 1505, 122
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Workers' Faculties
   rotate: false
-  xy: 1665, 194
+  xy: 1331, 209
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Young Pioneers
   rotate: false
-  xy: 1665, 136
+  xy: 1563, 102
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -1021,7 +1007,7 @@ ReligionIcons/Protestantism
   index: -1
 ResourceIcons/Accumulated Culture
   rotate: false
-  xy: 1646, 368
+  xy: 1476, 528
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -1048,13 +1034,6 @@ ResourceIcons/Bison
   offset: 0, 0
   index: -1
 ResourceIcons/Cloves
-  rotate: false
-  xy: 112, 626
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Cloves
   rotate: false
   xy: 112, 626
   size: 100, 100
@@ -1229,21 +1208,7 @@ ResourceIcons/Nutmeg
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Nutmeg
-  rotate: false
-  xy: 868, 596
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
 ResourceIcons/Pepper
-  rotate: false
-  xy: 652, 272
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Pepper
   rotate: false
   xy: 652, 272
   size: 100, 100
@@ -1266,21 +1231,21 @@ TechIcons/The Internet
   index: -1
 TileSets/AbsoluteUnits/Units/Archaeologist
   rotate: false
-  xy: 1408, 708
+  xy: 1300, 600
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Archaeologist-1
   rotate: false
-  xy: 1516, 816
+  xy: 1408, 708
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Archaeologist-2
   rotate: false
-  xy: 976, 168
+  xy: 1516, 816
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
@@ -1329,7 +1294,7 @@ TileSets/AbsoluteUnits/Units/Caravan-1
   index: -1
 TileSets/AbsoluteUnits/Units/Caravan-2
   rotate: false
-  xy: 1408, 516
+  xy: 1300, 408
   size: 77, 80
   orig: 77, 80
   offset: 0, 0
@@ -1343,77 +1308,77 @@ TileSets/AbsoluteUnits/Units/Caravan-Modern era
   index: -1
 TileSets/AbsoluteUnits/Units/Caravan-Modern era-1
   rotate: false
-  xy: 1404, 443
+  xy: 1296, 335
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Caravan-Modern era-2
   rotate: false
-  xy: 1493, 531
+  xy: 1385, 423
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Cargo Ship
   rotate: false
-  xy: 1187, 76
+  xy: 780, 11
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Cargo Ship-1
   rotate: false
-  xy: 1300, 428
+  xy: 1601, 688
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Cargo Ship-2
   rotate: false
-  xy: 1296, 364
+  xy: 1673, 688
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Cargo Ship-Modern era
   rotate: false
-  xy: 1084, 276
+  xy: 976, 168
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Comanche Riders
   rotate: false
-  xy: 1493, 453
+  xy: 1385, 345
   size: 77, 70
   orig: 77, 70
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Future Infantry
   rotate: false
-  xy: 1192, 384
+  xy: 1084, 276
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Future Infantry-1
   rotate: false
-  xy: 1300, 492
+  xy: 1192, 384
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Future Infantry-2
   rotate: false
-  xy: 1408, 604
+  xy: 1300, 496
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Great Galleass
   rotate: false
-  xy: 1584, 624
+  xy: 1656, 624
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1462,7 +1427,7 @@ TileSets/AbsoluteUnits/Units/Merchant of Venice
   index: -1
 TileSets/AbsoluteUnits/Units/Nau
   rotate: false
-  xy: 1728, 552
+  xy: 1246, 32
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1483,119 +1448,119 @@ TileSets/AbsoluteUnits/Units/Pracinha
   index: -1
 TileSets/AbsoluteUnits/Units/Siege Tower
   rotate: false
-  xy: 1489, 375
+  xy: 1381, 267
   size: 77, 70
   orig: 77, 70
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Winged Hussar
   rotate: false
-  xy: 1084, 198
+  xy: 1516, 738
   size: 77, 70
   orig: 77, 70
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Antiquity Site
   rotate: false
-  xy: 174, 50
+  xy: 1084, 240
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Antiquity Site-Snow
   rotate: false
-  xy: 1188, 286
+  xy: 1124, 240
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Archaeological Dig
   rotate: false
-  xy: 1665, 98
+  xy: 1538, 470
   size: 32, 30
   orig: 32, 30
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Chateau
   rotate: false
-  xy: 1665, 57
+  xy: 174, 45
   size: 32, 33
   orig: 32, 33
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Feitoria
   rotate: false
-  xy: 1246, 341
+  xy: 1621, 117
   size: 32, 35
   orig: 32, 35
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Grassland+Jungle+Brazilwood Camp
   rotate: false
-  xy: 254, 21
+  xy: 1447, 4
   size: 32, 31
   orig: 32, 31
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Hidden Antiquity Site
   rotate: false
-  xy: 334, 24
+  xy: 174, 9
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Kasbah
   rotate: false
-  xy: 374, 23
+  xy: 1296, 172
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/King Solomon's Mines
   rotate: false
-  xy: 414, 18
+  xy: 1534, 624
   size: 32, 34
   orig: 32, 34
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Lake Victoria
   rotate: false
-  xy: 454, 18
+  xy: 1336, 167
   size: 32, 34
   orig: 32, 34
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mount Kilimanjaro
   rotate: false
-  xy: 534, 18
+  xy: 254, 18
   size: 32, 34
   orig: 32, 34
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Comanche Riders
   rotate: false
-  xy: 174, 14
+  xy: 1332, 299
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Future Infantry
   rotate: false
-  xy: 214, 24
+  xy: 1661, 124
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Hand-Axe
   rotate: false
-  xy: 294, 24
+  xy: 1701, 124
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Merchant of Venice
   rotate: false
-  xy: 494, 24
+  xy: 214, 24
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
@@ -1616,245 +1581,245 @@ TileSets/HexaRealm/Tiles/Archaeological Dig
   index: -1
 TileSets/HexaRealm/Tiles/Bison
   rotate: false
-  xy: 636, 11
+  xy: 1817, 752
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Bison+Camp
   rotate: false
-  xy: 708, 11
+  xy: 1889, 752
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Bison+Camp-Industrial era
   rotate: false
-  xy: 780, 11
+  xy: 1961, 752
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Bison+Camp-Pillaged
   rotate: false
-  xy: 1169, 204
+  xy: 1512, 666
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Chateau
   rotate: false
-  xy: 1588, 752
+  xy: 1817, 688
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Cocoa
   rotate: false
-  xy: 1660, 752
+  xy: 1889, 688
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Cocoa+Plantation
   rotate: false
-  xy: 1732, 752
+  xy: 1961, 688
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Cocoa+Plantation-Pillaged
   rotate: false
-  xy: 1512, 684
+  xy: 1102, 12
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Feitoria
   rotate: false
-  xy: 1512, 608
+  xy: 1188, 304
   size: 64, 68
   orig: 64, 68
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Grassland+Jungle+Brazilwood Camp
   rotate: false
-  xy: 1804, 752
+  xy: 1188, 240
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Grassland+Jungle+Brazilwood Camp-Pillaged
   rotate: false
-  xy: 1876, 752
+  xy: 1584, 624
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Grassland+Jungle+Brazilwood Camp2
   rotate: false
-  xy: 1584, 688
+  xy: 1260, 271
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Hidden Antiquity Site
   rotate: false
-  xy: 1728, 616
+  xy: 1080, 168
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/JungleG+Cocoa
   rotate: false
-  xy: 1800, 688
+  xy: 1115, 104
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/JungleP+Cocoa
   rotate: false
-  xy: 1800, 624
+  xy: 1152, 176
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Kasbah
   rotate: false
-  xy: 1872, 684
+  xy: 1224, 172
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/King Solomon's Mines
   rotate: false
-  xy: 1944, 676
+  xy: 1187, 96
   size: 64, 68
   orig: 64, 68
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Mount Kilimanjaro
   rotate: false
-  xy: 1656, 548
+  xy: 1259, 96
   size: 64, 68
   orig: 64, 68
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Plains+Jungle+Brazilwood Camp
   rotate: false
-  xy: 1800, 560
+  xy: 1408, 644
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Plains+Jungle+Brazilwood Camp-Pillaged
   rotate: false
-  xy: 1650, 484
+  xy: 1404, 516
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Plains+Jungle+Brazilwood Camp2
   rotate: false
-  xy: 1578, 496
+  xy: 1404, 580
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Plains+Lake Victoria
   rotate: false
-  xy: 1578, 432
+  xy: 1466, 281
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Archaeologist
   rotate: false
-  xy: 1115, 134
+  xy: 1601, 752
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Archaeologist-1
   rotate: false
-  xy: 1115, 70
+  xy: 1673, 752
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Archaeologist-2
   rotate: false
-  xy: 1102, 6
+  xy: 1745, 752
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Caravan
   rotate: false
-  xy: 852, 11
+  xy: 636, 11
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Caravan-Industrial era
   rotate: false
-  xy: 1187, 140
+  xy: 708, 11
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Cargo Ship
   rotate: false
-  xy: 1187, 12
+  xy: 852, 11
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Cargo Ship-Industrial era
   rotate: false
-  xy: 1516, 752
+  xy: 1745, 688
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Great Musician
   rotate: false
-  xy: 1656, 688
+  xy: 1728, 624
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Great Writer
   rotate: false
-  xy: 1948, 752
+  xy: 1800, 624
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Great Writer-Alternate
   rotate: false
-  xy: 1656, 624
+  xy: 1872, 624
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Hand-Axe
   rotate: false
-  xy: 1728, 688
+  xy: 1944, 624
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Merchant of Venice
   rotate: false
-  xy: 1584, 560
+  xy: 1174, 32
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Pracinha
   rotate: false
-  xy: 1574, 368
+  xy: 1466, 217
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1903,21 +1868,21 @@ UniqueIcons/Perform Concert Tour
   index: -1
 UniqueIcons/Comment [Requires [Exploration Complete]]
   rotate: false
-  xy: 1882, 378
+  xy: 1940, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Exploration
   rotate: false
-  xy: 1882, 378
+  xy: 1940, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Exploration Complete
   rotate: false
-  xy: 1882, 378
+  xy: 1940, 566
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -2078,14 +2043,14 @@ UnitIcons/Winged Hussar
   index: -1
 UnitPromotionIcons/Airport ability
   rotate: false
-  xy: 1704, 368
+  xy: 1470, 412
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Skyranger
   rotate: false
-  xy: 1704, 368
+  xy: 1470, 412
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -2099,14 +2064,14 @@ UnitPromotionIcons/Altitude Training
   index: -1
 UnitPromotionIcons/Ambition
   rotate: false
-  xy: 1722, 490
+  xy: 1470, 354
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Enemy Blade
   rotate: false
-  xy: 1722, 490
+  xy: 1470, 354
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -2155,7 +2120,7 @@ UnitPromotionIcons/Desert Warrior
   index: -1
 UnitPromotionIcons/Evil Spirits
   rotate: false
-  xy: 1774, 316
+  xy: 1944, 508
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -2204,7 +2169,7 @@ UnitPromotionIcons/Heavy Charge
   index: -1
 UnitPromotionIcons/Heroism
   rotate: false
-  xy: 1259, 153
+  xy: 1818, 450
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -2223,9 +2188,23 @@ UnitPromotionIcons/Invulnerability
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitPromotionIcons/Lightning Warfare
+  rotate: false
+  xy: 652, 488
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Lightning Warfare
+  rotate: false
+  xy: 652, 488
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitPromotionIcons/Mystic Blade
   rotate: false
-  xy: 1357, 211
+  xy: 1596, 276
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -2337,7 +2316,7 @@ UnitPromotionIcons/Recruitment
   index: -1
 UnitPromotionIcons/Restlessness
   rotate: false
-  xy: 1433, 85
+  xy: 1654, 160
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -2351,7 +2330,7 @@ UnitPromotionIcons/Sapper
   index: -1
 UnitPromotionIcons/Sneak Attack
   rotate: false
-  xy: 1491, 143
+  xy: 1331, 44
   size: 50, 50
   orig: 50, 50
   offset: 0, 0

@@ -175,7 +175,11 @@
 		"terrainsCanBeBuiltOn": ["Land"],
 		"uniques": ["Ensures a minimum tile yield of [+2 Food, +1 Production]",
             "Unpillagable", "Irremovable", "Unbuildable", "Excluded from map editor",
-			"Airport <in cities with a [Airport]> <hidden from users>" // BNW. @see Buildings.json/Airport
+			"Airport <in cities with a [Airport]> <hidden from users>", // BNW. @see Buildings.json/Airport
+			// BNW. Second copy of Indonesia's unique luxuries
+			"Provides [1] [Cloves] <in [Cloves] tiles> <hidden from users>",
+			"Provides [1] [Nutmeg] <in [Nutmeg] tiles> <hidden from users>",
+			"Provides [1] [Pepper] <in [Pepper] tiles> <hidden from users>"
 		],
         "civilopediaText": [
 			{"text":"Marks the center of a city"},
