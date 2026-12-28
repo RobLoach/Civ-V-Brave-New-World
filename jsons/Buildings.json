@@ -22,7 +22,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -115,7 +115,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -167,7 +167,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -205,7 +205,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -501,7 +501,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -521,7 +521,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -541,7 +541,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -599,7 +599,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -619,7 +619,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -676,7 +676,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -696,7 +696,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -857,7 +857,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -885,7 +885,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -913,7 +913,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -941,7 +941,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1164,7 +1164,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1192,7 +1192,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1220,7 +1220,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1278,7 +1278,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Provides [2] [Tourism]",
 			"Provides [1] [Tourism] <in cities with a [Airport]> <hidden from users>",
 			"Provides [1] [Tourism] <in cities with a [Hotel]> <hidden from users>",
@@ -1334,7 +1334,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1362,7 +1362,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1456,7 +1456,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1484,7 +1484,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1527,7 +1527,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
             "Instantly consumes [1] [Great Work of Music]",
             "Unavailable <without [Great Work of Music]> <hidden from users>",
             "Provides [2] [Tourism]",
@@ -1583,7 +1583,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
             "Instantly consumes [1] [Great Work of Music]",
             "Unavailable <without [Great Work of Music]> <hidden from users>",
             "Provides [2] [Tourism]",
@@ -1619,7 +1619,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
             "Instantly consumes [1] [Great Work of Writing]",
             "Unavailable <without [Great Work of Writing]> <hidden from users>",
             "Provides [2] [Tourism]",
@@ -1655,7 +1655,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1715,7 +1715,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1735,7 +1735,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1794,7 +1794,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1814,7 +1814,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1877,7 +1877,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1905,7 +1905,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1933,7 +1933,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
