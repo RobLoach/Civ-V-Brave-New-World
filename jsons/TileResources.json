@@ -349,6 +349,18 @@
 		]
 	},
 	{
+		"name": "Embargo City-States Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
 		"name": "No Resolution Vote",
 		"resourceType": "Strategic",
 		"uniques": [
