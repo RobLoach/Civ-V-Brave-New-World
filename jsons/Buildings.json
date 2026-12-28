@@ -2050,15 +2050,13 @@
 
 	// United Nations: Not a buildable World Wonder in Brave New World. The World Congress becomes the United Nations. @see GlobalUniques.json
 	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)#United_Nations
-	// TODO: World Leader votes every 20 turns. Unciv holds them every 15 turns, scaled by game speed.
-	// TODO: Delegates. For the World Leader vote, in Unciv every civilization and City-State gets 1 vote, City-States vote with their ally, and the United Nations host gets 2.
+	// Holds a World Leader vote with Delegates, instead of Unciv's own vote for the Diplomatic Victory ("Triggers voting for the Diplomatic Victory")
 	{
 		"name": "United Nations",
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Unbuildable",
-			"Triggers voting for the Diplomatic Victory",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>"
 		],
@@ -2068,7 +2066,11 @@
 			{ "text": "World Congress", "link": "Wonder/World Congress" },
 			{ "separator": true },
 			{ "text": "From then on, the United Nations regularly holds a World Leader vote. The civilization elected World Leader achieves a Diplomatic Victory." },
-			{ "text": "The host of the United Nations casts [2] votes. City-States vote for their ally." },
+			{ "text": "World Leader votes: every [13] turns on [Quick], [20] on [Standard], [30] on [Epic] and [60] on [Marathon]" },
+			{ "text": "All of a civilization's Delegates vote for itself." },
+			{ "text": "To be elected, a civilization needs [60]% of the Delegates there can be: 4 for each civilization, 2 for the host and 2 for each City-State." },
+			{ "text": "If nobody is elected, the civilizations with the most and second most votes each gain 2 Delegates for the rest of the game." },
+			{ "text": "Delegates", "link": "Resource/Delegates" },
 			{ "text": "Diplomatic", "link": "Victory/Diplomatic" }
 		]
 	},
@@ -2235,6 +2237,24 @@
 	},
 	{
 		"name": "Nuclear Non-Proliferation Proposal", // A civilization has discovered Advanced Ballistics
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "United Nations Member", // The civilization has been told the United Nations was founded
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "World Leader Vote Scheduled", // The United Nations holds World Leader votes
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
