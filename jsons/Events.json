@@ -1548,6 +1548,26 @@
 				]
 			},
 			{
+				"text": "Embargo City-States",
+				"uniques": [
+					"Only available <if [Embargo City-States Passed] is not constructed by anybody> <hidden from users>",
+					"Set [Embargo City-States Vote] to [Delegates] <hidden from users>",
+					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
+					"[+100]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is equal to [0]>",
+					"[-50]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>"
+				]
+			},
+			{
+				"text": "Repeal [Embargo City-States]",
+				"uniques": [
+					"Only available <if [Embargo City-States Passed] is constructed by anybody> <hidden from users>",
+					"Set [Embargo City-States Vote] to [Delegates] <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
+					"[+200]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>"
+				]
+			},
+			{
 				"text": "None of these",
 				"uniques": [
 					"Set [No Resolution Vote] to [Delegates] <hidden from users>",
@@ -1828,6 +1848,21 @@
 		]
 	},
 	{
+		"name": "World Congress: Embargo City-States Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Embargo City-States]. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Embargo City-States Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: Standing Army Tax Repealed",
 		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Standing Army Tax]. It no longer applies to any civilization.",
 		"presentation": "Alert",
@@ -1973,6 +2008,21 @@
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>",
 					"Gain a free [World Ideology: Autocracy Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Embargo City-States Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Embargo City-States]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>",
+					"Gain a free [Embargo City-States Repealed] [in capital] <hidden from users>"
 				]
 			}
 		]
