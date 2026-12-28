@@ -164,4 +164,4 @@
 - [International Games](https://thenounproject.com/icon/olympic-8090931/) by sentya irma from NounProject.com
 - [World's Fair](https://thenounproject.com/icon/ferris-wheel-4652803/) by Athok from NounProject.com
 - [International Space Station Project](https://thenounproject.com/icon/earth-planet-6878143/) by verry poernomo from NounProject.com
-- Delegate: original icon made for this mod
+- [Delegate](https://thenounproject.com/icon/ballot-852043/) by Eliricon from NounProject.com

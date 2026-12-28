@@ -4,20 +4,6 @@ size: 2048, 1024
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-BuildingIcons/Airport
-  rotate: false
-  xy: 4, 734
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Airport
-  rotate: false
-  xy: 4, 734
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
 BuildingIcons/Artists' Guild
   rotate: false
   xy: 4, 410
@@ -177,20 +163,6 @@ BuildingIcons/Caravansary
   xy: 1378, 920
   size: 100, 100
   orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Cultural Revolution
-  rotate: false
-  xy: 1736, 630
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-PolicyIcons/Cultural Revolution
-  rotate: false
-  xy: 1736, 630
-  size: 50, 50
-  orig: 50, 50
   offset: 0, 0
   index: -1
 BuildingIcons/Ducal Stable
@@ -389,39 +361,18 @@ BuildingIcons/[Uffizi] [Theming Bonus]
   orig: 100, 100
   offset: 0, 0
   index: -1
-ConstructionIcons/Circle
+ImprovementIcons/Airport
   rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
+  xy: 4, 734
+  size: 100, 100
+  orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Circle
+BuildingIcons/Airport
   rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-OtherIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-ResourceIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-TechIcons/Circle
-  rotate: false
-  xy: 4, 842
-  size: 178, 178
-  orig: 178, 178
+  xy: 4, 734
+  size: 100, 100
+  orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Archaeological Dig
@@ -520,6 +471,41 @@ NationIcons/Zulu
   xy: 1408, 704
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+OtherIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+ConstructionIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+ResourceIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+TechIcons/Circle
+  rotate: false
+  xy: 4, 842
+  size: 178, 178
+  orig: 178, 178
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Aesthetics
@@ -648,6 +634,20 @@ PolicyIcons/Cultural Exchange
   orig: 50, 50
   offset: 0, 0
   index: -1
+PolicyIcons/Cultural Revolution
+  rotate: false
+  xy: 1736, 630
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+BuildingIcons/Cultural Revolution
+  rotate: false
+  xy: 1736, 630
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
 PolicyIcons/Dictatorship of the Proletariat
   rotate: false
   xy: 1794, 630
@@ -744,6 +744,20 @@ PolicyIcons/Iron Curtain
   xy: 1852, 626
   size: 50, 50
   orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Lightning Warfare
+  rotate: false
+  xy: 976, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Lightning Warfare
+  rotate: false
+  xy: 976, 812
+  size: 100, 100
+  orig: 100, 100
   offset: 0, 0
   index: -1
 PolicyIcons/Maritime Infrastructure
@@ -2219,20 +2233,6 @@ UnitPromotionIcons/Homeland Guardian
 UnitPromotionIcons/Invulnerability
   rotate: false
   xy: 652, 488
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Lightning Warfare
-  rotate: false
-  xy: 976, 812
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-PolicyIcons/Lightning Warfare
-  rotate: false
-  xy: 976, 812
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
