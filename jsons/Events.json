@@ -1836,7 +1836,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Standing Army Tax Passed] [in capital] <hidden from users>",
+					"Remove [Standing Army Tax Passed] [in all cities] <hidden from users>",
 					"Gain a free [Standing Army Tax Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1851,7 +1851,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Cultural Heritage Sites Passed] [in capital] <hidden from users>",
+					"Remove [Cultural Heritage Sites Passed] [in all cities] <hidden from users>",
 					"Gain a free [Cultural Heritage Sites Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1866,7 +1866,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Natural Heritage Sites Passed] [in capital] <hidden from users>",
+					"Remove [Natural Heritage Sites Passed] [in all cities] <hidden from users>",
 					"Gain a free [Natural Heritage Sites Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1881,7 +1881,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Arts Funding Passed] [in capital] <hidden from users>",
+					"Remove [Arts Funding Passed] [in all cities] <hidden from users>",
 					"Gain a free [Arts Funding Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1896,7 +1896,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Sciences Funding Passed] [in capital] <hidden from users>",
+					"Remove [Sciences Funding Passed] [in all cities] <hidden from users>",
 					"Gain a free [Sciences Funding Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1911,7 +1911,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Historical Landmarks Passed] [in capital] <hidden from users>",
+					"Remove [Historical Landmarks Passed] [in all cities] <hidden from users>",
 					"Gain a free [Historical Landmarks Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1926,7 +1926,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>",
+					"Remove [Nuclear Non-Proliferation Passed] [in all cities] <hidden from users>",
 					"Gain a free [Nuclear Non-Proliferation Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1941,7 +1941,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [World Ideology: Freedom Passed] [in capital] <hidden from users>",
+					"Remove [World Ideology: Freedom Passed] [in all cities] <hidden from users>",
 					"Gain a free [World Ideology: Freedom Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1956,7 +1956,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [World Ideology: Order Passed] [in capital] <hidden from users>",
+					"Remove [World Ideology: Order Passed] [in all cities] <hidden from users>",
 					"Gain a free [World Ideology: Order Repealed] [in capital] <hidden from users>"
 				]
 			}
@@ -1971,7 +1971,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [World Ideology: Autocracy Passed] [in capital] <hidden from users>",
+					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>",
 					"Gain a free [World Ideology: Autocracy Repealed] [in capital] <hidden from users>"
 				]
 			}
