@@ -1311,9 +1311,9 @@
 				"uniques": [
 					"Only available <if [World's Fair Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [World's Fair Vote] [in capital] <hidden from users>",
-					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed]",
-					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy]",
-					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed]",
+					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
+					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
+					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed] <Civilopedia link [Tutorial/Golden Age]>",
 					"[+300]% weight to this choice for AI decisions",
 					"[+100]% weight to this choice for AI decisions <when not in a Golden Age>"
 				]
@@ -1323,9 +1323,9 @@
 				"uniques": [
 					"Only available <if [International Games Proposal] is constructed by anybody> <if [International Games Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [International Games Vote] [in capital] <hidden from users>",
-					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy]",
-					"Comment [Won Medals (a full share of the cost): [+3 Happiness]]",
-					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]]",
+					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
+					"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
+					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
 					"[+300]% weight to this choice for AI decisions",
 					"[+100]% weight to this choice for AI decisions <when below [5] [Happiness]>",
 					"[+100]% weight to this choice for AI decisions <when number of [[Tourism] Per Turn] is more than [20]>"
@@ -1336,9 +1336,9 @@
 				"uniques": [
 					"Only available <if [International Space Station Proposal] is constructed by anybody> <if [International Space Station Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [International Space Station Vote] [in capital] <hidden from users>",
-					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital]",
-					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]]",
-					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed]",
+					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
+					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
+					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed] <Civilopedia link [Tutorial/Science]>",
 					"[+300]% weight to this choice for AI decisions",
 					"[+100]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
 				]

@@ -2078,10 +2078,10 @@
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Only available <if [World's Fair Passed] is constructed by anybody> <hidden from users>",
-			"Comment [Requires a World Congress Resolution]",
-			"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed]",
-			"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy]",
-			"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed]",
+			"Comment [Requires a World Congress Resolution] <Civilopedia link [Wonder/World Congress]>",
+			"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
+			"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
+			"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed] <Civilopedia link [Tutorial/Golden Age]>",
 			"[+400]% weight to this choice for AI decisions <when not at war>",
 			"New [Land] units start with [75] XP [in foreign cities] <hidden from users>", // Has no effect. Unciv's AI doesn't value contribution rewards, so this gives it a reason to contribute
 			// Gold: Hosted Fair. Unciv only takes a fixed number of turns, so there is one line per game speed
@@ -2107,10 +2107,10 @@
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Only available <if [International Games Passed] is constructed by anybody> <hidden from users>",
-			"Comment [Requires a World Congress Resolution]",
-			"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy]",
-			"Comment [Won Medals (a full share of the cost): [+3 Happiness]]",
-			"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]]",
+			"Comment [Requires a World Congress Resolution] <Civilopedia link [Wonder/World Congress]>",
+			"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
+			"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
+			"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
 			"[+400]% weight to this choice for AI decisions <when not at war>",
 			"New [Land] units start with [75] XP [in foreign cities] <hidden from users>", // Has no effect. Unciv's AI doesn't value contribution rewards, so this gives it a reason to contribute
 			// Gold: Hosted Games. Unciv only takes a fixed number of turns, so there is one line per game speed
@@ -2139,10 +2139,10 @@
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Only available <if [International Space Station Passed] is constructed by anybody> <hidden from users>",
-			"Comment [Requires a World Congress Resolution]",
-			"Comment [Mission Control (highest contributor): The International Space Station appears in the capital]",
-			"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]]",
-			"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed]",
+			"Comment [Requires a World Congress Resolution] <Civilopedia link [Wonder/World Congress]>",
+			"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
+			"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
+			"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed] <Civilopedia link [Tutorial/Science]>",
 			"[+400]% weight to this choice for AI decisions <when not at war>",
 			"New [Land] units start with [75] XP [in foreign cities] <hidden from users>", // Has no effect. Unciv's AI doesn't value contribution rewards, so this gives it a reason to contribute
 			// Gold: Mission Control
@@ -2168,7 +2168,7 @@
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>", // Otherwise lost when the capital is captured
-			"Comment [Granted to the highest contributor of the [International Space Station Project]]",
+			"Comment [Granted to the highest contributor of the [International Space Station Project]] <Civilopedia link [Wonder/International Space Station Project]>",
 			"[+1 Production] from every [Scientist]",
 			"[+1 Science] from every [Engineer]"
 			// TODO: Great Scientists provide 33% more Science when used to discover new technology
