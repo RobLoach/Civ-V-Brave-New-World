@@ -743,8 +743,8 @@
 		"isWonder": true,
 		"uniques": [
 			"[-10]% Unhappiness from [Population] [in all non-occupied cities]",
+			"Provides [2] [Delegate]",
 			"Only available <after adopting [Patronage]>"
-			// TODO: Grants 2 additional Delegates for the World Congress
 		],
 		"requiredTech": "Banking",
 		"quote": "'Most of us can, as we choose, make of this world either a palace or a prison' - John Lubbock"
@@ -1984,7 +1984,7 @@
 	// World Congress
 	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)
 	// Founded by the first civilization to discover Printing Press after meeting every other major civilization. @see GlobalUniques.json
-	// TODO: Delegates, City-State votes, host bonuses, repealing and the other Resolutions. https://github.com/RobLoach/Civ-V-Brave-New-World/issues/23
+	// TODO: Diplomats, choosing the host, and the other Resolutions. https://github.com/RobLoach/Civ-V-Brave-New-World/issues/23
 	{
 		"name": "World Congress",
 		"buildingType": "Wonder",
@@ -1999,8 +1999,12 @@
 			{ "text": "The World Congress is founded in the capital of the first civilization to discover Printing Press after meeting every other major civilization." },
 			{ "text": "If no civilization meets these conditions, the World Congress is founded when any civilization reaches the Industrial era." },
 			{ "separator": true },
-			{ "text": "Every [30] turns, adjusted by game speed, the World Congress holds a session, and each major civilization casts one vote for a Resolution or an International Project, or for none of them. The option with the most votes passes." },
+			{ "text": "Every [30] turns, adjusted by game speed, the World Congress holds a session, and each major civilization's Delegates vote for a Resolution or an International Project, or for none of them. The option with the most votes passes." },
 			{ "text": "Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]" },
+			{ "text": "Delegates", "header": 4 },
+			{ "text": "Each Delegate is one vote, and all of a civilization's Delegates vote for the option it chooses." },
+			{ "text": "The World Congress enters an era when at least half of the civilizations reach it, or when any civilization reaches the next one." },
+			{ "text": "Delegate", "link": "Resource/Delegate" },
 			{ "text": "International Projects", "header": 4 },
 			{ "text": "Once an International Project passes, every civilization can contribute [Production] towards it." },
 			{ "text": "World's Fair", "link": "Wonder/World's Fair" },
@@ -2039,7 +2043,7 @@
 	// United Nations: Not a buildable World Wonder in Brave New World. The World Congress becomes the United Nations. @see GlobalUniques.json
 	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)#United_Nations
 	// TODO: World Leader votes every 20 turns. Unciv holds them every 15 turns, scaled by game speed.
-	// TODO: Delegates. In Unciv every civilization and City-State gets 1 vote, City-States vote with their ally, and the United Nations host gets 2.
+	// TODO: Delegates. For the World Leader vote, in Unciv every civilization and City-State gets 1 vote, City-States vote with their ally, and the United Nations host gets 2.
 	{
 		"name": "United Nations",
 		"buildingType": "Wonder",
@@ -2228,116 +2232,6 @@
 		]
 	},
 	{
-		"name": "World's Fair Vote", // The civilization voted for the World's Fair
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "International Games Vote", // The civilization voted for the International Games
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "International Space Station Vote", // The civilization voted for the International Space Station
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Standing Army Tax Vote", // The civilization voted for the Standing Army Tax
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Cultural Heritage Sites Vote", // The civilization voted for the Cultural Heritage Sites
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Natural Heritage Sites Vote", // The civilization voted for the Natural Heritage Sites
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Arts Funding Vote", // The civilization voted for Arts Funding
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Sciences Funding Vote", // The civilization voted for Sciences Funding
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Historical Landmarks Vote", // The civilization voted for the Historical Landmarks
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Nuclear Non-Proliferation Vote", // The civilization voted for Nuclear Non-Proliferation
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "No Resolution Vote", // The civilization voted for none of them
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
 		"name": "World Congress Member", // The civilization has been told the World Congress was founded
 		"uniques": [
 			"Unbuildable",
@@ -2514,7 +2408,7 @@
 		]
 	},
 	{
-		"name": "Atomic Era Reached", // The civilization has reached the Atomic era. Counted to form the United Nations
+		"name": "World Congress: Industrial Era", // The World Congress has entered the Industrial era. Adds Delegates
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
@@ -2523,7 +2417,52 @@
 		]
 	},
 	{
-		"name": "Information Era Reached", // The civilization has reached the Information era. Counted to form the United Nations
+		"name": "World Congress: Modern Era", // The World Congress has entered the Modern era. Adds Delegates
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "World Congress: Atomic Era", // The World Congress has entered the Atomic era. Adds Delegates
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Industrial Era Reached", // The civilization has reached the Industrial era. Counted for the World Congress era
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Modern Era Reached", // The civilization has reached the Modern era. Counted for the World Congress era
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Atomic Era Reached", // The civilization has reached the Atomic era. Counted for the World Congress era, and to form the United Nations
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Information Era Reached", // The civilization has reached the Information era. Counted for the World Congress era, and to form the United Nations
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",

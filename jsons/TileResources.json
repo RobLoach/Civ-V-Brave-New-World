@@ -169,6 +169,161 @@
 		]
     },
 
+	// World Congress Delegates. @see GlobalUniques.json
+	{
+		"name": "Delegate",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen <if [World Congress] is not constructed by anybody>",
+			"Doesn't generate naturally"
+		],
+		"civilopediaText": [
+			{ "text": "Each Delegate is one vote, and all of a civilization's Delegates vote for the option it chooses." },
+			{ "separator": true },
+			{ "text": "Every civilization has 1 Delegate, and gains 1 more when the World Congress enters the Industrial, Modern and Atomic eras." },
+			{ "text": "The host has 1 extra Delegate, or 2 from the Modern era." },
+			{ "text": "Every City-State ally provides 1 Delegate from the Industrial era, and 2 from the Atomic era." },
+			{ "separator": true },
+			{ "text": "World Congress", "link": "Wonder/World Congress" }
+		]
+	},
+
+	// World Congress Votes: How many of the civilization's Delegates voted for each option in the current session. @see Events.json
+	{
+		"name": "World's Fair Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "International Games Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "International Space Station Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Standing Army Tax Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Cultural Heritage Sites Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Natural Heritage Sites Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Arts Funding Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Sciences Funding Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Historical Landmarks Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Nuclear Non-Proliferation Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "No Resolution Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+
 	// Archeology
     {
         "name": "Antiquity Site",
