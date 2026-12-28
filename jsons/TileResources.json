@@ -185,6 +185,7 @@
 			{ "text": "Every civilization has 1 Delegate, and gains 1 more when the World Congress enters the Industrial, Modern and Atomic eras." },
 			{ "text": "The host has 1 extra Delegate, or 2 from the Modern era." },
 			{ "text": "Every City-State ally provides 1 Delegate from the Industrial era, and 2 from the Atomic era." },
+			{ "text": "Every civilization with the World Ideology has 2 more Delegates." },
 			{ "separator": true },
 			{ "text": "World Congress", "link": "Wonder/World Congress" }
 		]
@@ -301,6 +302,42 @@
 	},
 	{
 		"name": "Nuclear Non-Proliferation Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Ideology: Freedom Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Ideology: Order Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Ideology: Autocracy Vote",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",

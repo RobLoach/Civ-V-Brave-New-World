@@ -1485,6 +1485,69 @@
 				]
 			},
 			{
+				"text": "World Ideology: Freedom",
+				"uniques": [
+					"Only available <when number of [Adopted [Freedom] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
+					"Set [World Ideology: Freedom Vote] to [Delegate] <hidden from users>",
+					"Comment [Provides [2] [Delegate] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegate]>",
+					"[+300]% weight to this choice for AI decisions <after adopting [Freedom]>",
+					"[-80]% weight to this choice for AI decisions <before adopting [Freedom]>"
+				]
+			},
+			{
+				"text": "Repeal [World Ideology: Freedom]",
+				"uniques": [
+					"Only available <if [World Ideology: Freedom Passed] is constructed by anybody> <hidden from users>",
+					"Set [World Ideology: Freedom Vote] to [Delegate] <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegate] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegate]>",
+					"[+300]% weight to this choice for AI decisions <before adopting [Freedom]>",
+					"[-80]% weight to this choice for AI decisions <after adopting [Freedom]>"
+				]
+			},
+			{
+				"text": "World Ideology: Order",
+				"uniques": [
+					"Only available <when number of [Adopted [Order] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
+					"Set [World Ideology: Order Vote] to [Delegate] <hidden from users>",
+					"Comment [Provides [2] [Delegate] to every civilization with [Order]] <Civilopedia link [Resource/Delegate]>",
+					"[+300]% weight to this choice for AI decisions <after adopting [Order]>",
+					"[-80]% weight to this choice for AI decisions <before adopting [Order]>"
+				]
+			},
+			{
+				"text": "Repeal [World Ideology: Order]",
+				"uniques": [
+					"Only available <if [World Ideology: Order Passed] is constructed by anybody> <hidden from users>",
+					"Set [World Ideology: Order Vote] to [Delegate] <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegate] to every civilization with [Order]] <Civilopedia link [Resource/Delegate]>",
+					"[+300]% weight to this choice for AI decisions <before adopting [Order]>",
+					"[-80]% weight to this choice for AI decisions <after adopting [Order]>"
+				]
+			},
+			{
+				"text": "World Ideology: Autocracy",
+				"uniques": [
+					"Only available <when number of [Adopted [Autocracy] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
+					"Set [World Ideology: Autocracy Vote] to [Delegate] <hidden from users>",
+					"Comment [Provides [2] [Delegate] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegate]>",
+					"[+300]% weight to this choice for AI decisions <after adopting [Autocracy]>",
+					"[-80]% weight to this choice for AI decisions <before adopting [Autocracy]>"
+				]
+			},
+			{
+				"text": "Repeal [World Ideology: Autocracy]",
+				"uniques": [
+					"Only available <if [World Ideology: Autocracy Passed] is constructed by anybody> <hidden from users>",
+					"Set [World Ideology: Autocracy Vote] to [Delegate] <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegate] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegate]>",
+					"[+300]% weight to this choice for AI decisions <before adopting [Autocracy]>",
+					"[-80]% weight to this choice for AI decisions <after adopting [Autocracy]>"
+				]
+			},
+			{
 				"text": "None of these",
 				"uniques": [
 					"Set [No Resolution Vote] to [Delegate] <hidden from users>",
@@ -1720,6 +1783,51 @@
 		]
 	},
 	{
+		"name": "World Congress: World Ideology: Freedom Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [World Ideology: Freedom]. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Provides [2] [Delegate] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegate]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Ideology: Freedom Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Ideology: Order Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [World Ideology: Order]. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Provides [2] [Delegate] to every civilization with [Order]] <Civilopedia link [Resource/Delegate]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Ideology: Order Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Ideology: Autocracy Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [World Ideology: Autocracy]. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Provides [2] [Delegate] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegate]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Ideology: Autocracy Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: Standing Army Tax Repealed",
 		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Standing Army Tax]. It no longer applies to any civilization.",
 		"presentation": "Alert",
@@ -1820,6 +1928,51 @@
 					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>",
 					"Gain a free [Nuclear Non-Proliferation Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Ideology: Freedom Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [World Ideology: Freedom]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Ideology: Freedom Passed] [in capital] <hidden from users>",
+					"Gain a free [World Ideology: Freedom Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Ideology: Order Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [World Ideology: Order]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Ideology: Order Passed] [in capital] <hidden from users>",
+					"Gain a free [World Ideology: Order Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Ideology: Autocracy Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [World Ideology: Autocracy]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Ideology: Autocracy Passed] [in capital] <hidden from users>",
+					"Gain a free [World Ideology: Autocracy Repealed] [in capital] <hidden from users>"
 				]
 			}
 		]

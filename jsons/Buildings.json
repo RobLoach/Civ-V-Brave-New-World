@@ -2035,6 +2035,9 @@
 			{ "text": "Requires a civilization to discover Advanced Ballistics", "link": "Technology/Advanced Ballistics" },
 			{ "text": "Cannot build [Atomic Bomb] units", "link": "Unit/Atomic Bomb" },
 			{ "text": "Cannot build [Nuclear Missile] units", "link": "Unit/Nuclear Missile" },
+			{ "text": "World Ideology", "header": 5 },
+			{ "text": "Requires a civilization to adopt that Ideology, and no other World Ideology" },
+			{ "text": "Provides [2] [Delegate] to every civilization with that Ideology", "link": "Resource/Delegate" },
 			{ "separator": true },
 			{ "text": "The World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
 			{ "text": "United Nations", "link": "Wonder/United Nations" },
@@ -2341,6 +2344,36 @@
 		]
 	},
 	{
+		"name": "World Ideology: Freedom Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Ideology: Order Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Ideology: Autocracy Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
 		"name": "Standing Army Tax Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
 		"uniques": [
 			"Unbuildable",
@@ -2402,6 +2435,36 @@
 	},
 	{
 		"name": "Nuclear Non-Proliferation Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Ideology: Freedom Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Ideology: Order Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Ideology: Autocracy Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
