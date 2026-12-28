@@ -972,9 +972,6 @@
 			"Remove [Ideology] [in capital] <hidden from users>",
 			"Get the leader title of [Chairman [leaderName]]",
 
-			// Cultural Revolution. TODO: Instead of "constructed by anybody", it should be for every other Civilization that adopted Cultural Revolution
-			"[+34]% [Tourism] resource production <if [Cultural Revolution] is constructed by anybody> <hidden from users>",
-
 			// Preferred Ideology
 			"[+200]% weight to this choice for AI decisions",
 			"[+1000]% weight to this choice for AI decisions <for [Preferred Ideology: Order] Civilizations>",
@@ -1120,6 +1117,8 @@
 				"name": "Cultural Revolution",
 				"uniques": [
 					"Comment [+34% Tourism to other Order Civilizations]",
+					// TODO: Tourism is a single resource, so this applies to all Civilizations, not just other Order ones.
+					"[+34]% [Tourism] resource production <when number of [Adopted [Order] Policies by [all] Civilizations] is more than [1]> <hidden from users>",
 					"Instantly provides [1] [Level 2 Policy] <hidden from users>",
 					"Instantly consumes [1] [Level 1 Policy] <hidden from users>",
 					"Only available <when above [1] [Level 1 Policy]> <hidden from users>",
