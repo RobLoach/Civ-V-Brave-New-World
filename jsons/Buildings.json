@@ -2018,6 +2018,7 @@
 			{ "text": "Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]" },
 			{ "text": "Delegates", "header": 4 },
 			{ "text": "Each Delegate is one vote, and all of a civilization's Delegates vote for the option it chooses." },
+			{ "text": "The World Congress enters an era when at least half of the civilizations reach it, or when any civilization reaches the next one." },
 			{ "text": "Delegate", "link": "Resource/Delegate" },
 			{ "text": "International Projects", "header": 4 },
 			{ "text": "Once an International Project passes, every civilization can contribute [Production] towards it." },

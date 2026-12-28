@@ -183,7 +183,7 @@
 			{ "text": "Each Delegate is one vote, and all of a civilization's Delegates vote for the option it chooses." },
 			{ "separator": true },
 			{ "text": "Every civilization has 1 Delegate, and gains 1 more when the World Congress enters the Industrial, Modern and Atomic eras." },
-			{ "text": "The host has 1 more Delegate, and 2 more from the Modern era." },
+			{ "text": "The host has 1 extra Delegate, or 2 from the Modern era." },
 			{ "text": "Every City-State ally provides 1 Delegate from the Industrial era, and 2 from the Atomic era." },
 			{ "separator": true },
 			{ "text": "World Congress", "link": "Wonder/World Congress" }
