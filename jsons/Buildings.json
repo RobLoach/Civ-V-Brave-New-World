@@ -743,7 +743,7 @@
 		"isWonder": true,
 		"uniques": [
 			"[-10]% Unhappiness from [Population] [in all non-occupied cities]",
-			"Provides [2] [Delegate]",
+			"Provides [2] [Delegates]",
 			"Only available <after adopting [Patronage]>"
 		],
 		"requiredTech": "Banking",
@@ -2007,7 +2007,7 @@
 			{ "text": "The World Congress enters an era when at least half of the civilizations reach it, or when any civilization reaches the next one." },
 			{ "text": "At the first session after the World Congress enters an era, the civilization with the most Delegates becomes the host. The current host wins ties." },
 			{ "text": "The host no longer changes once the World Congress becomes the United Nations." },
-			{ "text": "Delegate", "link": "Resource/Delegate" },
+			{ "text": "Delegates", "link": "Resource/Delegates" },
 			{ "text": "International Projects", "header": 4 },
 			{ "text": "Once an International Project passes, every civilization can contribute [Production] towards it." },
 			{ "text": "World's Fair", "link": "Wonder/World's Fair" },
@@ -2037,7 +2037,7 @@
 			{ "text": "Cannot build [Nuclear Missile] units", "link": "Unit/Nuclear Missile" },
 			{ "text": "World Ideology", "header": 5 },
 			{ "text": "Requires a civilization to adopt that Ideology, and no other World Ideology" },
-			{ "text": "Provides [2] [Delegate] to every civilization with that Ideology", "link": "Resource/Delegate" },
+			{ "text": "Provides [2] [Delegates] to every civilization with that Ideology", "link": "Resource/Delegates" },
 			{ "separator": true },
 			{ "text": "The World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
 			{ "text": "United Nations", "link": "Wonder/United Nations" },

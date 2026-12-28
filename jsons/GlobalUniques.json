@@ -49,16 +49,16 @@
 
 		// World Congress Delegates: Each one is a vote. City-State allies provide them too. @see CityStateTypes.json and Buildings.json Forbidden Palace
 		// https://civilization.fandom.com/wiki/World_Congress_(Civ5)#Delegates
-		"Provides [1] [Delegate] <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
-		"Provides [1] [Delegate] <for [Major] Civilizations> <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
-		"Provides [1] [Delegate] <for [Major] Civilizations> <if [World Congress: Modern Era] is constructed by anybody> <hidden from users>",
-		"Provides [1] [Delegate] <for [Major] Civilizations> <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>",
-		"Provides [1] [Delegate] <for [Major] Civilizations> <if [World Congress] is constructed> <hidden from users>", // Host
-		"Provides [1] [Delegate] <for [Major] Civilizations> <if [World Congress] is constructed> <if [World Congress: Modern Era] is constructed by anybody> <hidden from users>", // Host
+		"Provides [1] [Delegates] <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
+		"Provides [1] [Delegates] <for [Major] Civilizations> <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
+		"Provides [1] [Delegates] <for [Major] Civilizations> <if [World Congress: Modern Era] is constructed by anybody> <hidden from users>",
+		"Provides [1] [Delegates] <for [Major] Civilizations> <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>",
+		"Provides [1] [Delegates] <for [Major] Civilizations> <if [World Congress] is constructed> <hidden from users>", // Host
+		"Provides [1] [Delegates] <for [Major] Civilizations> <if [World Congress] is constructed> <if [World Congress: Modern Era] is constructed by anybody> <hidden from users>", // Host
 		// World Ideology. TODO: It also adds pressure towards the Ideology on the public opinion of every civilization, which Unciv does not have
-		"Provides [2] [Delegate] <for [Major] Civilizations> <if [World Ideology: Freedom Passed] is constructed> <after adopting [Freedom]> <hidden from users>",
-		"Provides [2] [Delegate] <for [Major] Civilizations> <if [World Ideology: Order Passed] is constructed> <after adopting [Order]> <hidden from users>",
-		"Provides [2] [Delegate] <for [Major] Civilizations> <if [World Ideology: Autocracy Passed] is constructed> <after adopting [Autocracy]> <hidden from users>",
+		"Provides [2] [Delegates] <for [Major] Civilizations> <if [World Ideology: Freedom Passed] is constructed> <after adopting [Freedom]> <hidden from users>",
+		"Provides [2] [Delegates] <for [Major] Civilizations> <if [World Ideology: Order Passed] is constructed> <after adopting [Order]> <hidden from users>",
+		"Provides [2] [Delegates] <for [Major] Civilizations> <if [World Ideology: Autocracy Passed] is constructed> <after adopting [Autocracy]> <hidden from users>",
 
 		// World Congress Host: At the first session after the World Congress enters an era, the civilization with the most Delegates becomes the host
 		// The host no longer changes once there is a United Nations, as gaining it again would restart the countdown to the World Leader vote
@@ -66,8 +66,8 @@
 		// Turn 3: Once every civilization knows what the session passed, as World Ideology changes the Delegates. Host Score is twice the Delegates, plus 1 for the host so that it wins ties. Host Lead is how much a civilization raises the highest score so far, so all of them add up to the highest score
 		"Set [Host Lead] to [0] <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [2]> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
 		"Set [Host Votes Due] to [[[World Congress: Industrial Era] Buildings by [Major] Civilizations] + [[World Congress: Modern Era] Buildings by [Major] Civilizations] + [[World Congress: Atomic Era] Buildings by [Major] Civilizations]] <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [2]> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
-		"Set [Host Score] to [[Delegate] * 2 + [[World Congress] Buildings]] <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [3]> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
-		"Set [Host Lead] to [max(0, [Delegate] * 2 + [[World Congress] Buildings] - [[Host Lead] resource of [Major] Civilizations])] <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [3]> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
+		"Set [Host Score] to [[Delegates] * 2 + [[World Congress] Buildings]] <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [3]> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
+		"Set [Host Lead] to [max(0, [Delegates] * 2 + [[World Congress] Buildings] - [[Host Lead] resource of [Major] Civilizations])] <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [3]> <for [Major] Civilizations> <if [World Congress] is constructed by anybody> <hidden from users>",
 		// Turn 4: The first civilization with the highest score wins. Host Votes Held catches up with Host Votes Due
 		"Triggers a [World Congress: New Host] event <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [4]> <for [Major] Civilizations> <if [United Nations] is not constructed by anybody> <when number of [Host Lead] is more than [0]> <when number of [Host Score] is equal to [[[Host Lead] resource of [Major] Civilizations]]> <when number of [Host Votes Due] is more than [[[Host Votes Held] resource of [Major] Civilizations]]> <if [World Congress] is not constructed> <hidden from users>",
 		"Gain a free [World Congress] [in capital] <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [4]> <for [Major] Civilizations> <if [United Nations] is not constructed by anybody> <when number of [Host Lead] is more than [0]> <when number of [Host Score] is equal to [[[Host Lead] resource of [Major] Civilizations]]> <when number of [Host Votes Due] is more than [[[Host Votes Held] resource of [Major] Civilizations]]> <if [World Congress] is not constructed> <hidden from users>",
