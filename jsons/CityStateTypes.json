@@ -1,0 +1,83 @@
+[
+	// The bonuses of the base game, plus Delegates for the World Congress. @see GlobalUniques.json
+	{
+		"name": "Cultured",
+		"friendBonusUniques": [
+			"[+3 Culture] <before the [Medieval era]>",
+			"[+6 Culture] <starting from the [Medieval era]> <before the [Industrial era]>",
+			"[+13 Culture] <starting from the [Industrial era]>"
+		],
+		"allyBonusUniques": [
+			"[+6 Culture] <before the [Medieval era]>",
+			"[+12 Culture] <starting from the [Medieval era]> <before the [Industrial era]>",
+			"[+26 Culture] <starting from the [Industrial era]>",
+			"Comment [City-State allies provide a [Delegate] from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegate]>",
+			"Provides [1] [Delegate] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
+			"Provides [1] [Delegate] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
+		],
+		"color": [139, 96, 255]
+	},
+	{
+		"name": "Maritime",
+		"friendBonusUniques": [
+			"[+2 Food] [in capital]"
+		],
+		"allyBonusUniques": [
+			"[+2 Food] [in capital]",
+			"[+1 Food] [in all cities]",
+			"Comment [City-State allies provide a [Delegate] from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegate]>",
+			"Provides [1] [Delegate] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
+			"Provides [1] [Delegate] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
+		],
+		"uniques": [
+			"Start bias [Coast]"
+		],
+		"color": [56, 255, 112]
+	},
+	{
+		"name": "Mercantile",
+		"friendBonusUniques": [
+			"[+2 Happiness] <before the [Medieval era]>",
+			"[+3 Happiness] <starting from the [Medieval era]>"
+		],
+		"allyBonusUniques": [
+			"[+2 Happiness] <before the [Medieval era]>",
+			"[+3 Happiness] <starting from the [Medieval era]>",
+			"Provides a unique luxury",
+			"Comment [City-State allies provide a [Delegate] from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegate]>",
+			"Provides [1] [Delegate] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
+			"Provides [1] [Delegate] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
+		],
+		"color": [255, 216, 0]
+	},
+	{
+		"name": "Militaristic",
+		"friendBonusUniques": [
+			"Provides [{non-[Scout]} {Military} {Land}] units every ≈[20] turns"
+		],
+		"allyBonusUniques": [
+			"Provides [{non-[Scout]} {Military} {Land}] units every ≈[17] turns",
+			"Comment [City-State allies provide a [Delegate] from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegate]>",
+			"Provides [1] [Delegate] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
+			"Provides [1] [Delegate] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
+		],
+		"color": [255, 0, 0]
+	},
+	{
+		"name": "Religious",
+		"friendBonusUniques": [
+			"[+3 Faith] <before the [Medieval era]>",
+			"[+6 Faith] <starting from the [Medieval era]> <before the [Industrial era]>",
+			"[+13 Faith] <starting from the [Industrial era]>"
+		],
+		"allyBonusUniques": [
+			"[+6 Faith] <before the [Medieval era]>",
+			"[+12 Faith] <starting from the [Medieval era]> <before the [Industrial era]>",
+			"[+26 Faith] <starting from the [Industrial era]>",
+			"Comment [City-State allies provide a [Delegate] from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegate]>",
+			"Provides [1] [Delegate] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
+			"Provides [1] [Delegate] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
+		],
+		"color": [255, 255, 255]
+	}
+]
