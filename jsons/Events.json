@@ -1553,7 +1553,7 @@
 					"Only available <if [Embargo City-States Passed] is not constructed by anybody> <hidden from users>",
 					"Set [Embargo City-States Vote] to [Delegates] <hidden from users>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
-					"[+100]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is equal to [0]>",
+					// No bonus without Caravans and Cargo Ships, as the AI rarely builds them, and would nearly always want this
 					"[-50]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>"
 				]
 			},
