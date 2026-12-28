@@ -2083,6 +2083,7 @@
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Only available <if [World's Fair Passed] is constructed by anybody> <hidden from users>",
+			"Only available <for [Major] Civilizations> <hidden from users>",
 			"Comment [Requires a World Congress Resolution] <Civilopedia link [Wonder/World Congress]>",
 			"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
 			"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
@@ -2112,6 +2113,7 @@
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Only available <if [International Games Passed] is constructed by anybody> <hidden from users>",
+			"Only available <for [Major] Civilizations> <hidden from users>",
 			"Comment [Requires a World Congress Resolution] <Civilopedia link [Wonder/World Congress]>",
 			"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
 			"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
@@ -2144,6 +2146,7 @@
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
 			"Only available <if [International Space Station Passed] is constructed by anybody> <hidden from users>",
+			"Only available <for [Major] Civilizations> <hidden from users>",
 			"Comment [Requires a World Congress Resolution] <Civilopedia link [Wonder/World Congress]>",
 			"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
 			"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
