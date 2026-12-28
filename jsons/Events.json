@@ -1302,64 +1302,52 @@
 
 	// World Congress Sessions. @see GlobalUniques.json
 	{
-		"name": "World Congress: World's Fair",
-		"text": "World Congress\n\nThe World Congress has convened to vote on the [World's Fair].\n\nThinkers and inventors from around the world come together to share their ideas in the extravagant World's Fair. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed.",
+		"name": "World Congress Session",
+		"text": "World Congress\n\nThe World Congress has convened. Which International Project should the world take on?\n\nThe option with the most votes wins. Every civilization can then contribute [Production] towards the project, and is rewarded by how much it contributed.",
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Vote Yea",
+				"text": "World's Fair",
 				"uniques": [
+					"Only available <if [World's Fair Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [World's Fair Vote] [in capital] <hidden from users>",
-					"Comment [The Resolution passes once more than half of the remaining major civilizations vote for it]",
-					"[+400]% weight to this choice for AI decisions"
+					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed]",
+					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy]",
+					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed]",
+					"[+300]% weight to this choice for AI decisions",
+					"[+100]% weight to this choice for AI decisions <when not in a Golden Age>"
 				]
 			},
 			{
-				"text": "Vote Nay",
+				"text": "International Games",
 				"uniques": [
-					"Remove [World's Fair Vote] [in capital] <hidden from users>"
-				]
-			}
-		]
-	},
-	{
-		"name": "World Congress: International Games",
-		"text": "World Congress\n\nThe World Congress has convened to vote on the [International Games].\n\nAthletes representing Civilizations from around the world gather to compete in feats of strength, skill and grace. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed.",
-		"presentation": "Alert",
-		"choices": [
-			{
-				"text": "Vote Yea",
-				"uniques": [
+					"Only available <if [International Games Proposal] is constructed by anybody> <if [International Games Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [International Games Vote] [in capital] <hidden from users>",
-					"Comment [The Resolution passes once more than half of the remaining major civilizations vote for it]",
-					"[+400]% weight to this choice for AI decisions"
+					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy]",
+					"Comment [Won Medals (a full share of the cost): [+3 Happiness]]",
+					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]]",
+					"[+300]% weight to this choice for AI decisions",
+					"[+100]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[+100]% weight to this choice for AI decisions <when number of [[Tourism] Per Turn] is more than [20]>"
 				]
 			},
 			{
-				"text": "Vote Nay",
+				"text": "International Space Station Project",
 				"uniques": [
-					"Remove [International Games Vote] [in capital] <hidden from users>"
-				]
-			}
-		]
-	},
-	{
-		"name": "World Congress: International Space Station",
-		"text": "World Congress\n\nThe World Congress has convened to vote on the [International Space Station Project].\n\nNations of the world join together to build a habitable station in orbit. Every civilization can contribute [Production] towards it, and is rewarded by how much it contributed.",
-		"presentation": "Alert",
-		"choices": [
-			{
-				"text": "Vote Yea",
-				"uniques": [
+					"Only available <if [International Space Station Proposal] is constructed by anybody> <if [International Space Station Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [International Space Station Vote] [in capital] <hidden from users>",
-					"Comment [The Resolution passes once more than half of the remaining major civilizations vote for it]",
-					"[+400]% weight to this choice for AI decisions"
+					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital]",
+					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]]",
+					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed]",
+					"[+300]% weight to this choice for AI decisions",
+					"[+100]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
 				]
 			},
 			{
-				"text": "Vote Nay",
+				"text": "None of these",
 				"uniques": [
-					"Remove [International Space Station Vote] [in capital] <hidden from users>"
+					"Gain a free [No International Project Vote] [in capital] <hidden from users>",
+					"[+100]% weight to this choice for AI decisions <when at war>"
 				]
 			}
 		]
