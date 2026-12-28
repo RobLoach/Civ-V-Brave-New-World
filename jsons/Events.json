@@ -1303,7 +1303,7 @@
 	// World Congress Sessions. @see GlobalUniques.json
 	{
 		"name": "World Congress Session",
-		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nThe option with the most votes passes. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization for the rest of the game.",
+		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nThe option with the most votes passes. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1353,12 +1353,32 @@
 				]
 			},
 			{
+				"text": "Repeal [Standing Army Tax]",
+				"uniques": [
+					"Only available <if [Standing Army Tax Passed] is constructed by anybody> <hidden from users>",
+					"Gain a free [Standing Army Tax Vote] [in capital] <hidden from users>",
+					"Comment [Ends this Resolution:]",
+					"Comment [[+25]% unit maintenance costs]",
+					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>"
+				]
+			},
+			{
 				"text": "Cultural Heritage Sites",
 				"uniques": [
 					"Only available <if [Cultural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Cultural Heritage Sites Vote] [in capital] <hidden from users>",
 					"Comment [[+3 Culture] from every [World Wonder]]",
 					"[+300]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [2]>"
+				]
+			},
+			{
+				"text": "Repeal [Cultural Heritage Sites]",
+				"uniques": [
+					"Only available <if [Cultural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
+					"Gain a free [Cultural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Comment [Ends this Resolution:]",
+					"Comment [[+3 Culture] from every [World Wonder]]",
+					"[+100]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>"
 				]
 			},
 			{
@@ -1371,6 +1391,16 @@
 				]
 			},
 			{
+				"text": "Repeal [Natural Heritage Sites]",
+				"uniques": [
+					"Only available <if [Natural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
+					"Gain a free [Natural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Comment [Ends this Resolution:]",
+					"Comment [[+5 Culture] from every [Natural Wonder]]",
+					"[+100]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is equal to [0]>"
+				]
+			},
+			{
 				"text": "Nuclear Non-Proliferation",
 				"uniques": [
 					"Only available <when nuclear weapons are enabled> <if [Nuclear Non-Proliferation Proposal] is constructed by anybody> <if [Nuclear Non-Proliferation Passed] is not constructed by anybody> <hidden from users>",
@@ -1378,6 +1408,17 @@
 					"Comment [Cannot build [Atomic Bomb] units]",
 					"Comment [Cannot build [Nuclear Missile] units]",
 					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>"
+				]
+			},
+			{
+				"text": "Repeal [Nuclear Non-Proliferation]",
+				"uniques": [
+					"Only available <if [Nuclear Non-Proliferation Passed] is constructed by anybody> <hidden from users>",
+					"Gain a free [Nuclear Non-Proliferation Vote] [in capital] <hidden from users>",
+					"Comment [Ends this Resolution:]",
+					"Comment [Cannot build [Atomic Bomb] units]",
+					"Comment [Cannot build [Nuclear Missile] units]",
+					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>"
 				]
 			},
 			{
@@ -1445,7 +1486,7 @@
 	},
 	{
 		"name": "World Congress: Standing Army Tax Passed",
-		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Standing Army Tax]. It applies to every civilization for the rest of the game.",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Standing Army Tax]. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1459,7 +1500,7 @@
 	},
 	{
 		"name": "World Congress: Cultural Heritage Sites Passed",
-		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Cultural Heritage Sites]. It applies to every civilization for the rest of the game.",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Cultural Heritage Sites]. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1473,7 +1514,7 @@
 	},
 	{
 		"name": "World Congress: Natural Heritage Sites Passed",
-		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Natural Heritage Sites]. It applies to every civilization for the rest of the game.",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Natural Heritage Sites]. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1487,7 +1528,7 @@
 	},
 	{
 		"name": "World Congress: Nuclear Non-Proliferation Passed",
-		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Nuclear Non-Proliferation]. It applies to every civilization for the rest of the game.",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Nuclear Non-Proliferation]. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1496,6 +1537,62 @@
 					"Comment [Cannot build [Atomic Bomb] units]",
 					"Comment [Cannot build [Nuclear Missile] units]",
 					"Gain a free [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Standing Army Tax Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Standing Army Tax]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Remove [Standing Army Tax Passed] [in capital] <hidden from users>",
+					"Gain a free [Standing Army Tax Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Cultural Heritage Sites Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Cultural Heritage Sites]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Remove [Cultural Heritage Sites Passed] [in capital] <hidden from users>",
+					"Gain a free [Cultural Heritage Sites Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Natural Heritage Sites Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Natural Heritage Sites]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Remove [Natural Heritage Sites Passed] [in capital] <hidden from users>",
+					"Gain a free [Natural Heritage Sites Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Nuclear Non-Proliferation Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Nuclear Non-Proliferation]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Remove [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>",
+					"Gain a free [Nuclear Non-Proliferation Repealed] [in capital] <hidden from users>"
 				]
 			}
 		]

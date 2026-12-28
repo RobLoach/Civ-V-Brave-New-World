@@ -2022,7 +2022,7 @@
 			{ "text": "International Games", "link": "Wonder/International Games" },
 			{ "text": "International Space Station Project", "link": "Wonder/International Space Station Project" },
 			{ "text": "Resolutions", "header": 4 },
-			{ "text": "Once a Resolution passes, it applies to every civilization for the rest of the game." },
+			{ "text": "Once a Resolution passes, it applies to every civilization until a later session repeals it." },
 			{ "text": "Standing Army Tax", "header": 5 },
 			{ "text": "[+25]% unit maintenance costs" },
 			{ "text": "Cultural Heritage Sites", "header": 5 },
@@ -2199,7 +2199,6 @@
 	{
 		"name": "International Games Proposal", // A civilization has discovered Radio
 		"uniques": [
-			"Proposed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2209,7 +2208,6 @@
 	{
 		"name": "International Space Station Proposal", // A civilization has discovered Satellites
 		"uniques": [
-			"Proposed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2219,7 +2217,6 @@
 	{
 		"name": "Nuclear Non-Proliferation Proposal", // A civilization has discovered Advanced Ballistics
 		"uniques": [
-			"Proposed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2318,7 +2315,6 @@
 	{
 		"name": "World's Fair Passed", // The civilization has been told the World's Fair Resolution passed
 		"uniques": [
-			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2328,7 +2324,6 @@
 	{
 		"name": "International Games Passed", // The civilization has been told the International Games Resolution passed
 		"uniques": [
-			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2338,7 +2333,6 @@
 	{
 		"name": "International Space Station Passed", // The civilization has been told the International Space Station Resolution passed
 		"uniques": [
-			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2348,41 +2342,81 @@
 	{
 		"name": "Standing Army Tax Passed", // The Resolution applies to the civilization, which has been told that it passed
 		"uniques": [
-			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
 		]
 	},
 	{
 		"name": "Cultural Heritage Sites Passed", // The Resolution applies to the civilization, which has been told that it passed
 		"uniques": [
-			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
 		]
 	},
 	{
 		"name": "Natural Heritage Sites Passed", // The Resolution applies to the civilization, which has been told that it passed
 		"uniques": [
-			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
 		]
 	},
 	{
 		"name": "Nuclear Non-Proliferation Passed", // The Resolution applies to the civilization, which has been told that it passed
 		"uniques": [
-			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Standing Army Tax Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Cultural Heritage Sites Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Natural Heritage Sites Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Nuclear Non-Proliferation Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
 		]
 	},
 	{
