@@ -1035,7 +1035,7 @@
 	// Tutorials
 	// assets/dlc/expansion2/gameplay/xml/text/en_us/civ5gametextinfos_civilopedia_expansion2.xml
 	{
-        "name": "Tutorial Task: [You Can Build a Trade Unit]",
+        "name": "Tutorial Task: [You Can Build a Trade Unit!]",
         "presentation": "Floating",
         "civilopediaText":[
 			{ "text": "You Can Build a Trade Unit!", "centered": true, "header": 5 },
@@ -1048,12 +1048,12 @@
 		],
         "uniques": [
             "Only available <if tutorials are enabled> <with [Trade Route]>",
-            "Unavailable <if tutorial [You Can Build a Trade Unit] is completed>"
+            "Unavailable <if tutorial [You Can Build a Trade Unit!] is completed>"
         ],
         "choices": [
             {
                 "text":"Got it",
-                "uniques": ["Mark tutorial [You Can Build a Trade Unit] complete"]
+                "uniques": ["Mark tutorial [You Can Build a Trade Unit!] complete"]
             }
         ]
     },
