@@ -2505,8 +2505,8 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only when there is a second one
 		]
 	},
 	{
@@ -2514,8 +2514,8 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only when there is a second one
 		]
 	},
 	{
@@ -2523,8 +2523,8 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only when there is a second one
 		]
 	},
 	{
@@ -2532,8 +2532,8 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia"
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only when there is a second one
 		]
 	},
 
