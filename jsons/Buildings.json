@@ -2005,14 +2005,13 @@
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
-			"Unbuildable",
+			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>"
 		],
 		"requiredTech": "Printing Press",
 		"civilopediaText": [
 			{ "text": "The World Congress is founded in the capital of the first civilization to discover Printing Press after meeting every other major civilization." },
-			{ "text": "Printing Press", "link": "Technology/Printing Press" },
 			{ "text": "If no civilization meets these conditions, the World Congress is founded when any civilization reaches the Industrial era." },
 			{ "separator": true },
 			{ "text": "Every [30] turns, adjusted by game speed, the World Congress holds a session, and each major civilization casts one vote for a Resolution or an International Project, or for none of them. The option with the most votes passes." },
