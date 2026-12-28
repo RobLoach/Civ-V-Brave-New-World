@@ -171,7 +171,7 @@
 
 	// World Congress Delegates. @see GlobalUniques.json
 	{
-		"name": "Delegate",
+		"name": "Delegates",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Cannot be traded <hidden from users>",
