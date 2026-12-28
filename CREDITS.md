@@ -160,3 +160,7 @@
 - [Winged Hussar](https://www.dakkadakka.com/gallery/895280-Primaris,%20Winged%20Hussar.html) by Unknown
 - [Zoo](https://www.flaticon.com/free-icon/elephant_1419285) by Freepik - Flaticon
 - [Accumulated Culture](https://thenounproject.com/icon/music-5611/) by Naomi Atkinson
+- [World Congress](https://thenounproject.com/icon/congress-2952587/) by Adrien Coquet from NounProject.com
+- [International Games](https://thenounproject.com/icon/olympic-8090931/) by sentya irma from NounProject.com
+- [World's Fair](https://thenounproject.com/icon/ferris-wheel-4652803/) by Athok from NounProject.com
+- [International Space Station Project](https://thenounproject.com/icon/earth-planet-6878143/) by verry poernomo from NounProject.com

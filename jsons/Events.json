@@ -1276,5 +1276,134 @@
                 "uniques": ["Mark tutorial [Your Great Works are World-Renowned!] complete"]
             }
         ]
-    }
+    },
+
+	// World Congress Option: Asked once, at the start of the game. @see GlobalUniques.json
+	{
+		"name": "World Congress Option",
+		"text": "World Congress\n\nWould you like to play with the World Congress?\n\nCivilizations vote in it on International Projects, and are rewarded for contributing to them. Your choice applies to every civilization, for the whole game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Play with the World Congress",
+				"uniques": [
+					"Gain a free [World Congress Enabled] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Play without the World Congress",
+				"uniques": [
+					"Gain a free [World Congress Disabled] [in capital] <hidden from users>",
+					"Comment [The United Nations can still be founded, for a Diplomatic Victory]"
+				]
+			}
+		]
+	},
+
+	// World Congress Sessions. @see GlobalUniques.json
+	{
+		"name": "World Congress Session",
+		"text": "World Congress\n\nThe World Congress has convened. Which International Project should the world take on?\n\nThe option with the most votes wins. Every civilization can then contribute [Production] towards the project, and is rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "World's Fair",
+				"uniques": [
+					"Only available <if [World's Fair Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [World's Fair Vote] [in capital] <hidden from users>",
+					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed]",
+					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy]",
+					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed]",
+					"[+300]% weight to this choice for AI decisions",
+					"[+100]% weight to this choice for AI decisions <when not in a Golden Age>"
+				]
+			},
+			{
+				"text": "International Games",
+				"uniques": [
+					"Only available <if [International Games Proposal] is constructed by anybody> <if [International Games Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [International Games Vote] [in capital] <hidden from users>",
+					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy]",
+					"Comment [Won Medals (a full share of the cost): [+3 Happiness]]",
+					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]]",
+					"[+300]% weight to this choice for AI decisions",
+					"[+100]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[+100]% weight to this choice for AI decisions <when number of [[Tourism] Per Turn] is more than [20]>"
+				]
+			},
+			{
+				"text": "International Space Station Project",
+				"uniques": [
+					"Only available <if [International Space Station Proposal] is constructed by anybody> <if [International Space Station Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [International Space Station Vote] [in capital] <hidden from users>",
+					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital]",
+					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]]",
+					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed]",
+					"[+300]% weight to this choice for AI decisions",
+					"[+100]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
+				]
+			},
+			{
+				"text": "None of these",
+				"uniques": [
+					"Gain a free [No International Project Vote] [in capital] <hidden from users>",
+					"[+100]% weight to this choice for AI decisions <when at war>"
+				]
+			}
+		]
+	},
+
+	// World Congress Announcements. @see GlobalUniques.json
+	{
+		"name": "World Congress Founded",
+		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and each civilization will vote on the International Projects that have been proposed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [World Congress Member] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World's Fair Passed",
+		"text": "World Congress\n\nThe World Congress has passed the Resolution for the [World's Fair]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [World's Fair Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: International Games Passed",
+		"text": "World Congress\n\nThe World Congress has passed the Resolution for the [International Games]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [International Games Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: International Space Station Passed",
+		"text": "World Congress\n\nThe World Congress has passed the Resolution for the [International Space Station Project]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Gain a free [International Space Station Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	}
 ]
