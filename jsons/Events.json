@@ -1303,14 +1303,14 @@
 	// World Congress Sessions. @see GlobalUniques.json
 	{
 		"name": "World Congress Session",
-		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nThe option with the most votes passes. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
+		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nAll of your Delegates vote for the option you choose, and the option with the most votes passes. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "World's Fair",
 				"uniques": [
 					"Only available <if [World's Fair Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [World's Fair Vote] [in capital] <hidden from users>",
+					"Set [World's Fair Vote] to [Delegate] <hidden from users>",
 					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed] <Civilopedia link [Tutorial/Golden Age]>",
@@ -1322,7 +1322,7 @@
 				"text": "International Games",
 				"uniques": [
 					"Only available <if [International Games Proposal] is constructed by anybody> <if [International Games Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [International Games Vote] [in capital] <hidden from users>",
+					"Set [International Games Vote] to [Delegate] <hidden from users>",
 					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
 					"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
 					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
@@ -1335,7 +1335,7 @@
 				"text": "International Space Station Project",
 				"uniques": [
 					"Only available <if [International Space Station Proposal] is constructed by anybody> <if [International Space Station Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [International Space Station Vote] [in capital] <hidden from users>",
+					"Set [International Space Station Vote] to [Delegate] <hidden from users>",
 					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
 					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
 					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed] <Civilopedia link [Tutorial/Science]>",
@@ -1347,7 +1347,7 @@
 				"text": "Standing Army Tax",
 				"uniques": [
 					"Only available <if [Standing Army Tax Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [Standing Army Tax Vote] [in capital] <hidden from users>",
+					"Set [Standing Army Tax Vote] to [Delegate] <hidden from users>",
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>"
 				]
@@ -1356,7 +1356,7 @@
 				"text": "Repeal [Standing Army Tax]",
 				"uniques": [
 					"Only available <if [Standing Army Tax Passed] is constructed by anybody> <hidden from users>",
-					"Gain a free [Standing Army Tax Vote] [in capital] <hidden from users>",
+					"Set [Standing Army Tax Vote] to [Delegate] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>"
@@ -1366,7 +1366,7 @@
 				"text": "Cultural Heritage Sites",
 				"uniques": [
 					"Only available <if [Cultural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [Cultural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Set [Cultural Heritage Sites Vote] to [Delegate] <hidden from users>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"[+300]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [2]>"
 				]
@@ -1375,7 +1375,7 @@
 				"text": "Repeal [Cultural Heritage Sites]",
 				"uniques": [
 					"Only available <if [Cultural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
-					"Gain a free [Cultural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Set [Cultural Heritage Sites Vote] to [Delegate] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"[+100]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>"
@@ -1385,7 +1385,7 @@
 				"text": "Natural Heritage Sites",
 				"uniques": [
 					"Only available <if [Natural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [Natural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Set [Natural Heritage Sites Vote] to [Delegate] <hidden from users>",
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"[+300]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>"
 				]
@@ -1394,7 +1394,7 @@
 				"text": "Repeal [Natural Heritage Sites]",
 				"uniques": [
 					"Only available <if [Natural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
-					"Gain a free [Natural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Set [Natural Heritage Sites Vote] to [Delegate] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"[+100]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is equal to [0]>"
@@ -1404,7 +1404,7 @@
 				"text": "Arts Funding",
 				"uniques": [
 					"Only available <if [Arts Funding Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [Arts Funding Vote] [in capital] <hidden from users>",
+					"Set [Arts Funding Vote] to [Delegate] <hidden from users>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
@@ -1414,7 +1414,7 @@
 				"text": "Repeal [Arts Funding]",
 				"uniques": [
 					"Only available <if [Arts Funding Passed] is constructed by anybody> <hidden from users>",
-					"Gain a free [Arts Funding Vote] [in capital] <hidden from users>",
+					"Set [Arts Funding Vote] to [Delegate] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -1425,7 +1425,7 @@
 				"text": "Sciences Funding",
 				"uniques": [
 					"Only available <if [Sciences Funding Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [Sciences Funding Vote] [in capital] <hidden from users>",
+					"Set [Sciences Funding Vote] to [Delegate] <hidden from users>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
@@ -1435,7 +1435,7 @@
 				"text": "Repeal [Sciences Funding]",
 				"uniques": [
 					"Only available <if [Sciences Funding Passed] is constructed by anybody> <hidden from users>",
-					"Gain a free [Sciences Funding Vote] [in capital] <hidden from users>",
+					"Set [Sciences Funding Vote] to [Delegate] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -1446,7 +1446,7 @@
 				"text": "Historical Landmarks",
 				"uniques": [
 					"Only available <if [Historical Landmarks Proposal] is constructed by anybody> <if [Historical Landmarks Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [Historical Landmarks Vote] [in capital] <hidden from users>",
+					"Set [Historical Landmarks Vote] to [Delegate] <hidden from users>",
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
 					"[+300]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [0]>"
@@ -1456,7 +1456,7 @@
 				"text": "Repeal [Historical Landmarks]",
 				"uniques": [
 					"Only available <if [Historical Landmarks Passed] is constructed by anybody> <hidden from users>",
-					"Gain a free [Historical Landmarks Vote] [in capital] <hidden from users>",
+					"Set [Historical Landmarks Vote] to [Delegate] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
@@ -1467,7 +1467,7 @@
 				"text": "Nuclear Non-Proliferation",
 				"uniques": [
 					"Only available <when nuclear weapons are enabled> <if [Nuclear Non-Proliferation Proposal] is constructed by anybody> <if [Nuclear Non-Proliferation Passed] is not constructed by anybody> <hidden from users>",
-					"Gain a free [Nuclear Non-Proliferation Vote] [in capital] <hidden from users>",
+					"Set [Nuclear Non-Proliferation Vote] to [Delegate] <hidden from users>",
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
 					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>"
@@ -1477,7 +1477,7 @@
 				"text": "Repeal [Nuclear Non-Proliferation]",
 				"uniques": [
 					"Only available <if [Nuclear Non-Proliferation Passed] is constructed by anybody> <hidden from users>",
-					"Gain a free [Nuclear Non-Proliferation Vote] [in capital] <hidden from users>",
+					"Set [Nuclear Non-Proliferation Vote] to [Delegate] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
@@ -1487,7 +1487,7 @@
 			{
 				"text": "None of these",
 				"uniques": [
-					"Gain a free [No Resolution Vote] [in capital] <hidden from users>",
+					"Set [No Resolution Vote] to [Delegate] <hidden from users>",
 					"[+100]% weight to this choice for AI decisions <when at war>"
 				]
 			}
@@ -1497,7 +1497,7 @@
 	// World Congress Announcements. @see GlobalUniques.json
 	{
 		"name": "World Congress Founded",
-		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and each civilization will vote for a Resolution or an International Project.",
+		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and each civilization will vote for a Resolution or an International Project. Each Delegate is one vote, and allied City-States provide more of them from the Industrial era.",
 		"presentation": "Alert",
 		"choices": [
 			// Popups can't show a calculated number, so there is one choice per game speed, and only the one that applies is shown
