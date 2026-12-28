@@ -422,12 +422,13 @@
 			"Landmark"
 		],
         "uniques": [
-			"Generated on every [250] tiles",
+			"Generated on every [350] tiles", // Ancient ruins leave some behind too. @see GlobalUniques.json
 			"Not shown on world screen",
 			"Cannot be traded <hidden from users>"
 		],
 		"civilopediaText": [
 			{ "text": "[Antiquity Site]s can be dug up for [Artifact]s, or turned into [Landmark]s, by [Archaeologist]s." },
+			{ "text": "Some are left behind where [Ancient ruins] were explored." },
 			{ "separator": true },
 			{ "text": "Archaeologist", "link": "Unit/Archaeologist" },
 			{ "text": "See also" },
