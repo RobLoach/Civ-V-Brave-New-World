@@ -1348,7 +1348,7 @@
 				"uniques": [
 					"Only available <if [Standing Army Tax Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Standing Army Tax Vote] [in capital] <hidden from users>",
-					"Comment [[+25]% unit maintenance costs]",
+					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>"
 				]
 			},
@@ -1357,8 +1357,8 @@
 				"uniques": [
 					"Only available <if [Standing Army Tax Passed] is constructed by anybody> <hidden from users>",
 					"Gain a free [Standing Army Tax Vote] [in capital] <hidden from users>",
-					"Comment [Ends this Resolution:]",
-					"Comment [[+25]% unit maintenance costs]",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>"
 				]
 			},
@@ -1367,7 +1367,7 @@
 				"uniques": [
 					"Only available <if [Cultural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Cultural Heritage Sites Vote] [in capital] <hidden from users>",
-					"Comment [[+3 Culture] from every [World Wonder]]",
+					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"[+300]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [2]>"
 				]
 			},
@@ -1376,8 +1376,8 @@
 				"uniques": [
 					"Only available <if [Cultural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
 					"Gain a free [Cultural Heritage Sites Vote] [in capital] <hidden from users>",
-					"Comment [Ends this Resolution:]",
-					"Comment [[+3 Culture] from every [World Wonder]]",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"[+100]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>"
 				]
 			},
@@ -1386,7 +1386,7 @@
 				"uniques": [
 					"Only available <if [Natural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Natural Heritage Sites Vote] [in capital] <hidden from users>",
-					"Comment [[+5 Culture] from every [Natural Wonder]]",
+					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"[+300]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>"
 				]
 			},
@@ -1395,8 +1395,8 @@
 				"uniques": [
 					"Only available <if [Natural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
 					"Gain a free [Natural Heritage Sites Vote] [in capital] <hidden from users>",
-					"Comment [Ends this Resolution:]",
-					"Comment [[+5 Culture] from every [Natural Wonder]]",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"[+100]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is equal to [0]>"
 				]
 			},
@@ -1405,8 +1405,8 @@
 				"uniques": [
 					"Only available <if [Arts Funding Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Arts Funding Vote] [in capital] <hidden from users>",
-					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster]",
-					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower]",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
 				]
 			},
@@ -1415,9 +1415,9 @@
 				"uniques": [
 					"Only available <if [Arts Funding Passed] is constructed by anybody> <hidden from users>",
 					"Gain a free [Arts Funding Vote] [in capital] <hidden from users>",
-					"Comment [Ends this Resolution:]",
-					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster]",
-					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower]",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
 				]
 			},
@@ -1426,8 +1426,8 @@
 				"uniques": [
 					"Only available <if [Sciences Funding Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Sciences Funding Vote] [in capital] <hidden from users>",
-					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster]",
-					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower]",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
 				]
 			},
@@ -1436,9 +1436,9 @@
 				"uniques": [
 					"Only available <if [Sciences Funding Passed] is constructed by anybody> <hidden from users>",
 					"Gain a free [Sciences Funding Vote] [in capital] <hidden from users>",
-					"Comment [Ends this Resolution:]",
-					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster]",
-					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower]",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+200]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
 				]
 			},
@@ -1447,8 +1447,8 @@
 				"uniques": [
 					"Only available <if [Historical Landmarks Proposal] is constructed by anybody> <if [Historical Landmarks Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Historical Landmarks Vote] [in capital] <hidden from users>",
-					"Comment [[+2 Culture] from every [Great Improvement]]",
-					"Comment [[+4 Culture] from every [Landmark]]",
+					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
 					"[+300]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [0]>"
 				]
 			},
@@ -1457,9 +1457,9 @@
 				"uniques": [
 					"Only available <if [Historical Landmarks Passed] is constructed by anybody> <hidden from users>",
 					"Gain a free [Historical Landmarks Vote] [in capital] <hidden from users>",
-					"Comment [Ends this Resolution:]",
-					"Comment [[+2 Culture] from every [Great Improvement]]",
-					"Comment [[+4 Culture] from every [Landmark]]",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
 					"[+100]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>"
 				]
 			},
@@ -1468,8 +1468,8 @@
 				"uniques": [
 					"Only available <when nuclear weapons are enabled> <if [Nuclear Non-Proliferation Proposal] is constructed by anybody> <if [Nuclear Non-Proliferation Passed] is not constructed by anybody> <hidden from users>",
 					"Gain a free [Nuclear Non-Proliferation Vote] [in capital] <hidden from users>",
-					"Comment [Cannot build [Atomic Bomb] units]",
-					"Comment [Cannot build [Nuclear Missile] units]",
+					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
+					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
 					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>"
 				]
 			},
@@ -1478,9 +1478,9 @@
 				"uniques": [
 					"Only available <if [Nuclear Non-Proliferation Passed] is constructed by anybody> <hidden from users>",
 					"Gain a free [Nuclear Non-Proliferation Vote] [in capital] <hidden from users>",
-					"Comment [Ends this Resolution:]",
-					"Comment [Cannot build [Atomic Bomb] units]",
-					"Comment [Cannot build [Nuclear Missile] units]",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
+					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
 					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>"
 				]
 			},
@@ -1500,9 +1500,43 @@
 		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and each civilization will vote for a Resolution or an International Project.",
 		"presentation": "Alert",
 		"choices": [
+			// Popups can't show a calculated number, so there is one choice per game speed, and only the one that applies is shown
 			{
 				"text": "Continue",
 				"uniques": [
+					"Only available <when number of [Speed modifier for [Production]] is equal to [67]> <hidden from users>",
+					"Comment [At this game speed, that is every [20] turns] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Congress Member] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue",
+				"uniques": [
+					"Only available <when number of [Speed modifier for [Production]] is equal to [100]> <hidden from users>",
+					"Comment [At this game speed, that is every [30] turns] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Congress Member] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue",
+				"uniques": [
+					"Only available <when number of [Speed modifier for [Production]] is equal to [150]> <hidden from users>",
+					"Comment [At this game speed, that is every [45] turns] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Congress Member] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue",
+				"uniques": [
+					"Only available <when number of [Speed modifier for [Production]] is equal to [300]> <hidden from users>",
+					"Comment [At this game speed, that is every [90] turns] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Congress Member] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue",
+				"uniques": [
+					"Only available <when number of [Speed modifier for [Production]] is different than [67]> <when number of [Speed modifier for [Production]] is different than [100]> <when number of [Speed modifier for [Production]] is different than [150]> <when number of [Speed modifier for [Production]] is different than [300]> <hidden from users>",
 					"Gain a free [World Congress Member] [in capital] <hidden from users>"
 				]
 			}
@@ -1516,6 +1550,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World's Fair Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1529,6 +1564,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [International Games Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1542,6 +1578,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [International Space Station Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1555,7 +1592,8 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [[+25]% unit maintenance costs]",
+					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Standing Army Tax Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1569,7 +1607,8 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [[+3 Culture] from every [World Wonder]]",
+					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Cultural Heritage Sites Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1583,7 +1622,8 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [[+5 Culture] from every [Natural Wonder]]",
+					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Natural Heritage Sites Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1597,8 +1637,9 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster]",
-					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower]",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Arts Funding Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1612,8 +1653,9 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster]",
-					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower]",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Sciences Funding Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1627,8 +1669,9 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [[+2 Culture] from every [Great Improvement]]",
-					"Comment [[+4 Culture] from every [Landmark]]",
+					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Historical Landmarks Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1642,8 +1685,9 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Cannot build [Atomic Bomb] units]",
-					"Comment [Cannot build [Nuclear Missile] units]",
+					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
+					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1657,6 +1701,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Standing Army Tax Passed] [in capital] <hidden from users>",
 					"Gain a free [Standing Army Tax Repealed] [in capital] <hidden from users>"
 				]
@@ -1671,6 +1716,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Cultural Heritage Sites Passed] [in capital] <hidden from users>",
 					"Gain a free [Cultural Heritage Sites Repealed] [in capital] <hidden from users>"
 				]
@@ -1685,6 +1731,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Natural Heritage Sites Passed] [in capital] <hidden from users>",
 					"Gain a free [Natural Heritage Sites Repealed] [in capital] <hidden from users>"
 				]
@@ -1699,6 +1746,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Arts Funding Passed] [in capital] <hidden from users>",
 					"Gain a free [Arts Funding Repealed] [in capital] <hidden from users>"
 				]
@@ -1713,6 +1761,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Sciences Funding Passed] [in capital] <hidden from users>",
 					"Gain a free [Sciences Funding Repealed] [in capital] <hidden from users>"
 				]
@@ -1727,6 +1776,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Historical Landmarks Passed] [in capital] <hidden from users>",
 					"Gain a free [Historical Landmarks Repealed] [in capital] <hidden from users>"
 				]
@@ -1741,6 +1791,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>",
 					"Gain a free [Nuclear Non-Proliferation Repealed] [in capital] <hidden from users>"
 				]
