@@ -1981,21 +1981,6 @@
 		]
 	},
 
-	// Policy: Cultural Revolution
-	{
-		"name": "Cultural Revolution", // @see Policies.json
-		"cost": 1,
-		"uniques": [
-			"Moves to new capital when capital changes <hidden from users>",
-			"Unsellable <hidden from users>",
-			"Only available <in cities with a [Palace]> <hidden from users>",
-			"Only available <after adopting [Cultural Revolution]>",
-			"Automatically built in all cities where it is buildable <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Moves to new capital when capital changes <hidden from users>"
-		]
-	},
-
 	// World Congress
 	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)
 	// Founded by the first civilization to discover Printing Press after meeting every other major civilization. @see GlobalUniques.json
