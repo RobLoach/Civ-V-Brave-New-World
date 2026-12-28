@@ -2029,6 +2029,16 @@
 			{ "text": "[+3 Culture] from every [World Wonder]" },
 			{ "text": "Natural Heritage Sites", "header": 5 },
 			{ "text": "[+5 Culture] from every [Natural Wonder]" },
+			{ "text": "Arts Funding", "header": 5 },
+			{ "text": "[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster" },
+			{ "text": "[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower" },
+			{ "text": "Sciences Funding", "header": 5 },
+			{ "text": "[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster" },
+			{ "text": "[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower" },
+			{ "text": "Historical Landmarks", "header": 5 },
+			{ "text": "Requires a civilization to discover Archaeology", "link": "Technology/Archaeology" },
+			{ "text": "[+2 Culture] from every [Great Improvement]" },
+			{ "text": "[+4 Culture] from every [Landmark]" },
 			{ "text": "Nuclear Non-Proliferation", "header": 5 },
 			{ "text": "Requires a civilization to discover Advanced Ballistics", "link": "Technology/Advanced Ballistics" },
 			{ "text": "Cannot build [Atomic Bomb] units" },
@@ -2215,6 +2225,15 @@
 		]
 	},
 	{
+		"name": "Historical Landmarks Proposal", // A civilization has discovered Archaeology
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
 		"name": "Nuclear Non-Proliferation Proposal", // A civilization has discovered Advanced Ballistics
 		"uniques": [
 			"Unbuildable",
@@ -2275,6 +2294,36 @@
 	},
 	{
 		"name": "Natural Heritage Sites Vote", // The civilization voted for the Natural Heritage Sites
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Arts Funding Vote", // The civilization voted for Arts Funding
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Sciences Funding Vote", // The civilization voted for Sciences Funding
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Historical Landmarks Vote", // The civilization voted for the Historical Landmarks
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
@@ -2370,6 +2419,36 @@
 		]
 	},
 	{
+		"name": "Arts Funding Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Sciences Funding Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Historical Landmarks Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
 		"name": "Nuclear Non-Proliferation Passed", // The Resolution applies to the civilization, which has been told that it passed
 		"uniques": [
 			"Unbuildable",
@@ -2401,6 +2480,36 @@
 	},
 	{
 		"name": "Natural Heritage Sites Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Arts Funding Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Sciences Funding Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Historical Landmarks Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",

@@ -1401,6 +1401,69 @@
 				]
 			},
 			{
+				"text": "Arts Funding",
+				"uniques": [
+					"Only available <if [Arts Funding Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [Arts Funding Vote] [in capital] <hidden from users>",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster]",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower]",
+					"[+200]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
+				]
+			},
+			{
+				"text": "Repeal [Arts Funding]",
+				"uniques": [
+					"Only available <if [Arts Funding Passed] is constructed by anybody> <hidden from users>",
+					"Gain a free [Arts Funding Vote] [in capital] <hidden from users>",
+					"Comment [Ends this Resolution:]",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster]",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower]",
+					"[+200]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
+				]
+			},
+			{
+				"text": "Sciences Funding",
+				"uniques": [
+					"Only available <if [Sciences Funding Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [Sciences Funding Vote] [in capital] <hidden from users>",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster]",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower]",
+					"[+200]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
+				]
+			},
+			{
+				"text": "Repeal [Sciences Funding]",
+				"uniques": [
+					"Only available <if [Sciences Funding Passed] is constructed by anybody> <hidden from users>",
+					"Gain a free [Sciences Funding Vote] [in capital] <hidden from users>",
+					"Comment [Ends this Resolution:]",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster]",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower]",
+					"[+200]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
+				]
+			},
+			{
+				"text": "Historical Landmarks",
+				"uniques": [
+					"Only available <if [Historical Landmarks Proposal] is constructed by anybody> <if [Historical Landmarks Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [Historical Landmarks Vote] [in capital] <hidden from users>",
+					"Comment [[+2 Culture] from every [Great Improvement]]",
+					"Comment [[+4 Culture] from every [Landmark]]",
+					"[+300]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [0]>"
+				]
+			},
+			{
+				"text": "Repeal [Historical Landmarks]",
+				"uniques": [
+					"Only available <if [Historical Landmarks Passed] is constructed by anybody> <hidden from users>",
+					"Gain a free [Historical Landmarks Vote] [in capital] <hidden from users>",
+					"Comment [Ends this Resolution:]",
+					"Comment [[+2 Culture] from every [Great Improvement]]",
+					"Comment [[+4 Culture] from every [Landmark]]",
+					"[+100]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>"
+				]
+			},
+			{
 				"text": "Nuclear Non-Proliferation",
 				"uniques": [
 					"Only available <when nuclear weapons are enabled> <if [Nuclear Non-Proliferation Proposal] is constructed by anybody> <if [Nuclear Non-Proliferation Passed] is not constructed by anybody> <hidden from users>",
@@ -1527,6 +1590,51 @@
 		]
 	},
 	{
+		"name": "World Congress: Arts Funding Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Arts Funding]. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster]",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower]",
+					"Gain a free [Arts Funding Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Sciences Funding Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Sciences Funding]. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster]",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower]",
+					"Gain a free [Sciences Funding Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Historical Landmarks Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Historical Landmarks]. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [[+2 Culture] from every [Great Improvement]]",
+					"Comment [[+4 Culture] from every [Landmark]]",
+					"Gain a free [Historical Landmarks Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: Nuclear Non-Proliferation Passed",
 		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Nuclear Non-Proliferation]. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
@@ -1579,6 +1687,48 @@
 				"uniques": [
 					"Remove [Natural Heritage Sites Passed] [in capital] <hidden from users>",
 					"Gain a free [Natural Heritage Sites Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Arts Funding Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Arts Funding]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Remove [Arts Funding Passed] [in capital] <hidden from users>",
+					"Gain a free [Arts Funding Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Sciences Funding Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Sciences Funding]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Remove [Sciences Funding Passed] [in capital] <hidden from users>",
+					"Gain a free [Sciences Funding Repealed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Historical Landmarks Repealed",
+		"text": "World Congress\n\nThe World Congress has repealed a Resolution: [Historical Landmarks]. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Remove [Historical Landmarks Passed] [in capital] <hidden from users>",
+					"Gain a free [Historical Landmarks Repealed] [in capital] <hidden from users>"
 				]
 			}
 		]
