@@ -1543,6 +1543,32 @@
 		]
 	},
 	{
+		"name": "World Congress: New Host",
+		"text": "World Congress\n\nYou have the most Delegates, so the World Congress has moved to your capital. The host has extra Delegates.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [The civilization with the most Delegates becomes the host] <Civilopedia link [Resource/Delegate]>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Former Host",
+		"text": "World Congress\n\nAnother civilization has more Delegates than you, so you no longer host the World Congress. A new host is chosen when the World Congress enters an era.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [The civilization with the most Delegates becomes the host] <Civilopedia link [Resource/Delegate]>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: World's Fair Passed",
 		"text": "World Congress\n\nThe World Congress has passed the Resolution for the [World's Fair]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
 		"presentation": "Alert",

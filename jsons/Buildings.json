@@ -1984,7 +1984,7 @@
 	// World Congress
 	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)
 	// Founded by the first civilization to discover Printing Press after meeting every other major civilization. @see GlobalUniques.json
-	// TODO: Diplomats, choosing the host, and the other Resolutions. https://github.com/RobLoach/Civ-V-Brave-New-World/issues/23
+	// TODO: Diplomats, voting for the host, and the other Resolutions. https://github.com/RobLoach/Civ-V-Brave-New-World/issues/23
 	{
 		"name": "World Congress",
 		"buildingType": "Wonder",
@@ -1992,7 +1992,8 @@
 		"uniques": [
 			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>"
+			"Moves to new capital when capital changes <hidden from users>",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only from the former host, once there is a new one
 		],
 		"requiredTech": "Printing Press",
 		"civilopediaText": [
@@ -2004,6 +2005,8 @@
 			{ "text": "Delegates", "header": 4 },
 			{ "text": "Each Delegate is one vote, and all of a civilization's Delegates vote for the option it chooses." },
 			{ "text": "The World Congress enters an era when at least half of the civilizations reach it, or when any civilization reaches the next one." },
+			{ "text": "At the first session after the World Congress enters an era, the civilization with the most Delegates becomes the host. The current host wins ties." },
+			{ "text": "The host no longer changes once the World Congress becomes the United Nations." },
 			{ "text": "Delegate", "link": "Resource/Delegate" },
 			{ "text": "International Projects", "header": 4 },
 			{ "text": "Once an International Project passes, every civilization can contribute [Production] towards it." },
