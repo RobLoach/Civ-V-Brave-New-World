@@ -1281,7 +1281,7 @@
 	// World Congress Option: Asked once, at the start of the game. @see GlobalUniques.json
 	{
 		"name": "World Congress Option",
-		"text": "World Congress\n\nWould you like to play with the World Congress?\n\nCivilizations vote in it on International Projects, and are rewarded for contributing to them. Your choice applies to every civilization, for the whole game.",
+		"text": "World Congress\n\nWould you like to play with the World Congress?\n\nCivilizations vote in it on Resolutions that apply to everyone, and on International Projects that reward those who contribute to them. Your choice applies to every civilization, for the whole game.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1303,7 +1303,7 @@
 	// World Congress Sessions. @see GlobalUniques.json
 	{
 		"name": "World Congress Session",
-		"text": "World Congress\n\nThe World Congress has convened. Which International Project should the world take on?\n\nThe option with the most votes wins. Every civilization can then contribute [Production] towards the project, and is rewarded by how much it contributed.",
+		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nThe option with the most votes passes. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization for the rest of the game.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1344,9 +1344,46 @@
 				]
 			},
 			{
+				"text": "Standing Army Tax",
+				"uniques": [
+					"Only available <if [Standing Army Tax Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [Standing Army Tax Vote] [in capital] <hidden from users>",
+					"Comment [[+25]% unit maintenance costs]",
+					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>"
+				]
+			},
+			{
+				"text": "Cultural Heritage Sites",
+				"uniques": [
+					"Only available <if [Cultural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [Cultural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Comment [[+3 Culture] from every [World Wonder]]",
+					"[+300]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [2]>"
+				]
+			},
+			{
+				"text": "Natural Heritage Sites",
+				"uniques": [
+					"Only available <if [Natural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [Natural Heritage Sites Vote] [in capital] <hidden from users>",
+					"Comment [[+5 Culture] from every [Natural Wonder]]",
+					"[+300]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>"
+				]
+			},
+			{
+				"text": "Nuclear Non-Proliferation",
+				"uniques": [
+					"Only available <when nuclear weapons are enabled> <if [Nuclear Non-Proliferation Proposal] is constructed by anybody> <if [Nuclear Non-Proliferation Passed] is not constructed by anybody> <hidden from users>",
+					"Gain a free [Nuclear Non-Proliferation Vote] [in capital] <hidden from users>",
+					"Comment [Cannot build [Atomic Bomb] units]",
+					"Comment [Cannot build [Nuclear Missile] units]",
+					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>"
+				]
+			},
+			{
 				"text": "None of these",
 				"uniques": [
-					"Gain a free [No International Project Vote] [in capital] <hidden from users>",
+					"Gain a free [No Resolution Vote] [in capital] <hidden from users>",
 					"[+100]% weight to this choice for AI decisions <when at war>"
 				]
 			}
@@ -1356,7 +1393,7 @@
 	// World Congress Announcements. @see GlobalUniques.json
 	{
 		"name": "World Congress Founded",
-		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and each civilization will vote on the International Projects that have been proposed.",
+		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and each civilization will vote for a Resolution or an International Project.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1402,6 +1439,63 @@
 				"text": "Continue",
 				"uniques": [
 					"Gain a free [International Space Station Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Standing Army Tax Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Standing Army Tax]. It applies to every civilization for the rest of the game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [[+25]% unit maintenance costs]",
+					"Gain a free [Standing Army Tax Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Cultural Heritage Sites Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Cultural Heritage Sites]. It applies to every civilization for the rest of the game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [[+3 Culture] from every [World Wonder]]",
+					"Gain a free [Cultural Heritage Sites Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Natural Heritage Sites Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Natural Heritage Sites]. It applies to every civilization for the rest of the game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [[+5 Culture] from every [Natural Wonder]]",
+					"Gain a free [Natural Heritage Sites Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Nuclear Non-Proliferation Passed",
+		"text": "World Congress\n\nThe World Congress has passed a Resolution: [Nuclear Non-Proliferation]. It applies to every civilization for the rest of the game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Cannot build [Atomic Bomb] units]",
+					"Comment [Cannot build [Nuclear Missile] units]",
+					"Gain a free [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>"
 				]
 			}
 		]

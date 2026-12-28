@@ -1999,7 +1999,7 @@
 	// World Congress
 	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)
 	// Founded by the first civilization to discover Printing Press after meeting every other major civilization. @see GlobalUniques.json
-	// TODO: Delegates, City-State votes, host bonuses and the other Resolutions. https://github.com/RobLoach/Civ-V-Brave-New-World/issues/23
+	// TODO: Delegates, City-State votes, host bonuses, repealing and the other Resolutions. https://github.com/RobLoach/Civ-V-Brave-New-World/issues/23
 	{
 		"name": "World Congress",
 		"buildingType": "Wonder",
@@ -2015,10 +2015,24 @@
 			{ "text": "Printing Press", "link": "Technology/Printing Press" },
 			{ "text": "If no civilization meets these conditions, the World Congress is founded when any civilization reaches the Industrial era." },
 			{ "separator": true },
-			{ "text": "Every [30] turns, adjusted by game speed, the World Congress holds a session, and each major civilization casts one vote for the next International Project, or for none of them. The option with the most votes wins, and every civilization can then contribute [Production] towards the project." },
+			{ "text": "Every [30] turns, adjusted by game speed, the World Congress holds a session, and each major civilization casts one vote for a Resolution or an International Project, or for none of them. The option with the most votes passes." },
+			{ "text": "International Projects", "header": 4 },
+			{ "text": "Once an International Project passes, every civilization can contribute [Production] towards it." },
 			{ "text": "World's Fair", "link": "Wonder/World's Fair" },
 			{ "text": "International Games", "link": "Wonder/International Games" },
 			{ "text": "International Space Station Project", "link": "Wonder/International Space Station Project" },
+			{ "text": "Resolutions", "header": 4 },
+			{ "text": "Once a Resolution passes, it applies to every civilization for the rest of the game." },
+			{ "text": "Standing Army Tax", "header": 5 },
+			{ "text": "[+25]% unit maintenance costs" },
+			{ "text": "Cultural Heritage Sites", "header": 5 },
+			{ "text": "[+3 Culture] from every [World Wonder]" },
+			{ "text": "Natural Heritage Sites", "header": 5 },
+			{ "text": "[+5 Culture] from every [Natural Wonder]" },
+			{ "text": "Nuclear Non-Proliferation", "header": 5 },
+			{ "text": "Requires a civilization to discover Advanced Ballistics", "link": "Technology/Advanced Ballistics" },
+			{ "text": "Cannot build [Atomic Bomb] units" },
+			{ "text": "Cannot build [Nuclear Missile] units" },
 			{ "separator": true },
 			{ "text": "The World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
 			{ "text": "United Nations", "link": "Wonder/United Nations" },
@@ -2185,6 +2199,7 @@
 	{
 		"name": "International Games Proposal", // A civilization has discovered Radio
 		"uniques": [
+			"Proposed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2194,6 +2209,17 @@
 	{
 		"name": "International Space Station Proposal", // A civilization has discovered Satellites
 		"uniques": [
+			"Proposed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Nuclear Non-Proliferation Proposal", // A civilization has discovered Advanced Ballistics
+		"uniques": [
+			"Proposed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2231,7 +2257,47 @@
 		]
 	},
 	{
-		"name": "No International Project Vote", // The civilization voted for none of the International Projects
+		"name": "Standing Army Tax Vote", // The civilization voted for the Standing Army Tax
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Cultural Heritage Sites Vote", // The civilization voted for the Cultural Heritage Sites
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Natural Heritage Sites Vote", // The civilization voted for the Natural Heritage Sites
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Nuclear Non-Proliferation Vote", // The civilization voted for Nuclear Non-Proliferation
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "No Resolution Vote", // The civilization voted for none of them
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
@@ -2252,6 +2318,7 @@
 	{
 		"name": "World's Fair Passed", // The civilization has been told the World's Fair Resolution passed
 		"uniques": [
+			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2261,6 +2328,7 @@
 	{
 		"name": "International Games Passed", // The civilization has been told the International Games Resolution passed
 		"uniques": [
+			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
@@ -2270,6 +2338,47 @@
 	{
 		"name": "International Space Station Passed", // The civilization has been told the International Space Station Resolution passed
 		"uniques": [
+			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Standing Army Tax Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Cultural Heritage Sites Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Natural Heritage Sites Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Nuclear Non-Proliferation Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Passed Resolution <hidden from users>", // Counted to know whether there is anything left to vote on
 			"Unbuildable",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
