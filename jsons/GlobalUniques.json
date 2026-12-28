@@ -31,6 +31,11 @@
 		"Gain a free [World Congress] [in capital] <upon turn start> <for [Major] Civilizations> <starting from the [Industrial era]> <if [World Congress Enabled] is constructed by anybody> <if [World Congress] is not constructed by anybody> <hidden from users>",
 
 		// United Nations: The World Congress becomes the United Nations when any civilization reaches the Information era, or half of the civilizations reach the Atomic era. It waits while the host changes, so that the new host gets it. @see Buildings.json
+		// Each civilization has at most one of each, as they are counted. They don't move to a new capital, or else a conqueror keeps them, and are gained again instead
+		"Remove [Industrial Era Reached] [in all cities] <upon turn start> <for [Major] Civilizations> <when number of [[Industrial Era Reached] Buildings] is more than [1]> <hidden from users>",
+		"Remove [Modern Era Reached] [in all cities] <upon turn start> <for [Major] Civilizations> <when number of [[Modern Era Reached] Buildings] is more than [1]> <hidden from users>",
+		"Remove [Atomic Era Reached] [in all cities] <upon turn start> <for [Major] Civilizations> <when number of [[Atomic Era Reached] Buildings] is more than [1]> <hidden from users>",
+		"Remove [Information Era Reached] [in all cities] <upon turn start> <for [Major] Civilizations> <when number of [[Information Era Reached] Buildings] is more than [1]> <hidden from users>",
 		"Gain a free [Industrial Era Reached] [in capital] <upon turn start> <for [Major] Civilizations> <starting from the [Industrial era]> <hidden from users>",
 		"Gain a free [Modern Era Reached] [in capital] <upon turn start> <for [Major] Civilizations> <starting from the [Modern era]> <hidden from users>",
 		"Gain a free [Atomic Era Reached] [in capital] <upon turn start> <for [Major] Civilizations> <starting from the [Atomic era]> <hidden from users>",
