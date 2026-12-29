@@ -176,7 +176,7 @@
 		"uniques": [
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
-			"Not shown on world screen <if [World Congress] is not constructed by anybody>",
+			"Not shown on world screen <if [World Congress] is not constructed by anybody> <if [United Nations] is not constructed by anybody>",
 			"Doesn't generate naturally"
 		],
 		"civilopediaText": [
@@ -186,6 +186,7 @@
 			{ "text": "The host has 1 extra Delegate, or 2 from the Modern era." },
 			{ "text": "Every City-State ally provides 1 Delegate from the Industrial era, and 2 from the Atomic era." },
 			{ "text": "Every civilization with the World Ideology has 2 more Delegates." },
+			{ "text": "After every World Leader vote that elects nobody, the civilizations with the most and second most votes have 2 more Delegates." },
 			{ "separator": true },
 			{ "text": "World Congress", "link": "Wonder/World Congress" }
 		]
@@ -412,6 +413,80 @@
 	},
 	{
 		"name": "Host Votes Held",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+
+	// World Leader Vote. World Leader is 1 for the civilization that was elected. @see GlobalUniques.json and VictoryTypes.json
+	{
+		"name": "World Leader",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader First",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Top",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Second",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Bonus",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",

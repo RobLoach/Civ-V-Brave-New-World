@@ -1602,6 +1602,62 @@
 		]
 	},
 
+	// World Leader Vote. @see GlobalUniques.json
+	{
+		"name": "United Nations Founded",
+		"text": "United Nations\n\nThe United Nations has been founded. It regularly holds a World Leader vote, where all of your Delegates vote for you. The civilization elected World Leader achieves a Diplomatic Victory.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [World Leader votes: every [13] turns on [Quick], [20] on [Standard], [30] on [Epic] and [60] on [Marathon]] <Civilopedia link [Wonder/United Nations]>",
+					"Comment [To be elected, a civilization needs [60]% of the Delegates there can be: 4 for each civilization, 2 for the host and 2 for each City-State.] <Civilopedia link [Wonder/United Nations]>",
+					"Gain a free [United Nations Member] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Leader Vote: First",
+		"text": "United Nations\n\nNo civilization has been elected World Leader. You received the most votes, and gain 2 Delegates for the rest of the game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [World Leader votes: every [13] turns on [Quick], [20] on [Standard], [30] on [Epic] and [60] on [Marathon]] <Civilopedia link [Wonder/United Nations]>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Leader Vote: Second",
+		"text": "United Nations\n\nNo civilization has been elected World Leader. You received the second most votes, and gain 2 Delegates for the rest of the game.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [World Leader votes: every [13] turns on [Quick], [20] on [Standard], [30] on [Epic] and [60] on [Marathon]] <Civilopedia link [Wonder/United Nations]>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Leader Vote: Others",
+		"text": "United Nations\n\nNo civilization has been elected World Leader. The civilizations with the most and second most votes have each gained 2 Delegates.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [World Leader votes: every [13] turns on [Quick], [20] on [Standard], [30] on [Epic] and [60] on [Marathon]] <Civilopedia link [Wonder/United Nations]>"
+				]
+			}
+		]
+	},
+
 	// World Congress Announcements. @see GlobalUniques.json
 	{
 		"name": "World Congress Founded",
