@@ -1490,7 +1490,9 @@
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
 					"[+1500]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>",
-					"[-99]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>"
+					"[-99]% weight to this choice for AI decisions <if [Manhattan Project] is constructed> <before adopting [Freedom]>",
+					"[+200]% weight to this choice for AI decisions <after adopting [Freedom]>",
+					"[-94]% weight to this choice for AI decisions <after adopting [Autocracy]>"
 				]
 			},
 			{
@@ -1503,6 +1505,8 @@
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
 					"[+1500]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>",
 					"[-99]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>",
+					"[+200]% weight to this choice for AI decisions <after adopting [Autocracy]>",
+					"[-94]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					"[-95]% weight to this choice for AI decisions"
 				]
 			},
