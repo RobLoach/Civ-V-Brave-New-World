@@ -192,7 +192,7 @@
 		]
 	},
 
-	// World Congress Proposals: The number of what the host and the second proposer have proposed, and how many of the civilization's Delegates voted for each. @see Events.json
+	// World Congress Proposals: The number (listed in Events.json) of what the host and the second proposer have proposed, and how many of the civilization's Delegates voted for each. @see Events.json
 	{
 		"name": "First Proposal",
 		"resourceType": "Strategic",

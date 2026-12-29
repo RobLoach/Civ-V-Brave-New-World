@@ -1301,7 +1301,25 @@
 	},
 
 	// World Congress Sessions. @see GlobalUniques.json
-	// The same choices are used to make a proposal and to vote. A session only has the ones that were proposed. Each choice has a number, and 100 more to repeal it
+	// The same choices are used to make a proposal and to vote. A session only has the ones that were proposed
+	//
+	// World Congress Choice: Every choice has a number, as a resource can only hold a number. Add 100 to repeal a Resolution
+	//    0: None of these
+	//    1: World's Fair
+	//    2: International Games
+	//    3: International Space Station Project
+	//    4: Standing Army Tax                    104: Repeal
+	//    5: Cultural Heritage Sites              105: Repeal
+	//    6: Natural Heritage Sites               106: Repeal
+	//    7: Arts Funding                         107: Repeal
+	//    8: Sciences Funding                     108: Repeal
+	//    9: Historical Landmarks                 109: Repeal
+	//   10: Nuclear Non-Proliferation            110: Repeal
+	//   11: World Ideology: Freedom              111: Repeal
+	//   12: World Ideology: Order                112: Repeal
+	//   13: World Ideology: Autocracy            113: Repeal
+	//   14: Embargo City-States                  114: Repeal
+	// These use the same numbers: First Proposal, Second Proposal and World Congress Result. @see TileResources.json and GlobalUniques.json
 	{
 		"name": "World Congress Session",
 		"text": "World Congress\n\nWhat should the world take on?\n\nInternational Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
@@ -1700,7 +1718,7 @@
 			}
 		]
 	},
-	// World Congress Choice is the number of the choice above. During a session it is a vote, and before one it is a proposal
+	// World Congress Choice is the number of the choice, listed above World Congress Session. During a session it is a vote, and before one it is a proposal
 	{
 		"name": "World Congress Choice",
 		"presentation": "None",
