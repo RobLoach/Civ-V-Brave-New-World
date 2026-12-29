@@ -1303,7 +1303,7 @@
 	// World Congress Sessions. @see GlobalUniques.json
 	{
 		"name": "World Congress Session",
-		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nAll of your Delegates vote for the option you choose, and the option with the most votes passes. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
+		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nAll of your Delegates vote for the option you choose, and it needs more than half of the votes to pass. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
