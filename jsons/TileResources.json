@@ -192,12 +192,11 @@
 		]
 	},
 
-	// World Congress Votes: How many of the civilization's Delegates voted for each option in the current session. @see Events.json
+	// World Congress Proposals: The number of what the host and the second proposer have proposed, and how many of the civilization's Delegates voted for each. @see Events.json
 	{
-		"name": "World's Fair Vote",
+		"name": "First Proposal",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -207,10 +206,9 @@
 		]
 	},
 	{
-		"name": "International Games Vote",
+		"name": "Second Proposal",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -220,10 +218,9 @@
 		]
 	},
 	{
-		"name": "International Space Station Vote",
+		"name": "First Proposal Vote",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -233,10 +230,9 @@
 		]
 	},
 	{
-		"name": "Standing Army Tax Vote",
+		"name": "Second Proposal Vote",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -246,10 +242,9 @@
 		]
 	},
 	{
-		"name": "Cultural Heritage Sites Vote",
+		"name": "No Proposal Vote",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -259,10 +254,23 @@
 		]
 	},
 	{
-		"name": "Natural Heritage Sites Vote",
+		"name": "World Congress Choice",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+
+	// World Congress Proposer: 1 for the host, and 2 for the civilization with the most Delegates after it. World Congress Result is the number of what passed in the latest session. @see GlobalUniques.json
+	{
+		"name": "World Congress Proposer",
+		"resourceType": "Strategic",
+		"uniques": [
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -272,10 +280,9 @@
 		]
 	},
 	{
-		"name": "Arts Funding Vote",
+		"name": "World Congress Proposer Delegates",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -285,10 +292,9 @@
 		]
 	},
 	{
-		"name": "Sciences Funding Vote",
+		"name": "World Congress Proposer Lead",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -298,88 +304,9 @@
 		]
 	},
 	{
-		"name": "Historical Landmarks Vote",
+		"name": "World Congress Result",
 		"resourceType": "Strategic",
 		"uniques": [
-			"World Congress Vote",
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "Nuclear Non-Proliferation Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"World Congress Vote",
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "World Ideology: Freedom Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"World Congress Vote",
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "World Ideology: Order Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"World Congress Vote",
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "World Ideology: Autocracy Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"World Congress Vote",
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "Embargo City-States Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"World Congress Vote",
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "No Resolution Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
