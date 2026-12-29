@@ -374,6 +374,20 @@
 		]
 	},
 
+	// World Congress Session Turn: The turn of the latest session. @see GlobalUniques.json
+	{
+		"name": "World Congress Session Turn",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+
 	// World Congress Host: Used to find the civilization with the most Delegates. @see GlobalUniques.json
 	{
 		"name": "Host Score",
