@@ -1425,6 +1425,7 @@
 	//   12: World Ideology (Order)                112: Repeal
 	//   13: World Ideology (Autocracy)            113: Repeal
 	//   14: Embargo City-States                  114: Repeal
+	//   21 to 31: World Religion         121 to 131: Repeal
 	//   41 to 64: Ban Luxury             141 to 164: Repeal
 	//      Furs, Cotton, Dyes, Gems, Gold Ore, Silver, Incense, Ivory, Silk, Spices, Wine, Sugar,
 	//      Marble, Whales, Pearls, Citrus, Copper, Crab, Salt, Truffles, Cocoa, Nutmeg, Cloves, Pepper
@@ -1806,6 +1807,325 @@
 					"[+1500]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is more than [[Delegates] resource of [Major] Civilizations]>",
 					"[-99]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is less than [[Delegates] resource of [Major] Civilizations]>",
 					"[-80]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "World Religion ([Buddhism])",
+				"uniques": [
+					"Only available <if [Follows Buddhism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 21) * ([[Second Proposal] resource of [Major] Civilizations] - 21)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [21] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Buddhism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Buddhism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Buddhism] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Christianity])",
+				"uniques": [
+					"Only available <if [Follows Christianity] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 22) * ([[Second Proposal] resource of [Major] Civilizations] - 22)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [22] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Christianity] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Christianity] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Christianity] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Confucianism])",
+				"uniques": [
+					"Only available <if [Follows Confucianism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 23) * ([[Second Proposal] resource of [Major] Civilizations] - 23)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [23] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Confucianism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Confucianism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Confucianism] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Hinduism])",
+				"uniques": [
+					"Only available <if [Follows Hinduism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 24) * ([[Second Proposal] resource of [Major] Civilizations] - 24)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [24] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Hinduism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Hinduism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Hinduism] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Islam])",
+				"uniques": [
+					"Only available <if [Follows Islam] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 25) * ([[Second Proposal] resource of [Major] Civilizations] - 25)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [25] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Islam] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Islam] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Islam] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Judaism])",
+				"uniques": [
+					"Only available <if [Follows Judaism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 26) * ([[Second Proposal] resource of [Major] Civilizations] - 26)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [26] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Judaism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Judaism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Judaism] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Shinto])",
+				"uniques": [
+					"Only available <if [Follows Shinto] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 27) * ([[Second Proposal] resource of [Major] Civilizations] - 27)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [27] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Shinto] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Shinto] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Shinto] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Sikhism])",
+				"uniques": [
+					"Only available <if [Follows Sikhism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 28) * ([[Second Proposal] resource of [Major] Civilizations] - 28)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [28] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Sikhism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Sikhism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Sikhism] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Taoism])",
+				"uniques": [
+					"Only available <if [Follows Taoism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 29) * ([[Second Proposal] resource of [Major] Civilizations] - 29)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [29] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Taoism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Taoism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Taoism] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Tengriism])",
+				"uniques": [
+					"Only available <if [Follows Tengriism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 30) * ([[Second Proposal] resource of [Major] Civilizations] - 30)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [30] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Tengriism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Tengriism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Tengriism] is not constructed>"
+				]
+			},
+			{
+				"text": "World Religion ([Zoroastrianism])",
+				"uniques": [
+					"Only available <if [Follows Zoroastrianism] is constructed by anybody> <if [World Religion Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 31) * ([[Second Proposal] resource of [Major] Civilizations] - 31)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [31] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Zoroastrianism] is constructed>",
+					"[+300]% weight to this choice for AI decisions <if [Follows Zoroastrianism] is constructed in all [all] cities>",
+					"[-94]% weight to this choice for AI decisions <if [Follows Zoroastrianism] is not constructed>"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Buddhism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Buddhism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 121) * ([[Second Proposal] resource of [Major] Civilizations] - 121)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [121] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Christianity])]",
+				"uniques": [
+					"Only available <if [World Religion: [Christianity] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 122) * ([[Second Proposal] resource of [Major] Civilizations] - 122)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [122] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Confucianism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Confucianism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 123) * ([[Second Proposal] resource of [Major] Civilizations] - 123)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [123] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Hinduism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Hinduism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 124) * ([[Second Proposal] resource of [Major] Civilizations] - 124)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [124] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Islam])]",
+				"uniques": [
+					"Only available <if [World Religion: [Islam] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 125) * ([[Second Proposal] resource of [Major] Civilizations] - 125)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [125] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Judaism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Judaism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 126) * ([[Second Proposal] resource of [Major] Civilizations] - 126)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [126] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Shinto])]",
+				"uniques": [
+					"Only available <if [World Religion: [Shinto] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 127) * ([[Second Proposal] resource of [Major] Civilizations] - 127)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [127] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Sikhism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Sikhism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 128) * ([[Second Proposal] resource of [Major] Civilizations] - 128)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [128] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Taoism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Taoism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 129) * ([[Second Proposal] resource of [Major] Civilizations] - 129)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [129] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Tengriism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Tengriism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 130) * ([[Second Proposal] resource of [Major] Civilizations] - 130)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [130] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [World Religion ([Zoroastrianism])]",
+				"uniques": [
+					"Only available <if [World Religion: [Zoroastrianism] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 131) * ([[Second Proposal] resource of [Major] Civilizations] - 131)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [131] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
+					"[-95]% weight to this choice for AI decisions"
 				]
 			},
 			// Only a civilization without the luxury resource can propose to ban it, while another one has it. Everyone can vote on it. Jewelry and Porcelain are left out, as a Mercantile City-State always has them
@@ -2781,6 +3101,182 @@
 		]
 	},
 	{
+		"name": "World Congress: World Religion: [Buddhism] Passed",
+		"text": "[World Congress]\n[World Religion ([Buddhism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Buddhism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Buddhism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Christianity] Passed",
+		"text": "[World Congress]\n[World Religion ([Christianity])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Christianity])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Christianity] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Confucianism] Passed",
+		"text": "[World Congress]\n[World Religion ([Confucianism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Confucianism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Confucianism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Hinduism] Passed",
+		"text": "[World Congress]\n[World Religion ([Hinduism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Hinduism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Hinduism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Islam] Passed",
+		"text": "[World Congress]\n[World Religion ([Islam])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Islam])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Islam] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Judaism] Passed",
+		"text": "[World Congress]\n[World Religion ([Judaism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Judaism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Judaism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Shinto] Passed",
+		"text": "[World Congress]\n[World Religion ([Shinto])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Shinto])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Shinto] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Sikhism] Passed",
+		"text": "[World Congress]\n[World Religion ([Sikhism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Sikhism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Sikhism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Taoism] Passed",
+		"text": "[World Congress]\n[World Religion ([Taoism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Taoism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Taoism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Tengriism] Passed",
+		"text": "[World Congress]\n[World Religion ([Tengriism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Tengriism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Tengriism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Zoroastrianism] Passed",
+		"text": "[World Congress]\n[World Religion ([Zoroastrianism])]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [World Religion ([Zoroastrianism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [World Religion: [Zoroastrianism] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: Ban Luxury: [Furs] Passed",
 		"text": "[World Congress]\n[Ban Luxury: [Furs]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
@@ -3313,6 +3809,193 @@
 		]
 	},
 	{
+		"name": "World Congress: World Religion: [Buddhism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Buddhism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Buddhism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Buddhism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Christianity] Repealed",
+		"text": "[World Congress]\n[World Religion ([Christianity])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Christianity])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Christianity] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Confucianism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Confucianism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Confucianism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Confucianism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Hinduism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Hinduism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Hinduism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Hinduism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Islam] Repealed",
+		"text": "[World Congress]\n[World Religion ([Islam])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Islam])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Islam] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Judaism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Judaism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Judaism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Judaism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Shinto] Repealed",
+		"text": "[World Congress]\n[World Religion ([Shinto])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Shinto])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Shinto] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Sikhism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Sikhism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Sikhism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Sikhism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Taoism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Taoism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Taoism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Taoism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Tengriism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Tengriism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Tengriism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Tengriism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: World Religion: [Zoroastrianism] Repealed",
+		"text": "[World Congress]\n[World Religion ([Zoroastrianism])] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [World Religion ([Zoroastrianism])]",
+				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
+					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [World Religion: [Zoroastrianism] Passed] [in all cities] <hidden from users>",
+					"Remove [Follows World Religion] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: Ban Luxury: [Furs] Repealed",
 		"text": "[World Congress]\n[Ban Luxury: [Furs]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
@@ -3668,6 +4351,20 @@
 					"Comment [Pepper] <Civilopedia link [Resource/Pepper]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Ban Luxury: [Pepper] Passed] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	// World Religion: Replaces the building in every city, so that Unciv checks again which Religion the city follows. An event does this in order
+	{
+		"name": "Religious Census",
+		"presentation": "None",
+		"choices": [
+			{
+				"text": "Religious Census",
+				"uniques": [
+					"Remove [Religious Census] [in all cities]",
+					"Gain a free [Religious Census] [in all cities]"
 				]
 			}
 		]
