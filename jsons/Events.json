@@ -2158,5 +2158,18 @@
 				]
 			}
 		]
+	},
+	{
+		"name": "World Congress: Nothing Passed",
+		"text": "World Congress\n\nNothing has passed in this session of the World Congress, as no option had enough votes.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>"
+				]
+			}
+		]
 	}
 ]
