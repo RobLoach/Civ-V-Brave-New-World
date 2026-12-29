@@ -1314,8 +1314,8 @@
 					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed] <Civilopedia link [Tutorial/Golden Age]>",
-					"[+300]% weight to this choice for AI decisions",
-					"[+100]% weight to this choice for AI decisions <when not in a Golden Age>"
+					"[+1500]% weight to this choice for AI decisions",
+					"[+300]% weight to this choice for AI decisions <when not in a Golden Age>"
 				]
 			},
 			{
@@ -1326,9 +1326,9 @@
 					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
 					"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
 					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
-					"[+300]% weight to this choice for AI decisions",
-					"[+100]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[+100]% weight to this choice for AI decisions <when number of [[Tourism] Per Turn] is more than [20]>"
+					"[+1500]% weight to this choice for AI decisions",
+					"[+300]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[+300]% weight to this choice for AI decisions <when number of [[Tourism] Per Turn] is more than [20]>"
 				]
 			},
 			{
@@ -1339,8 +1339,8 @@
 					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
 					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
 					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed] <Civilopedia link [Tutorial/Science]>",
-					"[+300]% weight to this choice for AI decisions",
-					"[+100]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
+					"[+1500]% weight to this choice for AI decisions",
+					"[+300]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
 				]
 			},
 			{
@@ -1349,9 +1349,9 @@
 					"Only available <if [Standing Army Tax Passed] is not constructed by anybody> <hidden from users>",
 					"Set [Standing Army Tax Vote] to [Delegates] <hidden from users>",
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
-					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[Gold] Per Turn] is less than [0]>"
+					"[+800]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[Gold] Per Turn] is less than [0]>"
 				]
 			},
 			{
@@ -1361,8 +1361,8 @@
 					"Set [Standing Army Tax Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
-					"[+200]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>"
+					"[+800]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>"
 				]
 			},
 			{
@@ -1371,8 +1371,8 @@
 					"Only available <if [Cultural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
 					"Set [Cultural Heritage Sites Vote] to [Delegates] <hidden from users>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
-					"[+300]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [2]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>"
+					"[+1500]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [2]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>"
 				]
 			},
 			{
@@ -1382,8 +1382,8 @@
 					"Set [Cultural Heritage Sites Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
-					"[+100]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>",
-					"[-90]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [0]>"
+					"[+300]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>",
+					"[-99]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [0]>"
 				]
 			},
 			{
@@ -1392,8 +1392,8 @@
 					"Only available <if [Natural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
 					"Set [Natural Heritage Sites Vote] to [Delegates] <hidden from users>",
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
-					"[+300]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>",
-					"[-75]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is equal to [0]>"
+					"[+1500]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>",
+					"[-94]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is equal to [0]>"
 				]
 			},
 			{
@@ -1403,7 +1403,7 @@
 					"Set [Natural Heritage Sites Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
-					"[-90]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>"
+					"[-99]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>"
 				]
 			},
 			{
@@ -1413,8 +1413,8 @@
 					"Set [Arts Funding Vote] to [Delegates] <hidden from users>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"[+200]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
+					"[+800]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
 				]
 			},
 			{
@@ -1425,8 +1425,8 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"[+200]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
+					"[+800]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
 				]
 			},
 			{
@@ -1436,8 +1436,8 @@
 					"Set [Sciences Funding Vote] to [Delegates] <hidden from users>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"[+200]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
+					"[+800]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>"
 				]
 			},
 			{
@@ -1448,8 +1448,8 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"[+200]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
-					"[-75]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
+					"[+800]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>"
 				]
 			},
 			{
@@ -1459,8 +1459,8 @@
 					"Set [Historical Landmarks Vote] to [Delegates] <hidden from users>",
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
-					"[+300]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [1]>",
-					"[-75]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>"
+					"[+1500]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [1]>",
+					"[-94]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>"
 				]
 			},
 			{
@@ -1471,8 +1471,8 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
-					"[+100]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>",
-					"[-90]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [0]>"
+					"[+300]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>",
+					"[-99]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [0]>"
 				]
 			},
 			{
@@ -1482,8 +1482,8 @@
 					"Set [Nuclear Non-Proliferation Vote] to [Delegates] <hidden from users>",
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
-					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>",
-					"[-90]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>"
+					"[+1500]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>",
+					"[-99]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>"
 				]
 			},
 			{
@@ -1494,8 +1494,8 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
-					"[+300]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>",
-					"[-90]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>"
+					"[+1500]% weight to this choice for AI decisions <if [Manhattan Project] is constructed>",
+					"[-99]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>"
 				]
 			},
 			{
@@ -1504,10 +1504,10 @@
 					"Only available <when number of [Adopted [Freedom] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Set [World Ideology: Freedom Vote] to [Delegates] <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
-					"[+300]% weight to this choice for AI decisions <after adopting [Freedom]>",
-					"[-80]% weight to this choice for AI decisions <before adopting [Freedom]>",
+					"[+1500]% weight to this choice for AI decisions <after adopting [Freedom]>",
+					"[-96]% weight to this choice for AI decisions <before adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
-					"[+900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Freedom]} {non-[America]} {non-[Austria]} {non-[The Netherlands]} {non-[Ethiopia]} {non-[India]} {non-[Korea]} {non-[Polynesia]}]] Civilizations>"
+					"[+9900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Freedom]} {non-[America]} {non-[Austria]} {non-[The Netherlands]} {non-[Ethiopia]} {non-[India]} {non-[Korea]} {non-[Polynesia]}]] Civilizations>"
 				]
 			},
 			{
@@ -1517,10 +1517,10 @@
 					"Set [World Ideology: Freedom Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
-					"[+300]% weight to this choice for AI decisions <before adopting [Freedom]>",
-					"[-80]% weight to this choice for AI decisions <after adopting [Freedom]>",
+					"[+1500]% weight to this choice for AI decisions <before adopting [Freedom]>",
+					"[-96]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
-					"[-95]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Freedom]} {non-[America]} {non-[Austria]} {non-[The Netherlands]} {non-[Ethiopia]} {non-[India]} {non-[Korea]} {non-[Polynesia]}]] Civilizations>"
+					"[-99]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Freedom]} {non-[America]} {non-[Austria]} {non-[The Netherlands]} {non-[Ethiopia]} {non-[India]} {non-[Korea]} {non-[Polynesia]}]] Civilizations>"
 				]
 			},
 			{
@@ -1529,10 +1529,10 @@
 					"Only available <when number of [Adopted [Order] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Set [World Ideology: Order Vote] to [Delegates] <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
-					"[+300]% weight to this choice for AI decisions <after adopting [Order]>",
-					"[-80]% weight to this choice for AI decisions <before adopting [Order]>",
+					"[+1500]% weight to this choice for AI decisions <after adopting [Order]>",
+					"[-96]% weight to this choice for AI decisions <before adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
-					"[+900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Order]} {non-[Babylon]} {non-[China]} {non-[Denmark]} {non-[The Ottomans]} {non-[Rome]} {non-[Russia]}]] Civilizations>"
+					"[+9900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Order]} {non-[Babylon]} {non-[China]} {non-[Denmark]} {non-[The Ottomans]} {non-[Rome]} {non-[Russia]}]] Civilizations>"
 				]
 			},
 			{
@@ -1542,10 +1542,10 @@
 					"Set [World Ideology: Order Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
-					"[+300]% weight to this choice for AI decisions <before adopting [Order]>",
-					"[-80]% weight to this choice for AI decisions <after adopting [Order]>",
+					"[+1500]% weight to this choice for AI decisions <before adopting [Order]>",
+					"[-96]% weight to this choice for AI decisions <after adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
-					"[-95]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Order]} {non-[Babylon]} {non-[China]} {non-[Denmark]} {non-[The Ottomans]} {non-[Rome]} {non-[Russia]}]] Civilizations>"
+					"[-99]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Order]} {non-[Babylon]} {non-[China]} {non-[Denmark]} {non-[The Ottomans]} {non-[Rome]} {non-[Russia]}]] Civilizations>"
 				]
 			},
 			{
@@ -1554,10 +1554,10 @@
 					"Only available <when number of [Adopted [Autocracy] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Set [World Ideology: Autocracy Vote] to [Delegates] <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
-					"[+300]% weight to this choice for AI decisions <after adopting [Autocracy]>",
-					"[-80]% weight to this choice for AI decisions <before adopting [Autocracy]>",
+					"[+1500]% weight to this choice for AI decisions <after adopting [Autocracy]>",
+					"[-96]% weight to this choice for AI decisions <before adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
-					"[+900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Autocracy]} {non-[Aztecs]} {non-[Greece]} {non-[The Huns]} {non-[Mongolia]} {non-[Songhai]}]] Civilizations>"
+					"[+9900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Autocracy]} {non-[Aztecs]} {non-[Greece]} {non-[The Huns]} {non-[Mongolia]} {non-[Songhai]}]] Civilizations>"
 				]
 			},
 			{
@@ -1567,10 +1567,10 @@
 					"Set [World Ideology: Autocracy Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
-					"[+300]% weight to this choice for AI decisions <before adopting [Autocracy]>",
-					"[-80]% weight to this choice for AI decisions <after adopting [Autocracy]>",
+					"[+1500]% weight to this choice for AI decisions <before adopting [Autocracy]>",
+					"[-96]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
-					"[-95]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Autocracy]} {non-[Aztecs]} {non-[Greece]} {non-[The Huns]} {non-[Mongolia]} {non-[Songhai]}]] Civilizations>"
+					"[-99]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Autocracy]} {non-[Aztecs]} {non-[Greece]} {non-[The Huns]} {non-[Mongolia]} {non-[Songhai]}]] Civilizations>"
 				]
 			},
 			{
@@ -1580,7 +1580,7 @@
 					"Set [Embargo City-States Vote] to [Delegates] <hidden from users>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					// The AI rarely builds Caravans and Cargo Ships, so it has nothing to gain from this
-					"[-75]% weight to this choice for AI decisions"
+					"[-94]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1590,7 +1590,7 @@
 					"Set [Embargo City-States Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
-					"[+200]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>"
+					"[+800]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>"
 				]
 			},
 			{
