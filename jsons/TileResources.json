@@ -498,6 +498,52 @@
 		]
 	},
 
+	// Preferred Victory: 1 for AI civilizations that prefer the Victory, to weigh their votes in the World Congress. @see GlobalUniques.json and Events.json
+	{
+		"name": "Cultural Focus",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Scientific Focus",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Domination Focus",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "Diplomatic Focus",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+
 	// Archeology
     {
         "name": "Antiquity Site",
