@@ -1712,7 +1712,7 @@
 	// World Congress Announcements. @see GlobalUniques.json
 	{
 		"name": "World Congress Founded",
-		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and each civilization will vote for a Resolution or an International Project. Each Delegate is one vote, and allied City-States provide more of them from the Industrial era.",
+		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and more often in later eras. Each civilization will vote for a Resolution or an International Project. Each Delegate is one vote, and allied City-States provide more of them from the Industrial era.",
 		"presentation": "Alert",
 		"choices": [
 			// Popups can't show a calculated number, so there is one choice per game speed, and only the one that applies is shown
@@ -1791,7 +1791,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World's Fair Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1805,7 +1805,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [International Games Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1819,7 +1819,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [International Space Station Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1834,7 +1834,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Standing Army Tax Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1849,7 +1849,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Cultural Heritage Sites Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1864,7 +1864,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Natural Heritage Sites Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1880,7 +1880,7 @@
 				"uniques": [
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Arts Funding Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1896,7 +1896,7 @@
 				"uniques": [
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Sciences Funding Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1912,7 +1912,7 @@
 				"uniques": [
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Historical Landmarks Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1928,7 +1928,7 @@
 				"uniques": [
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Nuclear Non-Proliferation Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1943,7 +1943,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Freedom Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1958,7 +1958,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Order Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1973,7 +1973,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Autocracy Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1988,7 +1988,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Embargo City-States Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -2002,7 +2002,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Standing Army Tax Passed] [in all cities] <hidden from users>",
 					"Gain a free [Standing Army Tax Repealed] [in capital] <hidden from users>"
 				]
@@ -2017,7 +2017,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Cultural Heritage Sites Passed] [in all cities] <hidden from users>",
 					"Gain a free [Cultural Heritage Sites Repealed] [in capital] <hidden from users>"
 				]
@@ -2032,7 +2032,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Natural Heritage Sites Passed] [in all cities] <hidden from users>",
 					"Gain a free [Natural Heritage Sites Repealed] [in capital] <hidden from users>"
 				]
@@ -2047,7 +2047,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Arts Funding Passed] [in all cities] <hidden from users>",
 					"Gain a free [Arts Funding Repealed] [in capital] <hidden from users>"
 				]
@@ -2062,7 +2062,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Sciences Funding Passed] [in all cities] <hidden from users>",
 					"Gain a free [Sciences Funding Repealed] [in capital] <hidden from users>"
 				]
@@ -2077,7 +2077,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Historical Landmarks Passed] [in all cities] <hidden from users>",
 					"Gain a free [Historical Landmarks Repealed] [in capital] <hidden from users>"
 				]
@@ -2092,7 +2092,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Nuclear Non-Proliferation Passed] [in all cities] <hidden from users>",
 					"Gain a free [Nuclear Non-Proliferation Repealed] [in capital] <hidden from users>"
 				]
@@ -2107,7 +2107,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Freedom Passed] [in all cities] <hidden from users>",
 					"Gain a free [World Ideology: Freedom Repealed] [in capital] <hidden from users>"
 				]
@@ -2122,7 +2122,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Order Passed] [in all cities] <hidden from users>",
 					"Gain a free [World Ideology: Order Repealed] [in capital] <hidden from users>"
 				]
@@ -2137,7 +2137,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>",
 					"Gain a free [World Ideology: Autocracy Repealed] [in capital] <hidden from users>"
 				]
@@ -2152,7 +2152,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>",
 					"Gain a free [Embargo City-States Repealed] [in capital] <hidden from users>"
 				]
@@ -2167,7 +2167,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]] <Civilopedia link [Wonder/World Congress]>"
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>"
 				]
 			}
 		]
