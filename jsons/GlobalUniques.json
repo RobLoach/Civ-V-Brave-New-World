@@ -71,12 +71,6 @@
 		"Provides [2] [Delegates] <for [Major] Civilizations> <if [World Ideology: Order Passed] is constructed> <after adopting [Order]> <hidden from users>",
 		"Provides [2] [Delegates] <for [Major] Civilizations> <if [World Ideology: Autocracy Passed] is constructed> <after adopting [Autocracy]> <hidden from users>",
 
-		// Preferred Victory of the AI, as uniques can't read preferredVictoryType. The filter is any of these civilizations. @see Nations.json
-		"Provides [1] [Cultural Focus] <for [AI player] Civilizations> <for [non-[{non-[Egypt]} {non-[France]} {non-[India]} {non-[Polynesia]} {non-[Inca]} {non-[Denmark]} {non-[The Netherlands]} {non-[Byzantium]} {non-[Ethiopia]} {non-[Brazil]} {non-[Indonesia]} {non-[Morocco]}]] Civilizations> <when [Cultural] Victory is enabled> <hidden from users>",
-		"Provides [1] [Scientific Focus] <for [AI player] Civilizations> <for [non-[{non-[Babylon]} {non-[China]} {non-[Russia]} {non-[Rome]} {non-[Arabia]} {non-[America]} {non-[Germany]} {non-[Korea]} {non-[Iroquois]} {non-[Persia]} {non-[The Maya]} {non-[Shoshone]}]] Civilizations> <when [Scientific] Victory is enabled> <hidden from users>",
-		"Provides [1] [Domination Focus] <for [AI player] Civilizations> <for [non-[{non-[Japan]} {non-[The Ottomans]} {non-[Spain]} {non-[Songhai]} {non-[Mongolia]} {non-[Aztecs]} {non-[The Huns]} {non-[Carthage]} {non-[Celts]} {non-[Poland]} {non-[Assyria]} {non-[Zulu]}]] Civilizations> <when [Domination] Victory is enabled> <hidden from users>",
-		"Provides [1] [Diplomatic Focus] <for [AI player] Civilizations> <for [non-[{non-[Greece]} {non-[England]} {non-[Siam]} {non-[Sweden]} {non-[Austria]} {non-[Portugal]} {non-[Venice]}]] Civilizations> <when [Diplomatic] Victory is enabled> <hidden from users>",
-
 		// World Congress Host: At the first session after the World Congress enters an era, the civilization with the most Delegates becomes the host
 		// The host no longer changes once there is a United Nations, as gaining it again would restart the countdown to the World Leader vote
 		// Turn 2: The number of eras the World Congress has entered is set before the Delegates are counted, so that an era can't change them halfway
