@@ -1375,8 +1375,9 @@
 					"Only available <if [Cultural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
 					"Set [Cultural Heritage Sites Vote] to [Delegates] <hidden from users>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
-					"[+1500]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [2]>",
-					"[-94]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>",
+					// More or fewer World Wonders than the average civilization
+					"[+1500]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is more than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is less than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
 					"[+200]% weight to this choice for AI decisions <with [Cultural Focus]>"
 				]
 			},
@@ -1387,8 +1388,8 @@
 					"Set [Cultural Heritage Sites Vote] to [Delegates] <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
-					"[+300]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is equal to [0]>",
-					"[-99]% weight to this choice for AI decisions <when number of [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] is more than [0]>",
+					"[+300]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is less than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
+					"[-99]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is more than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
 					"[-95]% weight to this choice for AI decisions"
 				]
 			},
@@ -1530,7 +1531,10 @@
 					"[-96]% weight to this choice for AI decisions <before adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
 					"[+9900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Freedom]} {non-[America]} {non-[Austria]} {non-[The Netherlands]} {non-[Ethiopia]} {non-[India]} {non-[Korea]} {non-[Polynesia]}]] Civilizations>",
-					"[+200]% weight to this choice for AI decisions <after adopting [Freedom]> <with [Diplomatic Focus]>"
+					"[+200]% weight to this choice for AI decisions <after adopting [Freedom]> <with [Diplomatic Focus]>",
+					// It backs the Ideology of a friend until it has its own, and is less keen on one that it shares with an enemy. Hostile is at war
+					"[+4900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <when number of [Adopted [Freedom] Policies by [Friendly] Civilizations] is more than [0]> <for [{non-[Preferred Ideology: Freedom]} {non-[America]} {non-[Austria]} {non-[The Netherlands]} {non-[Ethiopia]} {non-[India]} {non-[Korea]} {non-[Polynesia]}] Civilizations>",
+					"[-75]% weight to this choice for AI decisions <when number of [Adopted [Freedom] Policies by [Hostile] Civilizations] is more than [0]>"
 				]
 			},
 			{
@@ -1557,7 +1561,10 @@
 					"[-96]% weight to this choice for AI decisions <before adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
 					"[+9900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Order]} {non-[Babylon]} {non-[China]} {non-[Denmark]} {non-[The Ottomans]} {non-[Rome]} {non-[Russia]}]] Civilizations>",
-					"[+200]% weight to this choice for AI decisions <after adopting [Order]> <with [Diplomatic Focus]>"
+					"[+200]% weight to this choice for AI decisions <after adopting [Order]> <with [Diplomatic Focus]>",
+					// It backs the Ideology of a friend until it has its own, and is less keen on one that it shares with an enemy. Hostile is at war
+					"[+4900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <when number of [Adopted [Order] Policies by [Friendly] Civilizations] is more than [0]> <for [{non-[Preferred Ideology: Order]} {non-[Babylon]} {non-[China]} {non-[Denmark]} {non-[The Ottomans]} {non-[Rome]} {non-[Russia]}] Civilizations>",
+					"[-75]% weight to this choice for AI decisions <when number of [Adopted [Order] Policies by [Hostile] Civilizations] is more than [0]>"
 				]
 			},
 			{
@@ -1584,7 +1591,10 @@
 					"[-96]% weight to this choice for AI decisions <before adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
 					"[+9900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Autocracy]} {non-[Aztecs]} {non-[Greece]} {non-[The Huns]} {non-[Mongolia]} {non-[Songhai]}]] Civilizations>",
-					"[+200]% weight to this choice for AI decisions <after adopting [Autocracy]> <with [Diplomatic Focus]>"
+					"[+200]% weight to this choice for AI decisions <after adopting [Autocracy]> <with [Diplomatic Focus]>",
+					// It backs the Ideology of a friend until it has its own, and is less keen on one that it shares with an enemy. Hostile is at war
+					"[+4900]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <when number of [Adopted [Autocracy] Policies by [Friendly] Civilizations] is more than [0]> <for [{non-[Preferred Ideology: Autocracy]} {non-[Aztecs]} {non-[Greece]} {non-[The Huns]} {non-[Mongolia]} {non-[Songhai]}] Civilizations>",
+					"[-75]% weight to this choice for AI decisions <when number of [Adopted [Autocracy] Policies by [Hostile] Civilizations] is more than [0]>"
 				]
 			},
 			{
