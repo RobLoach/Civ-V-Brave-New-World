@@ -197,6 +197,7 @@
 		"name": "World's Fair Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -209,6 +210,7 @@
 		"name": "International Games Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -221,6 +223,7 @@
 		"name": "International Space Station Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -233,6 +236,7 @@
 		"name": "Standing Army Tax Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -245,6 +249,7 @@
 		"name": "Cultural Heritage Sites Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -257,6 +262,7 @@
 		"name": "Natural Heritage Sites Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -269,6 +275,7 @@
 		"name": "Arts Funding Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -281,6 +288,7 @@
 		"name": "Sciences Funding Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -293,6 +301,7 @@
 		"name": "Historical Landmarks Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -305,6 +314,7 @@
 		"name": "Nuclear Non-Proliferation Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -317,6 +327,7 @@
 		"name": "World Ideology: Freedom Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -329,6 +340,7 @@
 		"name": "World Ideology: Order Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -341,6 +353,7 @@
 		"name": "World Ideology: Autocracy Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -353,6 +366,7 @@
 		"name": "Embargo City-States Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
@@ -365,6 +379,7 @@
 		"name": "No Resolution Vote",
 		"resourceType": "Strategic",
 		"uniques": [
+			"World Congress Vote",
 			"Stockpiled <hidden from users>",
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
