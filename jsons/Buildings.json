@@ -189,14 +189,13 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
 			"Only available <when religion is enabled>",
 			"Comment [Provides 1 [Great Work of Art] or [Artifact] Slot]",
-			"Only available <after adopting [Cathedrals]>", // https://civilization.fandom.com/wiki/Religion_(Civ5)#Follower_Beliefs
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
 		],
 		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Cathedrals] belief", "link": "Belief/Cathedrals" },
 			{ "text": "[Great Work of Art] Slot", "link": "Building/[Cathedral] [Great Work of Art]" }
 		]
 	},
@@ -237,11 +236,12 @@
 			"[+1 Culture, +1 Faith] from [Incense] tiles [in this city]",
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [150] [Faith] [in all cities in which the majority religion is a major religion]",
-			"Only available <after adopting [Monasteries]>",
 			"Only available <when religion is enabled>",
 			"Destroyed when the city is captured",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Monasteries] belief", "link": "Belief/Monasteries" }
 		]
 	},
 	{
@@ -252,11 +252,12 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
-			"Only available <after adopting [Mosques]>",
 			"Only available <when religion is enabled>",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Mosques] belief", "link": "Belief/Mosques" }
 		]
 	},
 	{
@@ -267,11 +268,12 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
 			"Only available <when religion is enabled>",
-			"Only available <after adopting [Pagodas]>",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Pagodas] belief", "link": "Belief/Pagodas" }
 		]
 	},
 	{
