@@ -1301,16 +1301,37 @@
 	},
 
 	// World Congress Sessions. @see GlobalUniques.json
+	// The same choices are used to make a proposal and to vote. A session only has the ones that were proposed
+	//
+	// World Congress Choice: Every choice has a number, as a resource can only hold a number. Add 100 to repeal a Resolution
+	//    0: None of these
+	//    1: World's Fair
+	//    2: International Games
+	//    3: International Space Station Project
+	//    4: Standing Army Tax                    104: Repeal
+	//    5: Cultural Heritage Sites              105: Repeal
+	//    6: Natural Heritage Sites               106: Repeal
+	//    7: Arts Funding                         107: Repeal
+	//    8: Sciences Funding                     108: Repeal
+	//    9: Historical Landmarks                 109: Repeal
+	//   10: Nuclear Non-Proliferation            110: Repeal
+	//   11: World Ideology: Freedom              111: Repeal
+	//   12: World Ideology: Order                112: Repeal
+	//   13: World Ideology: Autocracy            113: Repeal
+	//   14: Embargo City-States                  114: Repeal
+	// These use the same numbers: First Proposal, Second Proposal and World Congress Result. @see TileResources.json and GlobalUniques.json
 	{
 		"name": "World Congress Session",
-		"text": "World Congress\n\nThe World Congress has convened. What should the world take on?\n\nAll of your Delegates vote for the option you choose, and it needs more than half of the votes to pass. International Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
+		"text": "World Congress\n\nWhat should the world take on?\n\nInternational Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "World's Fair",
 				"uniques": [
 					"Only available <if [World's Fair Passed] is not constructed by anybody> <hidden from users>",
-					"Set [World's Fair Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 1) * ([[Second Proposal] resource of [Major] Civilizations] - 1)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [1] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed] <Civilopedia link [Tutorial/Golden Age]>",
@@ -1322,7 +1343,9 @@
 				"text": "International Games",
 				"uniques": [
 					"Only available <if [International Games Proposal] is constructed by anybody> <if [International Games Passed] is not constructed by anybody> <hidden from users>",
-					"Set [International Games Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 2) * ([[Second Proposal] resource of [Major] Civilizations] - 2)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [2] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
 					"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
 					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
@@ -1335,7 +1358,9 @@
 				"text": "International Space Station Project",
 				"uniques": [
 					"Only available <if [International Space Station Proposal] is constructed by anybody> <if [International Space Station Passed] is not constructed by anybody> <hidden from users>",
-					"Set [International Space Station Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 3) * ([[Second Proposal] resource of [Major] Civilizations] - 3)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [3] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
 					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
 					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed] <Civilopedia link [Tutorial/Science]>",
@@ -1347,7 +1372,9 @@
 				"text": "Standing Army Tax",
 				"uniques": [
 					"Only available <if [Standing Army Tax Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Standing Army Tax Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 4) * ([[Second Proposal] resource of [Major] Civilizations] - 4)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [4] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"[+800]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>",
 					"[-94]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
@@ -1358,7 +1385,9 @@
 				"text": "Repeal [Standing Army Tax]",
 				"uniques": [
 					"Only available <if [Standing Army Tax Passed] is constructed by anybody> <hidden from users>",
-					"Set [Standing Army Tax Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 104) * ([[Second Proposal] resource of [Major] Civilizations] - 104)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [104] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"[+800]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
@@ -1370,7 +1399,9 @@
 				"text": "Cultural Heritage Sites",
 				"uniques": [
 					"Only available <if [Cultural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Cultural Heritage Sites Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 5) * ([[Second Proposal] resource of [Major] Civilizations] - 5)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [5] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					// More or fewer World Wonders than the average civilization
 					"[+1500]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is more than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
@@ -1381,7 +1412,9 @@
 				"text": "Repeal [Cultural Heritage Sites]",
 				"uniques": [
 					"Only available <if [Cultural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
-					"Set [Cultural Heritage Sites Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 105) * ([[Second Proposal] resource of [Major] Civilizations] - 105)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [105] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"[+300]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is less than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
@@ -1393,7 +1426,9 @@
 				"text": "Natural Heritage Sites",
 				"uniques": [
 					"Only available <if [Natural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Natural Heritage Sites Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 6) * ([[Second Proposal] resource of [Major] Civilizations] - 6)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [6] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"[+1500]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>",
 					"[-94]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is equal to [0]>"
@@ -1403,7 +1438,9 @@
 				"text": "Repeal [Natural Heritage Sites]",
 				"uniques": [
 					"Only available <if [Natural Heritage Sites Passed] is constructed by anybody> <hidden from users>",
-					"Set [Natural Heritage Sites Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 106) * ([[Second Proposal] resource of [Major] Civilizations] - 106)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [106] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"[-99]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>",
@@ -1414,7 +1451,9 @@
 				"text": "Arts Funding",
 				"uniques": [
 					"Only available <if [Arts Funding Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Arts Funding Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 7) * ([[Second Proposal] resource of [Major] Civilizations] - 7)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [7] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+800]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
@@ -1425,7 +1464,9 @@
 				"text": "Repeal [Arts Funding]",
 				"uniques": [
 					"Only available <if [Arts Funding Passed] is constructed by anybody> <hidden from users>",
-					"Set [Arts Funding Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 107) * ([[Second Proposal] resource of [Major] Civilizations] - 107)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [107] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -1438,7 +1479,9 @@
 				"text": "Sciences Funding",
 				"uniques": [
 					"Only available <if [Sciences Funding Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Sciences Funding Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 8) * ([[Second Proposal] resource of [Major] Civilizations] - 8)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [8] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"[+800]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
@@ -1449,7 +1492,9 @@
 				"text": "Repeal [Sciences Funding]",
 				"uniques": [
 					"Only available <if [Sciences Funding Passed] is constructed by anybody> <hidden from users>",
-					"Set [Sciences Funding Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 108) * ([[Second Proposal] resource of [Major] Civilizations] - 108)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [108] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -1462,7 +1507,9 @@
 				"text": "Historical Landmarks",
 				"uniques": [
 					"Only available <if [Historical Landmarks Proposal] is constructed by anybody> <if [Historical Landmarks Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Historical Landmarks Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 9) * ([[Second Proposal] resource of [Major] Civilizations] - 9)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [9] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
 					"[+1500]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [1]>",
@@ -1473,7 +1520,9 @@
 				"text": "Repeal [Historical Landmarks]",
 				"uniques": [
 					"Only available <if [Historical Landmarks Passed] is constructed by anybody> <hidden from users>",
-					"Set [Historical Landmarks Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 109) * ([[Second Proposal] resource of [Major] Civilizations] - 109)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [109] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
@@ -1486,7 +1535,9 @@
 				"text": "Nuclear Non-Proliferation",
 				"uniques": [
 					"Only available <when nuclear weapons are enabled> <if [Nuclear Non-Proliferation Proposal] is constructed by anybody> <if [Nuclear Non-Proliferation Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Nuclear Non-Proliferation Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 10) * ([[Second Proposal] resource of [Major] Civilizations] - 10)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [10] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
 					"[+1500]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>",
@@ -1499,7 +1550,9 @@
 				"text": "Repeal [Nuclear Non-Proliferation]",
 				"uniques": [
 					"Only available <if [Nuclear Non-Proliferation Passed] is constructed by anybody> <hidden from users>",
-					"Set [Nuclear Non-Proliferation Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 110) * ([[Second Proposal] resource of [Major] Civilizations] - 110)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [110] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
@@ -1514,7 +1567,9 @@
 				"text": "World Ideology: Freedom",
 				"uniques": [
 					"Only available <when number of [Adopted [Freedom] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
-					"Set [World Ideology: Freedom Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 11) * ([[Second Proposal] resource of [Major] Civilizations] - 11)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [11] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Freedom]>",
@@ -1529,7 +1584,9 @@
 				"text": "Repeal [World Ideology: Freedom]",
 				"uniques": [
 					"Only available <if [World Ideology: Freedom Passed] is constructed by anybody> <hidden from users>",
-					"Set [World Ideology: Freedom Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 111) * ([[Second Proposal] resource of [Major] Civilizations] - 111)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [111] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Freedom]>",
@@ -1543,7 +1600,9 @@
 				"text": "World Ideology: Order",
 				"uniques": [
 					"Only available <when number of [Adopted [Order] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
-					"Set [World Ideology: Order Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 12) * ([[Second Proposal] resource of [Major] Civilizations] - 12)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [12] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Order]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Order]>",
@@ -1558,7 +1617,9 @@
 				"text": "Repeal [World Ideology: Order]",
 				"uniques": [
 					"Only available <if [World Ideology: Order Passed] is constructed by anybody> <hidden from users>",
-					"Set [World Ideology: Order Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 112) * ([[Second Proposal] resource of [Major] Civilizations] - 112)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [112] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Order]>",
@@ -1572,7 +1633,9 @@
 				"text": "World Ideology: Autocracy",
 				"uniques": [
 					"Only available <when number of [Adopted [Autocracy] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
-					"Set [World Ideology: Autocracy Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 13) * ([[Second Proposal] resource of [Major] Civilizations] - 13)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [13] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Autocracy]>",
@@ -1587,7 +1650,9 @@
 				"text": "Repeal [World Ideology: Autocracy]",
 				"uniques": [
 					"Only available <if [World Ideology: Autocracy Passed] is constructed by anybody> <hidden from users>",
-					"Set [World Ideology: Autocracy Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 113) * ([[Second Proposal] resource of [Major] Civilizations] - 113)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [113] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Autocracy]>",
@@ -1601,7 +1666,9 @@
 				"text": "Embargo City-States",
 				"uniques": [
 					"Only available <if [Embargo City-States Passed] is not constructed by anybody> <hidden from users>",
-					"Set [Embargo City-States Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 14) * ([[Second Proposal] resource of [Major] Civilizations] - 14)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [14] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					// The AI rarely builds Caravans and Cargo Ships, so it has nothing to gain from this
 					"[-94]% weight to this choice for AI decisions"
@@ -1611,7 +1678,9 @@
 				"text": "Repeal [Embargo City-States]",
 				"uniques": [
 					"Only available <if [Embargo City-States Passed] is constructed by anybody> <hidden from users>",
-					"Set [Embargo City-States Vote] to [Delegates] <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 114) * ([[Second Proposal] resource of [Major] Civilizations] - 114)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [114] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"[+800]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>",
@@ -1621,7 +1690,47 @@
 			{
 				"text": "None of these",
 				"uniques": [
-					"Set [No Resolution Vote] to [Delegates] <hidden from users>"
+					"Only available <when number of [[turns] - [World Congress Session Turn]] is equal to [0]> <hidden from users>",
+					"Set [World Congress Choice] to [0] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [All of your Delegates vote for the option you choose, and it needs more than half of the votes to pass.] <Civilopedia link [Resource/Delegates]>"
+				]
+			},
+			{
+				"text": "Propose nothing",
+				"uniques": [
+					"Only available <when number of [[turns] - [World Congress Session Turn]] is different than [0]> <hidden from users>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Proposal",
+		"text": "World Congress\n\nYou may make a proposal for the next session of the World Congress, where every civilization will vote on it.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Triggers a [World Congress Session] event <hidden from users>"
+				]
+			}
+		]
+	},
+	// World Congress Choice is the number of the choice, listed above World Congress Session. During a session it is a vote, and before one it is a proposal
+	{
+		"name": "World Congress Choice",
+		"presentation": "None",
+		"choices": [
+			{
+				"text": "World Congress Choice",
+				"uniques": [
+					"Set [No Proposal Vote] to [Delegates] <when number of [[turns] - [World Congress Session Turn]] is equal to [0]> <when number of [World Congress Choice] is equal to [0]>",
+					"Set [First Proposal Vote] to [Delegates] <when number of [[turns] - [World Congress Session Turn]] is equal to [0]> <when number of [World Congress Choice] is more than [0]> <when number of [World Congress Choice] is equal to [[[First Proposal] resource of [Major] Civilizations]]>",
+					"Set [Second Proposal Vote] to [Delegates] <when number of [[turns] - [World Congress Session Turn]] is equal to [0]> <when number of [World Congress Choice] is more than [0]> <when number of [World Congress Choice] is equal to [[[Second Proposal] resource of [Major] Civilizations]]>",
+					"Set [First Proposal] to [World Congress Choice] <when number of [[turns] - [World Congress Session Turn]] is different than [0]> <when number of [World Congress Proposer] is equal to [1]>",
+					"Set [Second Proposal] to [World Congress Choice] <when number of [[turns] - [World Congress Session Turn]] is different than [0]> <when number of [World Congress Proposer] is equal to [2]>"
 				]
 			}
 		]
@@ -2003,8 +2112,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Standing Army Tax Passed] [in all cities] <hidden from users>",
-					"Gain a free [Standing Army Tax Repealed] [in capital] <hidden from users>"
+					"Remove [Standing Army Tax Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2018,8 +2126,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Cultural Heritage Sites Passed] [in all cities] <hidden from users>",
-					"Gain a free [Cultural Heritage Sites Repealed] [in capital] <hidden from users>"
+					"Remove [Cultural Heritage Sites Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2033,8 +2140,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Natural Heritage Sites Passed] [in all cities] <hidden from users>",
-					"Gain a free [Natural Heritage Sites Repealed] [in capital] <hidden from users>"
+					"Remove [Natural Heritage Sites Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2048,8 +2154,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Arts Funding Passed] [in all cities] <hidden from users>",
-					"Gain a free [Arts Funding Repealed] [in capital] <hidden from users>"
+					"Remove [Arts Funding Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2063,8 +2168,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Sciences Funding Passed] [in all cities] <hidden from users>",
-					"Gain a free [Sciences Funding Repealed] [in capital] <hidden from users>"
+					"Remove [Sciences Funding Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2078,8 +2182,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Historical Landmarks Passed] [in all cities] <hidden from users>",
-					"Gain a free [Historical Landmarks Repealed] [in capital] <hidden from users>"
+					"Remove [Historical Landmarks Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2093,8 +2196,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Nuclear Non-Proliferation Passed] [in all cities] <hidden from users>",
-					"Gain a free [Nuclear Non-Proliferation Repealed] [in capital] <hidden from users>"
+					"Remove [Nuclear Non-Proliferation Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2108,8 +2210,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [World Ideology: Freedom Passed] [in all cities] <hidden from users>",
-					"Gain a free [World Ideology: Freedom Repealed] [in capital] <hidden from users>"
+					"Remove [World Ideology: Freedom Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2123,8 +2224,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [World Ideology: Order Passed] [in all cities] <hidden from users>",
-					"Gain a free [World Ideology: Order Repealed] [in capital] <hidden from users>"
+					"Remove [World Ideology: Order Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2138,8 +2238,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>",
-					"Gain a free [World Ideology: Autocracy Repealed] [in capital] <hidden from users>"
+					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
@@ -2153,8 +2252,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
-					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>",
-					"Gain a free [Embargo City-States Repealed] [in capital] <hidden from users>"
+					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
