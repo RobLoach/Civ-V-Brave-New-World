@@ -234,6 +234,9 @@
 		"Triggers a [World Congress Session] event <upon turn start> <when number of [[turns] % floor(30 * [Speed modifier for [Production]] / 100)] is equal to [0]> <for [Major] Civilizations> <if [World Congress Member] is constructed> <hidden from users>"
 	],
 	"unitUniques": [
-		"May Paradrop to [{Airport} {Friendly}] tiles up to [200] tiles away <for [Land] units> <within [1] tiles of a [{Friendly} {Airport}]>" // @see Buildings.json Airport
+		"May Paradrop to [{Airport} {Friendly}] tiles up to [200] tiles away <for [Land] units> <within [1] tiles of a [{Friendly} {Airport}]>", // @see Buildings.json Airport
+
+		// Ancient ruins can leave an Antiquity Site behind, hidden until Archaeology. Skips tiles that have a resource, as it would be replaced
+		"Add [Antiquity Site] to this tile <upon entering a [{Ancient ruins} {non-[Bonus resource]} {non-[Luxury resource]} {non-[Strategic resource]}] tile> <with [50]% chance> <for [Major] Civilizations> <hidden from users>"
 	]
 }
