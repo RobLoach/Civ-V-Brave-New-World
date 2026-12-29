@@ -1644,6 +1644,32 @@
 		]
 	},
 	{
+		"name": "World Leader Vote: Rival Warning",
+		"text": "United Nations\n\nThere is a World Leader vote in 5 turns, and another civilization has enough Delegates to be elected, or is close to it. That would be a Diplomatic Victory. You can stop it by becoming the ally of its City-States.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [To be elected, a civilization needs [60]% of the Delegates there can be: 4 for each civilization, 2 for the host and 2 for each City-State.] <Civilopedia link [Wonder/United Nations]>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Leader Vote: Own Warning",
+		"text": "United Nations\n\nThere is a World Leader vote in 5 turns, and you have enough Delegates to be elected, or are close to it. That would be a Diplomatic Victory. City-State allies provide more Delegates.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [To be elected, a civilization needs [60]% of the Delegates there can be: 4 for each civilization, 2 for the host and 2 for each City-State.] <Civilopedia link [Wonder/United Nations]>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Leader Vote: First",
 		"text": "United Nations\n\nNo civilization has been elected World Leader. You received the most votes, and gain 2 Delegates for the rest of the game.",
 		"presentation": "Alert",
