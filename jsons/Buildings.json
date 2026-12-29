@@ -195,6 +195,7 @@
 			"Destroyed when the city is captured"
 		],
 		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Cathedrals] belief", "link": "Belief/Cathedrals" },
 			{ "text": "[Great Work of Art] Slot", "link": "Building/[Cathedral] [Great Work of Art]" }
 		]
 	},
@@ -238,6 +239,9 @@
 			"Only available <when religion is enabled>",
 			"Destroyed when the city is captured",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Monasteries] belief", "link": "Belief/Monasteries" }
 		]
 	},
 	{
@@ -251,6 +255,9 @@
 			"Only available <when religion is enabled>",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Mosques] belief", "link": "Belief/Mosques" }
 		]
 	},
 	{
@@ -264,6 +271,9 @@
 			"Only available <when religion is enabled>",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Pagodas] belief", "link": "Belief/Pagodas" }
 		]
 	},
 	{
