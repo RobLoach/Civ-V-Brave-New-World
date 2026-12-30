@@ -492,7 +492,7 @@
 			"Cannot be traded <hidden from users>"
 		],
 		"civilopediaText": [
-			{ "text": "[Hidden Antiquity Site]s can be dug up by [Archaeologist]s for chance of a [Great Work of Writing] or a Cultural Renaissance. They are revealed by completing the [Exploration] Policy tree." },
+			{ "text": "[Hidden Antiquity Site]s can be dug up by [Archaeologist]s for a [Great Work of Writing] or a Cultural Renaissance. They are revealed by completing the [Exploration] Policy tree." },
 			{ "separator": true },
 			{ "text": "Requires [Exploration Complete]", "link": "Policy/Exploration Complete" },
 			{ "text": "Archaeologist", "link": "Unit/Archaeologist" },

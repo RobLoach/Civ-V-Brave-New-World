@@ -510,10 +510,15 @@
 		"civilopediaText": [
 			{ "text": "An [Archaeologist] can either dig up [Antiquity Site]s for [Artifact]s, or turn them into [Landmark]s." },
 			{ "text": "[Archaeologist]s can also dig up [City ruins] for an [Artifact]." },
+			{ "text": "[Archaeologist]s can dig up [Hidden Antiquity Site]s too, and any site under your own cities." },
 			{ "separator": true },
 			{
 				"text": "Antiquity Site",
 				"link": "Resource/Antiquity Site"
+			},
+			{
+				"text": "Hidden Antiquity Site",
+				"link": "Resource/Hidden Antiquity Site"
 			},
 			{
 				"text": "City ruins",
