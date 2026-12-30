@@ -1425,7 +1425,7 @@
 			{
 				"text": "Natural Heritage Sites",
 				"uniques": [
-					"Only available <if [Natural Heritage Sites Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <if [Natural Heritage Sites Passed] is not constructed by anybody> <when number of [[Natural Wonder] Tiles] is more than [0]> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 6) * ([[Second Proposal] resource of [Major] Civilizations] - 6)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [6] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
@@ -1566,7 +1566,7 @@
 			{
 				"text": "World Ideology: Freedom",
 				"uniques": [
-					"Only available <when number of [Adopted [Freedom] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [Adopted [Freedom] Policies by [Major] Civilizations] is more than [0]> <if [International Games Proposal] is constructed by anybody> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 11) * ([[Second Proposal] resource of [Major] Civilizations] - 11)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [11] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
@@ -1599,7 +1599,7 @@
 			{
 				"text": "World Ideology: Order",
 				"uniques": [
-					"Only available <when number of [Adopted [Order] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [Adopted [Order] Policies by [Major] Civilizations] is more than [0]> <if [International Games Proposal] is constructed by anybody> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 12) * ([[Second Proposal] resource of [Major] Civilizations] - 12)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [12] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
@@ -1632,7 +1632,7 @@
 			{
 				"text": "World Ideology: Autocracy",
 				"uniques": [
-					"Only available <when number of [Adopted [Autocracy] Policies by [Major] Civilizations] is more than [0]> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [Adopted [Autocracy] Policies by [Major] Civilizations] is more than [0]> <if [International Games Proposal] is constructed by anybody> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 13) * ([[Second Proposal] resource of [Major] Civilizations] - 13)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [13] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
@@ -1665,7 +1665,7 @@
 			{
 				"text": "Embargo City-States",
 				"uniques": [
-					"Only available <if [Embargo City-States Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <if [Embargo City-States Passed] is not constructed by anybody> <when number of [Remaining [City-States] Civilizations] is more than [0]> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 14) * ([[Second Proposal] resource of [Major] Civilizations] - 14)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [14] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
