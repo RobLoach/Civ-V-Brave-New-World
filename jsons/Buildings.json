@@ -2213,7 +2213,7 @@
 		]
 	},
 	{
-		"name": "International Games Proposal", // A civilization has discovered Radio
+		"name": "Radio Discovered", // A civilization has discovered Radio, which the International Games and World Ideology proposals need
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",

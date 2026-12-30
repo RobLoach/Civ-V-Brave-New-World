@@ -200,7 +200,7 @@
 		"Cannot build [Cargo Ship] units <if [Embargo City-States Passed] is constructed> <hidden from users>", // They can only trade with City-States. @see Units.json
 
 		// World Congress Proposals: Available once any civilization discovers the technology
-		"Gain a free [International Games Proposal] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Radio]> <if [World Congress] is constructed by anybody> <if [International Games Proposal] is not constructed by anybody> <hidden from users>",
+		"Gain a free [Radio Discovered] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Radio]> <if [World Congress] is constructed by anybody> <if [Radio Discovered] is not constructed by anybody> <hidden from users>",
 		"Gain a free [International Space Station Proposal] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Satellites]> <if [World Congress] is constructed by anybody> <if [International Space Station Proposal] is not constructed by anybody> <hidden from users>",
 		"Gain a free [Historical Landmarks Proposal] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Archaeology]> <if [World Congress] is constructed by anybody> <if [Historical Landmarks Proposal] is not constructed by anybody> <hidden from users>",
 		"Gain a free [Nuclear Non-Proliferation Proposal] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Advanced Ballistics]> <when nuclear weapons are enabled> <if [World Congress] is constructed by anybody> <if [Nuclear Non-Proliferation Proposal] is not constructed by anybody> <hidden from users>",
