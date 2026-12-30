@@ -109,7 +109,6 @@
 				{ "text": "International Trade Routes", "link": "Resource/Trade Route" },
 				{ "text": "Should be able to switch [Ideology]", "link": "Building/Ideology" },
 				{ "text": "Ideology Pressure", "link": "Building/Ideology" },
-				{ "text": "Should be able to use [Archaeologist]s to Dig up [City ruins]", "link": "Unit/Archaeologist" },
 				{ "text": "Great Person Points should scale at city-level", "link": "Tutorial/Great People" },
 			{},
 			{ "text": "See also", "header": 4 },
