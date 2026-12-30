@@ -2039,6 +2039,7 @@
 			{ "text": "Cannot build [Atomic Bomb] units", "link": "Unit/Atomic Bomb" },
 			{ "text": "Cannot build [Nuclear Missile] units", "link": "Unit/Nuclear Missile" },
 			{ "text": "World Ideology", "header": 5 },
+			{ "text": "Requires a civilization to discover Radio", "link": "Technology/Radio" },
 			{ "text": "Requires a civilization to adopt that Ideology, and no other World Ideology" },
 			{ "text": "Provides [2] [Delegates] to every civilization with that Ideology", "link": "Resource/Delegates" },
 			{ "text": "Embargo City-States", "header": 5 },
@@ -2212,7 +2213,7 @@
 		]
 	},
 	{
-		"name": "International Games Proposal", // A civilization has discovered Radio
+		"name": "Radio Discovered", // A civilization has discovered Radio, which the International Games and World Ideology proposals need
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
