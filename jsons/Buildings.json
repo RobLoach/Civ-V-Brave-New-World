@@ -1106,12 +1106,12 @@
 	{
         "name": "East India Company",
         "cost": 125,
-        "gold": 2,
+        "gold": 4,
         "isNationalWonder": true,
 		"requiredBuilding": "Market",
         "uniques": [
-			// Trade Routes with other players made to a city with an East India Company will generate an extra 4 Gold for the city owner.
-			"[+1 Gold] from each Trade Route", // ... and the Trade Route owner gains an additional 2 Gold for the Trade Route.
+			// TODO: Trade Routes with other players made to a city with an East India Company will generate an extra 4 Gold for the city owner, and 2 Gold for the Trade Route owner.
+			"[+2 Gold] from each Trade Route <in this city>", // For now, a Trade Route is a City Connection to the capital
             "Cost increases by [30] per owned city"
 		],
         "requiredTech": "Guilds"
