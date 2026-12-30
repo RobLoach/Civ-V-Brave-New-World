@@ -700,7 +700,7 @@
 			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <when number of [Adopted [Autocracy] Policies by [all] Civilizations] is equal to [2]>",
 
 			// Tells every other civilization who adopted it
-			"Triggers the following global alert: [They have chosen their Ideology.] <hidden from users>",
+			"Triggers the following global alert: [Their Ideology is now [Autocracy].] <hidden from users>",
 
 			"Remove [Ideology] [in capital] <hidden from users>",
 			"Get the leader title of [[leaderName] the Terrible]",
@@ -973,7 +973,7 @@
 			"Triggers a [[Ideology]: Free [Order] Tenet] event <when number of [Adopted [Order] Policies by [all] Civilizations] is equal to [2]>",
 
 			// Tells every other civilization who adopted it
-			"Triggers the following global alert: [They have chosen their Ideology.] <hidden from users>",
+			"Triggers the following global alert: [Their Ideology is now [Order].] <hidden from users>",
 
 			"Remove [Ideology] [in capital] <hidden from users>",
 			"Get the leader title of [Chairman [leaderName]]",
@@ -1241,7 +1241,7 @@
 			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <when number of [Adopted [Freedom] Policies by [all] Civilizations] is equal to [2]>",
 
 			// Tells every other civilization who adopted it
-			"Triggers the following global alert: [They have chosen their Ideology.] <hidden from users>",
+			"Triggers the following global alert: [Their Ideology is now [Freedom].] <hidden from users>",
 
 			"Remove [Ideology] [in capital] <hidden from users>",
 			"Get the leader title of [President [leaderName]]",
