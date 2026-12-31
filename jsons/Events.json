@@ -46,7 +46,7 @@
 				"text": "Artifact",
 				"uniques": [
 					"Instantly provides [1] [Artifact] <hidden from users>",
-					"Comment [Will be placed in a [Great Work of Art] slot next turn]",
+					"Comment [Will be placed in the next free [Great Work of Art] slot]",
 					"Comment [+2 [Culture]]",
 					"Comment [+2 [Tourism]]"
 				]
@@ -62,7 +62,7 @@
 				"text": "Create [Great Work of Writing]",
 				"uniques": [
 					"Instantly provides [1] [Great Work of Writing] <hidden from users>",
-					"Comment [Will be placed in a [Great Work of Writing] slot next turn]",
+					"Comment [Will be placed in the next free [Great Work of Writing] slot]",
 					"Comment [+2 [Culture]]",
 					"Comment [+2 [Tourism]]",
 					"[+100]% weight to this choice for AI decisions"
