@@ -1993,6 +1993,9 @@
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
+			"Comment [Major civilizations vote with their [Delegates] for Resolutions and International Projects]",
+			"Comment [The host can make a proposal before each session]",
+			"Comment [The host has extra [Delegates]]",
 			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
