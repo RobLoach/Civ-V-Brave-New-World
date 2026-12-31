@@ -122,7 +122,7 @@
 	{
 		"name": "Archaeological Dig",
         "terrainsCanBeBuiltOn": ["Land"],
-		"culture": 5,
+		"culture": 12, // Removed once finished, so this only has automated units choose it over a Landmark
 		"turnsToBuild": 4,
 		"techRequired": "Archaeology",
 		"uniques": [
