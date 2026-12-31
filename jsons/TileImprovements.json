@@ -105,6 +105,7 @@
             "Will not be replaced by automated units <hidden from users>",
 			"Remove [Antiquity Site] resources from this tile <hidden from users>",
 			"Pillaging this improvement yields approximately [+20 Gold]",
+			"Can be built outside your borders",
 			"Antiquity Dig Site",
 			"Only available <for [Archaeologist] units>",
 
@@ -132,8 +133,8 @@
 			// Antiquity Site
 			"Triggers a [Archaeological Dig] event <in [Antiquity Site] tiles> <hidden from users>",
 
-	        // Hidden Antiquity Site: 30% chance in Civ 5 BNW, but we are generous
-			"Triggers a [Archaeological Dig - Hidden] event <in [Hidden Antiquity Site] tiles> <with [75]% chance> <hidden from users>",
+			// Hidden Antiquity Site: Always finds something, compared to a 30% chance in Civ 5 BNW
+			"Triggers a [Archaeological Dig - Hidden] event <in [Hidden Antiquity Site] tiles> <hidden from users>",
 
 			// Archaeologist is consumed
 			"Triggers a [Archaeological Dig - Destroy Unit] event <hidden from users>",

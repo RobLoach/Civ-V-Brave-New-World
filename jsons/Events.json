@@ -99,7 +99,7 @@
 			{
 				"text": "Artifact",
 				"uniques": [
-					"Instantly provides [1] [Artifact]",
+					"Triggers a [Archaeological Dig] event",
 					"Remove [Antiquity Site] resources from this tile"
 				]
 			}
@@ -113,7 +113,7 @@
 			{
 				"text": "Great Work of Writing",
 				"uniques": [
-					"Instantly provides [1] [Great Work of Writing]",
+					"Triggers a [Archaeological Dig - Hidden] event",
 					"Remove [Hidden Antiquity Site] resources from this tile"
 				]
 			}
@@ -127,7 +127,7 @@
 			{
 				"text": "Artifact",
 				"uniques": [
-					"Instantly provides [1] [Artifact]",
+					"Triggers a [Archaeological Dig] event",
 					"Remove [City ruins] improvements from this tile"
 				]
 			}
