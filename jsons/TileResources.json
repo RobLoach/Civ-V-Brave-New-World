@@ -454,6 +454,12 @@
 		]
 	},
 
+	// Spaceship parts added to the spaceship, so that a Great Engineer can't get more than it needs. @see Events.json
+	{ "name": "SS Booster Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+	{ "name": "SS Cockpit Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+	{ "name": "SS Engine Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+	{ "name": "SS Stasis Chamber Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+
 	// Archeology
     {
         "name": "Antiquity Site",

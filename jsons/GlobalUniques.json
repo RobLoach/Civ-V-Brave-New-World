@@ -16,6 +16,12 @@
 		// Great Admirals can always traverse ocean tiles
 		"Enables [Great Admiral] units to enter ocean tiles <hidden from users>",
 
+		// Count the parts added to the spaceship, so that a Great Engineer can't get more than it needs. @see Events.json
+		"Instantly provides [1] [SS Booster Added] <upon losing a [SS Booster] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
+		"Instantly provides [1] [SS Cockpit Added] <upon losing a [SS Cockpit] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
+		"Instantly provides [1] [SS Engine Added] <upon losing a [SS Engine] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
+		"Instantly provides [1] [SS Stasis Chamber Added] <upon losing a [SS Stasis Chamber] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
+
 		// Cultural Victory condition. @see VictoryTypes.json
 		"Provides [1] [Accumulated Culture] <for every [[Culture] Per Turn]>",
 

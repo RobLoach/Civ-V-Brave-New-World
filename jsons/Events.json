@@ -9,28 +9,28 @@
 				"text": "SS Booster",
 				"uniques": [
 					"Free [SS Booster] appears <hidden from users>",
-					"Only available <after discovering [Advanced Ballistics]> <hidden from users>"
+					"Only available <after discovering [Advanced Ballistics]> <when number of [[[SS Booster] Units] + [SS Booster Added]] is less than [3]> <hidden from users>"
 				]
 			},
 			{
 				"text": "SS Cockpit",
 				"uniques": [
 					"Free [SS Cockpit] appears <hidden from users>",
-					"Only available <after discovering [Satellites]> <hidden from users>"
+					"Only available <after discovering [Satellites]> <when number of [[[SS Cockpit] Units] + [SS Cockpit Added]] is less than [1]> <hidden from users>"
 				]
 			},
 			{
 				"text": "SS Engine",
 				"uniques": [
 					"Free [SS Engine] appears <hidden from users>",
-					"Only available <after discovering [Particle Physics]> <hidden from users>"
+					"Only available <after discovering [Particle Physics]> <when number of [[[SS Engine] Units] + [SS Engine Added]] is less than [1]> <hidden from users>"
 				]
 			},
 			{
 				"text": "SS Stasis Chamber",
 				"uniques": [
 					"Free [SS Stasis Chamber] appears <hidden from users>",
-					"Only available <after discovering [Nanotechnology]> <hidden from users>"
+					"Only available <after discovering [Nanotechnology]> <when number of [[[SS Stasis Chamber] Units] + [SS Stasis Chamber Added]] is less than [1]> <hidden from users>"
 				]
 			}
 		]
