@@ -106,7 +106,7 @@
 			"Remove [Antiquity Site] resources from this tile <hidden from users>",
 			"Pillaging this improvement yields approximately [+20 Gold]",
 			"Can be built outside your borders",
-			"Antiquity Dig Site",
+			"Antiquity Dig Site <hidden from users>",
 			"Only available <for [Archaeologist] units>",
 
 			// Archaeologist is consumed.
@@ -147,7 +147,7 @@
             "Will not be replaced by automated units <hidden from users>",
 			"Can be built outside your borders",
 			"Excluded from map editor",
-			"Antiquity Dig Site",
+			"Antiquity Dig Site <hidden from users>",
 			"Only available <for [Archaeologist] units>"
 		],
 		"shortcutKey": "D",
