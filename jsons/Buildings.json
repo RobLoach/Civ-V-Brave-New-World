@@ -1421,6 +1421,7 @@
 		"requiredBuilding": "Opera House",
 		"uniques": [
 			"Comment [Provides 2 [Great Work of Art] or [Artifact] Slots]",
+			"Instantly provides [1] [Artifact] <for [AI player] Civilizations> <within [3] tiles of a [Antiquity Site]> <hidden from users>", // Unciv's AI does not build Archaeologists
 			"Destroyed when the city is captured"
 		],
 		"civilopediaText": [
