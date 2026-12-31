@@ -1993,11 +1993,15 @@
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
+			"Comment [Major civilizations vote with their [Delegates] for Resolutions and International Projects]",
+			"Comment [The host can make a proposal before each session]",
+			"Comment [The host has extra [Delegates]]",
 			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
 			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only from the former host, once there is a new one
 		],
+		"quote": "'Till the war-drum throbb'd no longer, and the battle-flags were furl'd in the Parliament of man, the Federation of the world.' - Alfred, Lord Tennyson", // From the poem "Locksley Hall" (1842)
 		"requiredTech": "Printing Press",
 		"civilopediaText": [
 			{ "text": "The World Congress is founded in the capital of the first civilization to discover Printing Press after meeting every other major civilization." },
@@ -2061,7 +2065,10 @@
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
-			"Unbuildable",
+			"Comment [Regularly holds a World Leader vote, where all of a civilization's Delegates vote for itself]",
+			"Comment [The civilization elected World Leader achieves a Diplomatic Victory]",
+			"Comment [The host has extra [Delegates]]",
+			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>"
 		],
