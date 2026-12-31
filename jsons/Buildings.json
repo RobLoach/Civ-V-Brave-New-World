@@ -1998,7 +1998,7 @@
 			"Moves to new capital when capital changes <hidden from users>",
 			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only from the former host, once there is a new one
 		],
-		"quote": "'Till the war-drum throbb'd no longer, and the battle-flags were furl'd in the Parliament of man, the Federation of the world.' - Alfred, Lord Tennyson",
+		"quote": "'Till the war-drum throbb'd no longer, and the battle-flags were furl'd in the Parliament of man, the Federation of the world.' - Alfred, Lord Tennyson", // From the poem "Locksley Hall" (1842)
 		"requiredTech": "Printing Press",
 		"civilopediaText": [
 			{ "text": "The World Congress is founded in the capital of the first civilization to discover Printing Press after meeting every other major civilization." },
