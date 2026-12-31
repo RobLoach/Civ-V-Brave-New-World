@@ -681,7 +681,7 @@
 	// Ideology: Autocracy
 	{
 		"name": "Autocracy",
-		"era": "Ancient era",
+		"era": "Industrial era",
 		"priorities": {
             "Neutral": 20,
             "Cultural": 0,
@@ -955,7 +955,7 @@
 	// Ideology: Order
 	{
 		"name": "Order",
-		"era": "Ancient era",
+		"era": "Industrial era",
 		"priorities": {
             "Neutral": 10,
             "Cultural": 0,
@@ -1224,7 +1224,7 @@
 	// Ideology: Freedom
 	{
 		"name": "Freedom",
-		"era": "Ancient era",
+		"era": "Industrial era",
 		"priorities": {
             "Neutral": 30,
             "Cultural": 30,
