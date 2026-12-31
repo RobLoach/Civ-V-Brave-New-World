@@ -2065,7 +2065,10 @@
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
-			"Unbuildable",
+			"Comment [Regularly holds a World Leader vote, where all of a civilization's Delegates vote for itself]",
+			"Comment [The civilization elected World Leader achieves a Diplomatic Victory]",
+			"Comment [The host has extra [Delegates]]",
+			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>"
 		],
