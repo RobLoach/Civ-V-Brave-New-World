@@ -700,6 +700,12 @@
 			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
 			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <when number of [Adopted [Autocracy] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
 
+			// Public Opinion: Compares how many civilizations follow each Ideology
+			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
+
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Autocracy].] <hidden from users>",
 
@@ -974,6 +980,12 @@
 			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
 			"Triggers a [[Ideology]: Free [Order] Tenet] event <when number of [Adopted [Order] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
 
+			// Public Opinion: Compares how many civilizations follow each Ideology
+			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
+
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Order].] <hidden from users>",
 
@@ -1242,6 +1254,12 @@
 			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
 			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
 			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <when number of [Adopted [Freedom] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
+
+			// Public Opinion: Compares how many civilizations follow each Ideology
+			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
 
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Freedom].] <hidden from users>",
