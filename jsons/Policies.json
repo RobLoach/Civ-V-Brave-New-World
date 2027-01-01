@@ -655,7 +655,7 @@
 					"Comment [Increases the Tourism modifier for shared religion, trade routes, and open borders by 15% each]",
 					"[+15]% [Tourism] resource production", // TODO: +15% Tourism when you have a active Trade Routes
 					// TODO: Sharing a Religion should give +15% Tourism
-					"[+15]% [Tourism] resource production <when number of [Remaining [Open Borders] Civilizations] is more than [0]>",
+					"[+1]% [Tourism] resource production <for every [15 * [Remaining [Open Borders] Civilizations] / ([Remaining [Major] Civilizations] - 1)]> <hidden from users>", // @see GlobalUniques.json
 					//"[+15]% [Tourism] resource production <when number of [[{in foreign cities} {in cities following our religion}] Cities] is more than [0]> <hidden from users>",
 					"[-100]% weight to this choice for AI decisions <when [Cultural] Victory is disabled>"
 				],
