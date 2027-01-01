@@ -212,7 +212,7 @@
 	},
 	{
 		"name": "Switch to another Ideology",
-		"text": "Switch [Ideology]\n\nYour people are ready to follow another path. You will lose every Tenet of your current Ideology, and get back the [Culture] they cost to spend on new ones.",
+		"text": "Switch [Ideology]\n\nYour people are ready to follow another path. You will lose every Tenet of your current Ideology, and get back the [Culture] they cost to spend on new ones. There will be [1] turn of Anarchy, where your cities produce nothing.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -268,7 +268,15 @@
 					"Remove [Ideology: Level 2 Tenet] and refund [100]% of its cost",
 					"Remove [Ideology: Level 1 Tenet] and refund [100]% of its cost",
 					"Set [Level 1 Policy] to [0]",
-					"Set [Level 2 Policy] to [0]"
+					"Set [Level 2 Policy] to [0]",
+
+					// Anarchy. Nullifies Growth instead of Food, so that cities don't starve
+					"Nullifies [Production] [in all cities] <for [1] turns>",
+					"Nullifies [Gold] [in all cities] <for [1] turns>",
+					"Nullifies [Science] [in all cities] <for [1] turns>",
+					"Nullifies [Culture] [in all cities] <for [1] turns>",
+					"Nullifies [Faith] [in all cities] <for [1] turns>",
+					"Nullifies Growth [in all cities] <for [1] turns>"
 				]
 			}
 		]
