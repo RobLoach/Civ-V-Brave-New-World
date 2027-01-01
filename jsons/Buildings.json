@@ -1994,7 +1994,7 @@
 			"Comment [Causes [1] turn of Anarchy, where your cities produce nothing]",
 			"Triggers a [Switch to another Ideology] event <hidden from users>",
 			"Unbuildable <hidden from users>",
-			"Shown while unbuilable",
+			"Shown while unbuilable <in [Capital] cities> <when number of [[Adopted [Autocracy] Policies] + [Adopted [Freedom] Policies] + [Adopted [Order] Policies]] is more than [0]>",
 			"Can be purchased for [0] [Gold] [in capital]",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
