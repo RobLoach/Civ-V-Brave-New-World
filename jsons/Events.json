@@ -36,7 +36,7 @@
 		]
 	},
 
-	// Archaeology
+	// Archaeology: The Artifact is given along with this event, as Unciv lets players close it without choosing
 	{
 		"name": "Archaeological Dig",
 		"text": "Your [Archaeologist] discovered a...",
@@ -45,7 +45,6 @@
 			{
 				"text": "Artifact",
 				"uniques": [
-					"Instantly provides [1] [Artifact] <hidden from users>",
 					"Comment [Will be placed in the next free [Great Work of Art] slot]",
 					"Comment [+2 [Culture]]",
 					"Comment [+2 [Tourism]]"
@@ -99,6 +98,7 @@
 			{
 				"text": "Artifact",
 				"uniques": [
+					"Instantly provides [1] [Artifact]",
 					"Triggers a [Archaeological Dig] event",
 					"Remove [Antiquity Site] resources from this tile"
 				]
@@ -127,6 +127,7 @@
 			{
 				"text": "Artifact",
 				"uniques": [
+					"Instantly provides [1] [Artifact]",
 					"Triggers a [Archaeological Dig] event",
 					"Remove [City ruins] improvements from this tile"
 				]
