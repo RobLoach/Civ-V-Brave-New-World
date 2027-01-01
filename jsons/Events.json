@@ -162,9 +162,9 @@
 					"Adopt [Autocracy]",
 					"Comment [Best Victory Types: ♪Cultural ⚖Diplomatic †Domination]",
 					// TODO: Show number of civilizations who have adopted the Ideology for early adopter bonus.
-					"Only available <before adopting [Autocracy]>",
-					"Only available <before adopting [Freedom]>",
-					"Only available <before adopting [Order]>",
+					"Only available <before adopting [Autocracy]> <hidden from users>",
+					"Only available <before adopting [Freedom]> <hidden from users>",
+					"Only available <before adopting [Order]> <hidden from users>",
 					"[+1000]% weight to this choice for AI decisions <for [Preferred Ideology: Autocracy] Civilizations>",
 					"[+1000]% weight to this choice for AI decisions <for [Aztecs] Civilizations>",
 					"[+1000]% weight to this choice for AI decisions <for [Greece] Civilizations>",
@@ -178,9 +178,9 @@
 				"uniques": [
 					"Adopt [Freedom]",
 					"Comment [Best Victory Types: ♪Cultural ⚖Diplomatic ⍾Science]",
-					"Only available <before adopting [Autocracy]>",
-					"Only available <before adopting [Freedom]>",
-					"Only available <before adopting [Order]>",
+					"Only available <before adopting [Autocracy]> <hidden from users>",
+					"Only available <before adopting [Freedom]> <hidden from users>",
+					"Only available <before adopting [Order]> <hidden from users>",
 					"[+1000]% weight to this choice for AI decisions <for [Preferred Ideology: Freedom] Civilizations>",
 					"[+1000]% weight to this choice for AI decisions <for [America] Civilizations>",
 					"[+1000]% weight to this choice for AI decisions <for [Austria] Civilizations>",
@@ -196,9 +196,9 @@
 				"uniques": [
 					"Adopt [Order]",
 					"Comment [Best Victory Types: ♪Cultural †Domination ⍾Science]",
-					"Only available <before adopting [Autocracy]>",
-					"Only available <before adopting [Freedom]>",
-					"Only available <before adopting [Order]>",
+					"Only available <before adopting [Autocracy]> <hidden from users>",
+					"Only available <before adopting [Freedom]> <hidden from users>",
+					"Only available <before adopting [Order]> <hidden from users>",
 					"[+1000]% weight to this choice for AI decisions <for [Preferred Ideology: Order] Civilizations>",
 					"[+1000]% weight to this choice for AI decisions <for [Babylon] Civilizations>",
 					"[+1000]% weight to this choice for AI decisions <for [China] Civilizations>",
@@ -219,7 +219,7 @@
 				"text": "Elite Forces",
 				"uniques": [
 					"Adopt [Elite Forces]",
-					"Only available <before adopting [Elite Forces]>",
+					"Only available <before adopting [Elite Forces]> <hidden from users>",
 					"[-10]% weight to this choice for AI decisions"
 				]
 			},
@@ -227,7 +227,7 @@
 				"text": "Mobilization",
 				"uniques": [
 					"Adopt [Mobilization]",
-					"Only available <before adopting [Mobilization]>",
+					"Only available <before adopting [Mobilization]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -235,7 +235,7 @@
 				"text": "United Front",
 				"uniques": [
 					"Adopt [United Front]",
-					"Only available <before adopting [United Front]>",
+					"Only available <before adopting [United Front]> <hidden from users>",
 					"[-10]% weight to this choice for AI decisions",
 					"[-90]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [3]>"
 				]
@@ -244,7 +244,7 @@
 				"text": "Futurism",
 				"uniques": [
 					"Adopt [Futurism]",
-					"Only available <before adopting [Futurism]>",
+					"Only available <before adopting [Futurism]> <hidden from users>",
 					"[-100]% weight to this choice for AI decisions <when [Cultural] Victory is disabled>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -253,7 +253,7 @@
 				"text": "Industrial Espionage",
 				"uniques": [
 					"Adopt [Industrial Espionage]",
-					"Only available <before adopting [Industrial Espionage]>",
+					"Only available <before adopting [Industrial Espionage]> <hidden from users>",
 					"[-100]% weight to this choice for AI decisions <when espionage is disabled>"
 				]
 			},
@@ -261,7 +261,7 @@
 				"text": "Fortified Borders",
 				"uniques": [
 					"Adopt [Fortified Borders]",
-					"Only available <before adopting [Fortified Borders]>",
+					"Only available <before adopting [Fortified Borders]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -269,7 +269,7 @@
 				"text": "Universal Healthcare (Autocracy)",
 				"uniques": [
 					"Adopt [Universal Healthcare (Autocracy)]",
-					"Only available <before adopting [Universal Healthcare (Autocracy)]>",
+					"Only available <before adopting [Universal Healthcare (Autocracy)]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			}
@@ -284,7 +284,7 @@
 				"text": "Hero of the People",
 				"uniques": [
 					"Adopt [Hero of the People]",
-					"Only available <before adopting [Hero of the People]>",
+					"Only available <before adopting [Hero of the People]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -292,7 +292,7 @@
 				"text": "Socialist Realism",
 				"uniques": [
 					"Adopt [Socialist Realism]",
-					"Only available <before adopting [Socialist Realism]>",
+					"Only available <before adopting [Socialist Realism]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -300,7 +300,7 @@
 				"text": "Skyscrapers",
 				"uniques": [
 					"Adopt [Skyscrapers]",
-					"Only available <before adopting [Skyscrapers]>"
+					"Only available <before adopting [Skyscrapers]> <hidden from users>"
 				]
 			},
 			{
@@ -308,14 +308,14 @@
 				"uniques": [
 					"Adopt [Patriotic War]",
 					"[+10]% weight to this choice for AI decisions",
-					"Only available <before adopting [Patriotic War]>"
+					"Only available <before adopting [Patriotic War]> <hidden from users>"
 				]
 			},
 			{
 				"text": "Double Agents",
 				"uniques": [
 					"Adopt [Double Agents]",
-					"Only available <before adopting [Double Agents]>",
+					"Only available <before adopting [Double Agents]> <hidden from users>",
 					"[-20]% weight to this choice for AI decisions",
 					"[-80]% weight to this choice for AI decisions <when espionage is disabled>"
 				]
@@ -324,7 +324,7 @@
 				"text": "Young Pioneers",
 				"uniques": [
 					"Adopt [Young Pioneers]",
-					"Only available <before adopting [Young Pioneers]>",
+					"Only available <before adopting [Young Pioneers]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -332,7 +332,7 @@
 				"text": "Universal Healthcare (Order)",
 				"uniques": [
 					"Adopt [Universal Healthcare (Order)]",
-					"Only available <before adopting [Universal Healthcare (Order)]>"
+					"Only available <before adopting [Universal Healthcare (Order)]> <hidden from users>"
 				]
 			}
 		]
@@ -346,7 +346,7 @@
 				"text": "Avant Garde",
 				"uniques": [
 					"Adopt [Avant Garde]",
-					"Only available <before adopting [Avant Garde]>",
+					"Only available <before adopting [Avant Garde]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -354,7 +354,7 @@
 				"text": "Creative Expression",
 				"uniques": [
 					"Adopt [Creative Expression]",
-					"Only available <before adopting [Creative Expression]>",
+					"Only available <before adopting [Creative Expression]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -362,7 +362,7 @@
 				"text": "Civil Society",
 				"uniques": [
 					"Adopt [Civil Society]",
-					"Only available <before adopting [Civil Society]>",
+					"Only available <before adopting [Civil Society]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -370,7 +370,7 @@
 				"text": "Covert Action",
 				"uniques": [
 					"Adopt [Covert Action]",
-					"Only available <before adopting [Covert Action]>",
+					"Only available <before adopting [Covert Action]> <hidden from users>",
 					"[-20]% weight to this choice for AI decisions",
 					"[-40]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>",
 					"[-40]% weight to this choice for AI decisions <when espionage is disabled>"
@@ -380,7 +380,7 @@
 				"text": "Capitalism",
 				"uniques": [
 					"Adopt [Capitalism]",
-					"Only available <before adopting [Capitalism]>",
+					"Only available <before adopting [Capitalism]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			},
@@ -388,7 +388,7 @@
 				"text": "Economic Union",
 				"uniques": [
 					"Adopt [Economic Union]",
-					"Only available <before adopting [Economic Union]>",
+					"Only available <before adopting [Economic Union]> <hidden from users>",
 					"[-10]% weight to this choice for AI decisions"
 				]
 			},
@@ -396,7 +396,7 @@
 				"text": "Universal Healthcare (Freedom)",
 				"uniques": [
 					"Adopt [Universal Healthcare (Freedom)]",
-					"Only available <before adopting [Universal Healthcare (Freedom)]>",
+					"Only available <before adopting [Universal Healthcare (Freedom)]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
 			}
@@ -493,7 +493,7 @@
 				"text": "survivors (adds population to a city)",
 				"uniques": [
 					"Remove [Ancient ruins] improvements from this tile <upon entering a [Ancient ruins] tile> <hidden from users>",
-					"Only available <if [Palace] is constructed>", // Needs a city
+					"Only available <if [Palace] is constructed> <hidden from users>", // Needs a city
 					"[+1] population in a random city <hidden from users>",
 					"Unavailable <for units with [[Native Tongue] [survivors (adds population to a city)] I]> <hidden from users>",
 					"Triggers a [Native Tongue Counter] event <hidden from users>",
