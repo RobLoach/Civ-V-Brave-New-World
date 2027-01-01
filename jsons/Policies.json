@@ -1125,8 +1125,8 @@
 				"name": "Cultural Revolution",
 				"uniques": [
 					"Comment [+34% Tourism to other Order Civilizations]",
-					// TODO: Tourism is a single resource, so this applies to all Civilizations, not just other Order ones.
-					"[+34]% [Tourism] resource production <when number of [Adopted [Order] Policies by [all] Civilizations] is more than [1]> <hidden from users>",
+					// Tourism is a single resource, so this is scaled by how many of the other Civilizations follow Order. @see GlobalUniques.json
+					"[+1]% [Tourism] resource production <for every [34 * ([Adopted [Order] Policies by [Major] Civilizations] - 1) / ([Remaining [Major] Civilizations] - 1)]> <hidden from users>",
 					"Instantly provides [1] [Level 2 Policy] <hidden from users>",
 					"Instantly consumes [1] [Level 1 Policy] <hidden from users>",
 					"Only available <when above [1] [Level 1 Policy]> <hidden from users>",
