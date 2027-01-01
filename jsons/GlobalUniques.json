@@ -15,7 +15,6 @@
 
 		// Open Borders: Up to +25% Tourism. Civ V gives +25% against each Civilization with Open Borders, but Tourism here is
 		// a single resource, so this is scaled by how many of the other Civilizations have opened their borders to you.
-		"Comment [Up to +25% [Tourism] as more Civilizations open their borders to you]",
 		"[+1]% [Tourism] resource production <for every [25 * [Remaining [Open Borders] Civilizations] / ([Remaining [Major] Civilizations] - 1)]> <hidden from users>",
 
 		// Great Admirals can always traverse ocean tiles
