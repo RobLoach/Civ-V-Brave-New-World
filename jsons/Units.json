@@ -81,8 +81,8 @@
 		"requiredTech": "Animal Husbandry",
 		"uniques": [
 			"Comment [Can undertake a trade mission with City-State, giving a large sum of gold and [10] Influence]",
-			"Can undertake a trade mission with City-State, giving a large sum of gold and [10] Influence <for units without [[Caravansary] ability]> <hidden from users>",
-			"Can undertake a trade mission with City-State, giving a large sum of gold and [20] Influence <for units with [[Caravansary] ability]> <hidden from users>",
+			"Can undertake a trade mission with City-State, giving a large sum of gold and [10] Influence <for units without [[Caravansary] ability]> <if [Embargo City-States Passed] is not constructed> <hidden from users>",
+			"Can undertake a trade mission with City-State, giving a large sum of gold and [20] Influence <for units with [[Caravansary] ability]> <if [Embargo City-States Passed] is not constructed> <hidden from users>",
 			// TODO: Establish Trade Route (Route must run over land from one city to another.)
 			// TODO: Change Home City (After selecting a city and waiting a turn, allows different trade routes to be made.)
 			"[1] Movement <for [Caravans gain 50% extended range] Civilizations> <hidden from users>", // Caravans gain 50% extended range
@@ -109,8 +109,8 @@
 		"requiredTech": "Sailing",
 		"uniques": [
 			"Comment [Can undertake a trade mission with City-State, giving a large sum of gold and [15] Influence]",
-			"Can undertake a trade mission with City-State, giving a large sum of gold and [15] Influence <for units without [[Harbor] ability]> <hidden from users>",
-			"Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence <for units with [[Harbor] ability]> <hidden from users>",
+			"Can undertake a trade mission with City-State, giving a large sum of gold and [15] Influence <for units without [[Harbor] ability]> <if [Embargo City-States Passed] is not constructed> <hidden from users>",
+			"Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence <for units with [[Harbor] ability]> <if [Embargo City-States Passed] is not constructed> <hidden from users>",
 			// TODO: Establish Trade Route with a different civ (Route must run over water from one coastal city to another.)
 			// TODO: Change Home City (After selecting a coastal city and waiting a turn, allows different trade routes to be made.)
 			"Unavailable <for [City-States] Civilizations> <hidden from users>",
@@ -496,22 +496,31 @@
 		"movement": 4,
 		"uniques": [
 			"Can build [Antiquity Dig Site] improvements on tiles",
-			"Can build [Remove Forest] improvements on tiles",
-			"Can build [Remove Jungle] improvements on tiles",
 			"Cannot be purchased",
 			"Never appears as a Barbarian unit <hidden from users>",
 			"Only available <in cities with a [University]>",
 			"Uncapturable <hidden from users>",
 			"Unavailable <for [City-States] Civilizations> <hidden from users>",
 			"Triggers a [Archaeological Dig in City] event <in [City center] tiles> <in [Antiquity Site] tiles> <after discovering [Archaeology]> <by consuming this unit> <hidden from users>",
-			"Triggers a [Hidden Archaeological Dig in City] event <in [City center] tiles> <in [Hidden Antiquity Site] tiles> <after discovering [Archaeology]> <after discovering [Hidden Antiquity Sites]> <by consuming this unit> <hidden from users>"
+			"Triggers a [Hidden Archaeological Dig in City] event <in [City center] tiles> <in [Hidden Antiquity Site] tiles> <after discovering [Archaeology]> <after discovering [Hidden Antiquity Sites]> <by consuming this unit> <hidden from users>",
+			"Triggers a [Archaeological Dig in City ruins] event <in [City ruins] tiles> <by consuming this unit> <hidden from users>"
 		],
 		"civilopediaText": [
 			{ "text": "An [Archaeologist] can either dig up [Antiquity Site]s for [Artifact]s, or turn them into [Landmark]s." },
+			{ "text": "[Archaeologist]s can also dig up [City ruins] for an [Artifact]." },
+			{ "text": "[Archaeologist]s can dig up [Hidden Antiquity Site]s too, and any site under your own cities." },
 			{ "separator": true },
 			{
 				"text": "Antiquity Site",
 				"link": "Resource/Antiquity Site"
+			},
+			{
+				"text": "Hidden Antiquity Site",
+				"link": "Resource/Hidden Antiquity Site"
+			},
+			{
+				"text": "City ruins",
+				"link": "Improvement/City ruins"
 			},
 			{
 				"text": "Landmark",

@@ -22,7 +22,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -115,7 +115,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -167,7 +167,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -189,14 +189,13 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
 			"Only available <when religion is enabled>",
 			"Comment [Provides 1 [Great Work of Art] or [Artifact] Slot]",
-			"Only available <after adopting [Cathedrals]>", // https://civilization.fandom.com/wiki/Religion_(Civ5)#Follower_Beliefs
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
 		],
 		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Cathedrals] belief", "link": "Belief/Cathedrals" },
 			{ "text": "[Great Work of Art] Slot", "link": "Building/[Cathedral] [Great Work of Art]" }
 		]
 	},
@@ -206,7 +205,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -237,11 +236,12 @@
 			"[+1 Culture, +1 Faith] from [Incense] tiles [in this city]",
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [150] [Faith] [in all cities in which the majority religion is a major religion]",
-			"Only available <after adopting [Monasteries]>",
 			"Only available <when religion is enabled>",
 			"Destroyed when the city is captured",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Monasteries] belief", "link": "Belief/Monasteries" }
 		]
 	},
 	{
@@ -252,11 +252,12 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
-			"Only available <after adopting [Mosques]>",
 			"Only available <when religion is enabled>",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Mosques] belief", "link": "Belief/Mosques" }
 		]
 	},
 	{
@@ -267,11 +268,12 @@
 		"uniques": [
 			"Unbuildable",
 			"Unsellable",
-			"Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
 			"Only available <when religion is enabled>",
-			"Only available <after adopting [Pagodas]>",
 			"Provides [2] [Tourism] <after adopting [Sacred Sites]>",
 			"Destroyed when the city is captured"
+		],
+		"civilopediaText": [
+			{ "text": "Bought with [Faith] in cities that follow a religion with the [Pagodas] belief", "link": "Belief/Pagodas" }
 		]
 	},
 	{
@@ -499,7 +501,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -519,7 +521,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -539,7 +541,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -597,7 +599,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -617,7 +619,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Music]",
 			"Unavailable <without [Great Work of Music]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -674,7 +676,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -694,7 +696,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -855,7 +857,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -883,7 +885,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -911,7 +913,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -939,7 +941,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1162,7 +1164,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1190,7 +1192,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1218,7 +1220,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1276,7 +1278,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Provides [2] [Tourism]",
 			"Provides [1] [Tourism] <in cities with a [Airport]> <hidden from users>",
 			"Provides [1] [Tourism] <in cities with a [Hotel]> <hidden from users>",
@@ -1332,7 +1334,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1360,7 +1362,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1419,6 +1421,7 @@
 		"requiredBuilding": "Opera House",
 		"uniques": [
 			"Comment [Provides 2 [Great Work of Art] or [Artifact] Slots]",
+			"Instantly provides [1] [Artifact] <for [AI player] Civilizations> <within [3] tiles of a [Antiquity Site]> <hidden from users>", // Unciv's AI does not build Archaeologists
 			"Destroyed when the city is captured"
 		],
 		"civilopediaText": [
@@ -1453,7 +1456,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1481,7 +1484,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1524,7 +1527,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
             "Instantly consumes [1] [Great Work of Music]",
             "Unavailable <without [Great Work of Music]> <hidden from users>",
             "Provides [2] [Tourism]",
@@ -1580,7 +1583,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
             "Instantly consumes [1] [Great Work of Music]",
             "Unavailable <without [Great Work of Music]> <hidden from users>",
             "Provides [2] [Tourism]",
@@ -1616,7 +1619,7 @@
         "culture": 2,
         "cost": 1,
         "uniques": [
-            "Great Work",
+            "Great Work <hidden from users>",
             "Instantly consumes [1] [Great Work of Writing]",
             "Unavailable <without [Great Work of Writing]> <hidden from users>",
             "Provides [2] [Tourism]",
@@ -1652,7 +1655,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1712,7 +1715,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1732,7 +1735,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1791,7 +1794,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1811,7 +1814,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Instantly consumes [1] [Great Work of Writing]",
 			"Unavailable <without [Great Work of Writing]> <hidden from users>",
 			"Provides [2] [Tourism]",
@@ -1874,7 +1877,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1902,7 +1905,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1930,7 +1933,7 @@
 		"culture": 2,
 		"cost": 1,
 		"uniques": [
-			"Great Work",
+			"Great Work <hidden from users>",
 			"Unavailable <without [Artifact]> <without [Great Work of Art]> <hidden from users>",
 			"Unavailable <when number of [Artifact] is less than [1]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
 			"Instantly consumes [1] [Artifact] <when number of [Artifact] is more than [0]> <when number of [Great Work of Art] is less than [1]> <hidden from users>",
@@ -1955,12 +1958,11 @@
 
 	// Event Buildings
 	{
-		"name": "Ideology", // Used to Trigger the Ideology pop up.
+		"name": "Ideology", // Used to Trigger the Ideology pop up. @see GlobalUniques.json
 		"cost": 1,
 		"uniques": [
 			"Comment [Choose an [Ideology] upon reaching the [Modern era], or owning 3 [Factory] buildings]",
 			"Automatically built in all cities where it is buildable",
-			"Triggers a [Ideology] event <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Unavailable <before the [Modern era]> <when number of [[Factory] Buildings] is less than [3]> <hidden from users>",
@@ -1990,18 +1992,23 @@
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
+			"Comment [Major civilizations vote with their [Delegates] for Resolutions and International Projects]",
+			"Comment [The host can make a proposal before each session]",
+			"Comment [The host has extra [Delegates]]",
 			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
 			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Removed only from the former host, once there is a new one
 		],
+		"quote": "'Till the war-drum throbb'd no longer, and the battle-flags were furl'd in the Parliament of man, the Federation of the world.' - Alfred, Lord Tennyson", // From the poem "Locksley Hall" (1842)
 		"requiredTech": "Printing Press",
 		"civilopediaText": [
 			{ "text": "The World Congress is founded in the capital of the first civilization to discover Printing Press after meeting every other major civilization." },
 			{ "text": "If no civilization meets these conditions, the World Congress is founded when any civilization reaches the Industrial era." },
 			{ "separator": true },
-			{ "text": "Every [30] turns, adjusted by game speed, the World Congress holds a session, and each major civilization's Delegates vote for a Resolution or an International Project, or for none of them. The option with the most votes passes." },
-			{ "text": "Sessions: every [20] turns on [Quick], [30] on [Standard], [45] on [Epic] and [90] on [Marathon]" },
+			{ "text": "The World Congress holds regular sessions, where each major civilization's Delegates vote for a Resolution or an International Project, or for none of them. An option needs more than half of the votes to pass." },
+			{ "text": "Before each session, the host and the civilization with the most Delegates after it can each make a proposal: a Resolution, an International Project, or the repeal of a Resolution." },
+			{ "text": "Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed" },
 			{ "text": "Delegates", "header": 4 },
 			{ "text": "Each Delegate is one vote, and all of a civilization's Delegates vote for the option it chooses." },
 			{ "text": "The World Congress enters an era when at least half of the civilizations reach it, or when any civilization reaches the next one." },
@@ -2036,8 +2043,11 @@
 			{ "text": "Cannot build [Atomic Bomb] units", "link": "Unit/Atomic Bomb" },
 			{ "text": "Cannot build [Nuclear Missile] units", "link": "Unit/Nuclear Missile" },
 			{ "text": "World Ideology", "header": 5 },
+			{ "text": "Requires a civilization to discover Radio", "link": "Technology/Radio" },
 			{ "text": "Requires a civilization to adopt that Ideology, and no other World Ideology" },
 			{ "text": "Provides [2] [Delegates] to every civilization with that Ideology", "link": "Resource/Delegates" },
+			{ "text": "Embargo City-States", "header": 5 },
+			{ "text": "[Caravan] and [Cargo Ship] units cannot be built or trade with City-States", "link": "Unit/Caravan" },
 			{ "separator": true },
 			{ "text": "The World Congress becomes the United Nations when any civilization reaches the Information era, or at least half of the civilizations reach the Atomic era." },
 			{ "text": "United Nations", "link": "Wonder/United Nations" },
@@ -2048,15 +2058,16 @@
 
 	// United Nations: Not a buildable World Wonder in Brave New World. The World Congress becomes the United Nations. @see GlobalUniques.json
 	// https://civilization.fandom.com/wiki/World_Congress_(Civ5)#United_Nations
-	// TODO: World Leader votes every 20 turns. Unciv holds them every 15 turns, scaled by game speed.
-	// TODO: Delegates. For the World Leader vote, in Unciv every civilization and City-State gets 1 vote, City-States vote with their ally, and the United Nations host gets 2.
+	// Holds a World Leader vote with Delegates, instead of Unciv's own vote for the Diplomatic Victory ("Triggers voting for the Diplomatic Victory")
 	{
 		"name": "United Nations",
 		"buildingType": "Wonder",
 		"isWonder": true, // Fallback for older Unciv versions
 		"uniques": [
-			"Unbuildable",
-			"Triggers voting for the Diplomatic Victory",
+			"Comment [Regularly holds a World Leader vote, where all of a civilization's Delegates vote for itself]",
+			"Comment [The civilization elected World Leader achieves a Diplomatic Victory]",
+			"Comment [The host has extra [Delegates]]",
+			"Unbuildable <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>"
 		],
@@ -2066,7 +2077,11 @@
 			{ "text": "World Congress", "link": "Wonder/World Congress" },
 			{ "separator": true },
 			{ "text": "From then on, the United Nations regularly holds a World Leader vote. The civilization elected World Leader achieves a Diplomatic Victory." },
-			{ "text": "The host of the United Nations casts [2] votes. City-States vote for their ally." },
+			{ "text": "World Leader votes: every [13] turns on [Quick], [20] on [Standard], [30] on [Epic] and [60] on [Marathon]" },
+			{ "text": "All of a civilization's Delegates vote for itself." },
+			{ "text": "To be elected, a civilization needs [60]% of the Delegates there can be: 4 for each civilization, 2 for the host and 2 for each City-State." },
+			{ "text": "If nobody is elected, the civilizations with the most and second most votes each gain 2 Delegates for the rest of the game." },
+			{ "text": "Delegates", "link": "Resource/Delegates" },
 			{ "text": "Diplomatic", "link": "Victory/Diplomatic" }
 		]
 	},
@@ -2205,7 +2220,7 @@
 		]
 	},
 	{
-		"name": "International Games Proposal", // A civilization has discovered Radio
+		"name": "Radio Discovered", // A civilization has discovered Radio, which the International Games and World Ideology proposals need
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
@@ -2233,6 +2248,24 @@
 	},
 	{
 		"name": "Nuclear Non-Proliferation Proposal", // A civilization has discovered Advanced Ballistics
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "United Nations Member", // The civilization has been told the United Nations was founded
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "World Leader Vote Scheduled", // The United Nations holds World Leader votes
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",
@@ -2377,97 +2410,7 @@
 		]
 	},
 	{
-		"name": "Standing Army Tax Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Cultural Heritage Sites Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Natural Heritage Sites Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Arts Funding Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Sciences Funding Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Historical Landmarks Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "Nuclear Non-Proliferation Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "World Ideology: Freedom Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "World Ideology: Order Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
-		"uniques": [
-			"Unbuildable",
-			"Unsellable <hidden from users>",
-			"Moves to new capital when capital changes <hidden from users>",
-			"Will not be displayed in Civilopedia",
-			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
-		]
-	},
-	{
-		"name": "World Ideology: Autocracy Repealed", // The civilization has been told that the Resolution was repealed. Cleared at the next session
+		"name": "Embargo City-States Passed", // The Resolution applies to the civilization, which has been told that it passed
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",

@@ -681,7 +681,7 @@
 	// Ideology: Autocracy
 	{
 		"name": "Autocracy",
-		"era": "Ancient era",
+		"era": "Renaissance era",
 		"priorities": {
             "Neutral": 20,
             "Cultural": 0,
@@ -695,9 +695,13 @@
 			"Unavailable <after adopting [Order]> <hidden from users>",
 
 			// Early Adopter: 2 free tenets if first, 1 free tenet if second.
-			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this>",
-			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this>",
-			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <when number of [Adopted [Autocracy] Policies by [all] Civilizations] is equal to [2]>",
+			"Comment [Early Adopter: [2] free Tenets for the first civilization to adopt it, [1] for the second]",
+			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <when number of [Adopted [Autocracy] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
+
+			// Tells every other civilization who adopted it
+			"Triggers the following global alert: [Their Ideology is now [Autocracy].] <hidden from users>",
 
 			"Remove [Ideology] [in capital] <hidden from users>",
 			"Get the leader title of [[leaderName] the Terrible]",
@@ -951,7 +955,7 @@
 	// Ideology: Order
 	{
 		"name": "Order",
-		"era": "Ancient era",
+		"era": "Renaissance era",
 		"priorities": {
             "Neutral": 10,
             "Cultural": 0,
@@ -965,9 +969,13 @@
 			"Unavailable <after adopting [Autocracy]> <hidden from users>",
 
 			// Early Adopter: 2 free tenets if first, 1 free tenet if second.
-			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this>",
-			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this>",
-			"Triggers a [[Ideology]: Free [Order] Tenet] event <when number of [Adopted [Order] Policies by [all] Civilizations] is equal to [2]>",
+			"Comment [Early Adopter: [2] free Tenets for the first civilization to adopt it, [1] for the second]",
+			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Order] Tenet] event <when number of [Adopted [Order] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
+
+			// Tells every other civilization who adopted it
+			"Triggers the following global alert: [Their Ideology is now [Order].] <hidden from users>",
 
 			"Remove [Ideology] [in capital] <hidden from users>",
 			"Get the leader title of [Chairman [leaderName]]",
@@ -1126,6 +1134,9 @@
 					"Ideology: Level 2 Tenet",
 					"Only available <when number of [Adopted [Ideology: Level 2 Tenet] Policies] is less than [4]> <hidden from users>"
 				],
+				"civilopediaText": [
+					{ "text": "Tourism", "link": "Resources/Tourism" }
+				],
 				"row": 2,
 				"column": 8
 			},
@@ -1216,7 +1227,7 @@
 	// Ideology: Freedom
 	{
 		"name": "Freedom",
-		"era": "Ancient era",
+		"era": "Renaissance era",
 		"priorities": {
             "Neutral": 30,
             "Cultural": 30,
@@ -1230,9 +1241,13 @@
 			"Unavailable <after adopting [Autocracy]> <hidden from users>",
 
 			// Early Adopter: 2 free tenets if first, 1 free tenet if second.
-			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this>",
-			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this>",
-			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <when number of [Adopted [Freedom] Policies by [all] Civilizations] is equal to [2]>",
+			"Comment [Early Adopter: [2] free Tenets for the first civilization to adopt it, [1] for the second]",
+			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <when number of [Adopted [Freedom] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
+
+			// Tells every other civilization who adopted it
+			"Triggers the following global alert: [Their Ideology is now [Freedom].] <hidden from users>",
 
 			"Remove [Ideology] [in capital] <hidden from users>",
 			"Get the leader title of [President [leaderName]]",
@@ -1438,6 +1453,9 @@
 					"[-100]% weight to this choice for AI decisions <when [Cultural] Victory is disabled>",
 					"[+30]% weight to this choice for AI decisions",
 					"Ideology: Level 3 Tenet"
+				],
+				"civilopediaText": [
+					{ "text": "Tourism", "link": "Resources/Tourism" }
 				],
 				"row": 3,
 				"column": 3

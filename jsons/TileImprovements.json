@@ -105,7 +105,8 @@
             "Will not be replaced by automated units <hidden from users>",
 			"Remove [Antiquity Site] resources from this tile <hidden from users>",
 			"Pillaging this improvement yields approximately [+20 Gold]",
-			"Antiquity Dig Site",
+			"Can be built outside your borders",
+			"Antiquity Dig Site <hidden from users>",
 			"Only available <for [Archaeologist] units>",
 
 			// Archaeologist is consumed.
@@ -121,7 +122,7 @@
 	{
 		"name": "Archaeological Dig",
         "terrainsCanBeBuiltOn": ["Land"],
-		"culture": 5,
+		"culture": 12, // Removed once finished, so this only has automated units choose it over a Landmark
 		"turnsToBuild": 4,
 		"techRequired": "Archaeology",
 		"uniques": [
@@ -130,10 +131,11 @@
 			"Removes removable features when built <hidden from users>",
 
 			// Antiquity Site
+			"Instantly provides [1] [Artifact] <in [Antiquity Site] tiles> <hidden from users>",
 			"Triggers a [Archaeological Dig] event <in [Antiquity Site] tiles> <hidden from users>",
 
-	        // Hidden Antiquity Site: 30% chance in Civ 5 BNW, but we are generous
-			"Triggers a [Archaeological Dig - Hidden] event <in [Hidden Antiquity Site] tiles> <with [75]% chance> <hidden from users>",
+			// Hidden Antiquity Site: Always finds something, compared to a 30% chance in Civ 5 BNW
+			"Triggers a [Archaeological Dig - Hidden] event <in [Hidden Antiquity Site] tiles> <hidden from users>",
 
 			// Archaeologist is consumed
 			"Triggers a [Archaeological Dig - Destroy Unit] event <hidden from users>",
@@ -146,7 +148,7 @@
             "Will not be replaced by automated units <hidden from users>",
 			"Can be built outside your borders",
 			"Excluded from map editor",
-			"Antiquity Dig Site",
+			"Antiquity Dig Site <hidden from users>",
 			"Only available <for [Archaeologist] units>"
 		],
 		"shortcutKey": "D",

@@ -176,7 +176,7 @@
 		"uniques": [
 			"Cannot be traded <hidden from users>",
 			"Excluded from map editor",
-			"Not shown on world screen <if [World Congress] is not constructed by anybody>",
+			"Not shown on world screen <if [World Congress] is not constructed by anybody> <if [United Nations] is not constructed by anybody>",
 			"Doesn't generate naturally"
 		],
 		"civilopediaText": [
@@ -186,14 +186,15 @@
 			{ "text": "The host has 1 extra Delegate, or 2 from the Modern era." },
 			{ "text": "Every City-State ally provides 1 Delegate from the Industrial era, and 2 from the Atomic era." },
 			{ "text": "Every civilization with the World Ideology has 2 more Delegates." },
+			{ "text": "After every World Leader vote that elects nobody, the civilizations with the most and second most votes have 2 more Delegates." },
 			{ "separator": true },
 			{ "text": "World Congress", "link": "Wonder/World Congress" }
 		]
 	},
 
-	// World Congress Votes: How many of the civilization's Delegates voted for each option in the current session. @see Events.json
+	// World Congress Proposals: The number (listed in Events.json) of what the host and the second proposer have proposed, and how many of the civilization's Delegates voted for each. @see Events.json
 	{
-		"name": "World's Fair Vote",
+		"name": "First Proposal",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -205,7 +206,7 @@
 		]
 	},
 	{
-		"name": "International Games Vote",
+		"name": "Second Proposal",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -217,7 +218,7 @@
 		]
 	},
 	{
-		"name": "International Space Station Vote",
+		"name": "First Proposal Vote",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -229,7 +230,7 @@
 		]
 	},
 	{
-		"name": "Standing Army Tax Vote",
+		"name": "Second Proposal Vote",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -241,7 +242,7 @@
 		]
 	},
 	{
-		"name": "Cultural Heritage Sites Vote",
+		"name": "No Proposal Vote",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -253,7 +254,21 @@
 		]
 	},
 	{
-		"name": "Natural Heritage Sites Vote",
+		"name": "World Congress Choice",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+
+	// World Congress Proposer: 1 for the host, and 2 for the civilization with the most Delegates after it. World Congress Result is the number of what passed in the latest session. @see GlobalUniques.json
+	{
+		"name": "World Congress Proposer",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -265,7 +280,7 @@
 		]
 	},
 	{
-		"name": "Arts Funding Vote",
+		"name": "World Congress Proposer Delegates",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -277,7 +292,7 @@
 		]
 	},
 	{
-		"name": "Sciences Funding Vote",
+		"name": "World Congress Proposer Lead",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -289,7 +304,7 @@
 		]
 	},
 	{
-		"name": "Historical Landmarks Vote",
+		"name": "World Congress Result",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -300,56 +315,10 @@
 			"Doesn't generate naturally"
 		]
 	},
+
+	// World Congress Session Turn: The turn of the latest session. @see GlobalUniques.json
 	{
-		"name": "Nuclear Non-Proliferation Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "World Ideology: Freedom Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "World Ideology: Order Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "World Ideology: Autocracy Vote",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "No Resolution Vote",
+		"name": "World Congress Session Turn",
 		"resourceType": "Strategic",
 		"uniques": [
 			"Stockpiled <hidden from users>",
@@ -411,6 +380,86 @@
 		]
 	},
 
+	// World Leader Vote. World Leader is 1 for the civilization that was elected. @see GlobalUniques.json and VictoryTypes.json
+	{
+		"name": "World Leader",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Vote",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader First",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Top",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Second",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+	{
+		"name": "World Leader Bonus",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled <hidden from users>",
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
+
+	// Spaceship parts added to the spaceship, so that a Great Engineer can't get more than it needs. @see Events.json
+	{ "name": "SS Booster Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+	{ "name": "SS Cockpit Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+	{ "name": "SS Engine Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+	{ "name": "SS Stasis Chamber Added", "resourceType": "Strategic", "uniques": ["Stockpiled <hidden from users>", "Cannot be traded <hidden from users>", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia", "Doesn't generate naturally"] },
+
 	// Archeology
     {
         "name": "Antiquity Site",
@@ -422,12 +471,13 @@
 			"Landmark"
 		],
         "uniques": [
-			"Generated on every [250] tiles",
+			"Generated on every [350] tiles", // Ancient ruins leave some behind too. @see GlobalUniques.json
 			"Not shown on world screen",
 			"Cannot be traded <hidden from users>"
 		],
 		"civilopediaText": [
 			{ "text": "[Antiquity Site]s can be dug up for [Artifact]s, or turned into [Landmark]s, by [Archaeologist]s." },
+			{ "text": "Some are left behind where [Ancient ruins] were explored." },
 			{ "separator": true },
 			{ "text": "Archaeologist", "link": "Unit/Archaeologist" },
 			{ "text": "See also" },
@@ -448,7 +498,7 @@
 			"Cannot be traded <hidden from users>"
 		],
 		"civilopediaText": [
-			{ "text": "[Hidden Antiquity Site]s can be dug up by [Archaeologist]s for chance of a [Great Work of Writing] or a Cultural Renaissance. They are revealed by completing the [Exploration] Policy tree." },
+			{ "text": "[Hidden Antiquity Site]s can be dug up by [Archaeologist]s for a [Great Work of Writing] or a Cultural Renaissance. They are revealed by completing the [Exploration] Policy tree." },
 			{ "separator": true },
 			{ "text": "Requires [Exploration Complete]", "link": "Policy/Exploration Complete" },
 			{ "text": "Archaeologist", "link": "Unit/Archaeologist" },
