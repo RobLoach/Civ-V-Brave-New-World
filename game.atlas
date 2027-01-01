@@ -214,6 +214,13 @@ BuildingIcons/Ideology
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Switch Ideology
+  rotate: false
+  xy: 220, 1619
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 BuildingIcons/Ikanda
   rotate: false
   xy: 328, 1727

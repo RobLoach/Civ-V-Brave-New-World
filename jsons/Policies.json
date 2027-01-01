@@ -655,7 +655,7 @@
 					"Comment [Increases the Tourism modifier for shared religion, trade routes, and open borders by 15% each]",
 					"[+15]% [Tourism] resource production", // TODO: +15% Tourism when you have a active Trade Routes
 					// TODO: Sharing a Religion should give +15% Tourism
-					"[+15]% [Tourism] resource production <when number of [Remaining [Open Borders] Civilizations] is more than [0]>",
+					"[+1]% [Tourism] resource production <for every [15 * [Remaining [Open Borders] Civilizations] / ([Remaining [Major] Civilizations] - 1)]> <hidden from users>", // @see GlobalUniques.json
 					//"[+15]% [Tourism] resource production <when number of [[{in foreign cities} {in cities following our religion}] Cities] is more than [0]> <hidden from users>",
 					"[-100]% weight to this choice for AI decisions <when [Cultural] Victory is disabled>"
 				],
@@ -681,7 +681,7 @@
 	// Ideology: Autocracy
 	{
 		"name": "Autocracy",
-		"era": "Ancient era",
+		"era": "Renaissance era",
 		"priorities": {
             "Neutral": 20,
             "Cultural": 0,
@@ -694,11 +694,11 @@
 			"Unavailable <after adopting [Freedom]> <hidden from users>",
 			"Unavailable <after adopting [Order]> <hidden from users>",
 
-			// Early Adopter: 2 free tenets if first, 1 free tenet if second.
+			// Early Adopter: 2 free tenets if first, 1 free tenet if second. Not when switching.
 			"Comment [Early Adopter: [2] free Tenets for the first civilization to adopt it, [1] for the second]",
-			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
-			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
-			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <when number of [Adopted [Autocracy] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <when number of [Adopted [Autocracy] Policies by [all] Civilizations] is equal to [2]> <if [Switch Ideology] is not constructed> <hidden from users>",
 
 			// Public Opinion: Compares how many civilizations follow each Ideology
 			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
@@ -961,7 +961,7 @@
 	// Ideology: Order
 	{
 		"name": "Order",
-		"era": "Ancient era",
+		"era": "Renaissance era",
 		"priorities": {
             "Neutral": 10,
             "Cultural": 0,
@@ -974,11 +974,11 @@
 			"Unavailable <after adopting [Freedom]> <hidden from users>",
 			"Unavailable <after adopting [Autocracy]> <hidden from users>",
 
-			// Early Adopter: 2 free tenets if first, 1 free tenet if second.
+			// Early Adopter: 2 free tenets if first, 1 free tenet if second. Not when switching.
 			"Comment [Early Adopter: [2] free Tenets for the first civilization to adopt it, [1] for the second]",
-			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
-			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
-			"Triggers a [[Ideology]: Free [Order] Tenet] event <when number of [Adopted [Order] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Order] Tenet] event <when number of [Adopted [Order] Policies by [all] Civilizations] is equal to [2]> <if [Switch Ideology] is not constructed> <hidden from users>",
 
 			// Public Opinion: Compares how many civilizations follow each Ideology
 			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
@@ -1137,14 +1137,17 @@
 				"name": "Cultural Revolution",
 				"uniques": [
 					"Comment [+34% Tourism to other Order Civilizations]",
-					// TODO: Tourism is a single resource, so this applies to all Civilizations, not just other Order ones.
-					"[+34]% [Tourism] resource production <when number of [Adopted [Order] Policies by [all] Civilizations] is more than [1]> <hidden from users>",
+					// Tourism is a single resource, so this is scaled by how many of the other Civilizations follow Order. @see GlobalUniques.json
+					"[+1]% [Tourism] resource production <for every [34 * ([Adopted [Order] Policies by [Major] Civilizations] - 1) / ([Remaining [Major] Civilizations] - 1)]> <hidden from users>",
 					"Instantly provides [1] [Level 2 Policy] <hidden from users>",
 					"Instantly consumes [1] [Level 1 Policy] <hidden from users>",
 					"Only available <when above [1] [Level 1 Policy]> <hidden from users>",
 					"[-100]% weight to this choice for AI decisions <when [Cultural] Victory is disabled>",
 					"Ideology: Level 2 Tenet",
 					"Only available <when number of [Adopted [Ideology: Level 2 Tenet] Policies] is less than [4]> <hidden from users>"
+				],
+				"civilopediaText": [
+					{ "text": "Tourism", "link": "Resources/Tourism" }
 				],
 				"row": 2,
 				"column": 8
@@ -1236,7 +1239,7 @@
 	// Ideology: Freedom
 	{
 		"name": "Freedom",
-		"era": "Ancient era",
+		"era": "Renaissance era",
 		"priorities": {
             "Neutral": 30,
             "Cultural": 30,
@@ -1249,11 +1252,11 @@
 			"Unavailable <after adopting [Order]> <hidden from users>",
 			"Unavailable <after adopting [Autocracy]> <hidden from users>",
 
-			// Early Adopter: 2 free tenets if first, 1 free tenet if second.
+			// Early Adopter: 2 free tenets if first, 1 free tenet if second. Not when switching.
 			"Comment [Early Adopter: [2] free Tenets for the first civilization to adopt it, [1] for the second]",
-			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
-			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <hidden from users>",
-			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <when number of [Adopted [Freedom] Policies by [all] Civilizations] is equal to [2]> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
+			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <when number of [Adopted [Freedom] Policies by [all] Civilizations] is equal to [2]> <if [Switch Ideology] is not constructed> <hidden from users>",
 
 			// Public Opinion: Compares how many civilizations follow each Ideology
 			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
@@ -1468,6 +1471,9 @@
 					"[-100]% weight to this choice for AI decisions <when [Cultural] Victory is disabled>",
 					"[+30]% weight to this choice for AI decisions",
 					"Ideology: Level 3 Tenet"
+				],
+				"civilopediaText": [
+					{ "text": "Tourism", "link": "Resources/Tourism" }
 				],
 				"row": 3,
 				"column": 3
