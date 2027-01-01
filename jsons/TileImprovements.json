@@ -153,7 +153,6 @@
 		"shortcutKey": "D",
 		"civilopediaText": [
 			{ "text": "[Archaeologist]s can dig up [Antiquity Site]s to produce [Artifact]s, consuming the unit." },
-			{ "text": "The dig is removed once it's finished, so its [Culture] isn't kept." },
 			{ "separator": true },
 			{ "text": "Instantly provides [1] [Artifact]", "link": "Resource/Artifact" },
 			{ "text": "See also" },
