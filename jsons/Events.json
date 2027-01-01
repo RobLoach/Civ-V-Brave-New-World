@@ -211,6 +211,69 @@
 		]
 	},
 	{
+		"name": "Switch to another Ideology",
+		"text": "Switch [Ideology]\n\nYour people are ready to follow another path. You will lose every Tenet of your current Ideology, and get back the [Culture] they cost to spend on new ones.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Autocracy",
+				"uniques": [
+					"Triggers a [Renounce Ideology] event <hidden from users>",
+					"Adopt [Autocracy]",
+					"Remove [Switch Ideology] [in capital] <hidden from users>",
+					"Comment [Best Victory Types: ♪Cultural ⚖Diplomatic †Domination]",
+					"Unavailable <after adopting [Autocracy]> <hidden from users>"
+				]
+			},
+			{
+				"text": "Freedom",
+				"uniques": [
+					"Triggers a [Renounce Ideology] event <hidden from users>",
+					"Adopt [Freedom]",
+					"Remove [Switch Ideology] [in capital] <hidden from users>",
+					"Comment [Best Victory Types: ♪Cultural ⚖Diplomatic ⍾Science]",
+					"Unavailable <after adopting [Freedom]> <hidden from users>"
+				]
+			},
+			{
+				"text": "Order",
+				"uniques": [
+					"Triggers a [Renounce Ideology] event <hidden from users>",
+					"Adopt [Order]",
+					"Remove [Switch Ideology] [in capital] <hidden from users>",
+					"Comment [Best Victory Types: ♪Cultural †Domination ⍾Science]",
+					"Unavailable <after adopting [Order]> <hidden from users>"
+				]
+			},
+			{
+				"text": "Keep your Ideology",
+				"uniques": [
+					"Remove [Switch Ideology] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "Renounce Ideology",
+		"presentation": "None",
+		"choices": [
+			{
+				"text": "Renounce Ideology",
+				"uniques": [
+					// The Ideology itself was free, so it is removed first without a refund. The refund then buys exactly as many new Tenets
+					"Remove [Autocracy]",
+					"Remove [Freedom]",
+					"Remove [Order]",
+					"Remove [Ideology: Level 3 Tenet] and refund [100]% of its cost",
+					"Remove [Ideology: Level 2 Tenet] and refund [100]% of its cost",
+					"Remove [Ideology: Level 1 Tenet] and refund [100]% of its cost",
+					"Set [Level 1 Policy] to [0]",
+					"Set [Level 2 Policy] to [0]"
+				]
+			}
+		]
+	},
+	{
 		"name": "[Ideology]: Free [Autocracy] Tenet",
 		"text": "[Ideology]: Free [Autocracy] Tenet",
 		"presentation": "Alert",

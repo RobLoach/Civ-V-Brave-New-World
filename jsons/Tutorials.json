@@ -107,7 +107,6 @@
 				{ "text": "Since this is an Unciv mod, expect there to be differences from the original Brave New World. Some are noted as // TODOs within the code base, along with the following. If you notice anything, feel free to ask in Discord." },
 				{ "text": "World Congress" },
 				{ "text": "International Trade Routes", "link": "Resource/Trade Route" },
-				{ "text": "Should be able to switch [Ideology]", "link": "Building/Ideology" },
 				{ "text": "Ideology Pressure", "link": "Building/Ideology" },
 				{ "text": "Great Person Points should scale at city-level", "link": "Tutorial/Great People" },
 			{},

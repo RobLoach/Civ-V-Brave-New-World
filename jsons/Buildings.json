@@ -1980,7 +1980,28 @@
 			{ "separator": true },
 			{ "text": "Requires at least one of the following:" },
 			{ "text": "Modern era", "link": "Era/Modern era" },
-			{ "text": "Requires a [Factory] in at least [3] of [your] cities", "link": "Building/Factory" }
+			{ "text": "Requires a [Factory] in at least [3] of [your] cities", "link": "Building/Factory" },
+			{ "separator": true },
+			{ "text": "Switch Ideology", "link": "Building/Switch Ideology" }
+		]
+	},
+
+	{
+		"name": "Switch Ideology", // The Production stands in for Anarchy. Removed by the event
+		"cost": 500,
+		"uniques": [
+			"Comment [Replaces your [Ideology] with another one, and refunds the [Culture] cost of its Tenets]",
+			"Triggers a [Switch to another Ideology] event <hidden from users>",
+			"Cannot be purchased",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Only available <in cities with a [Palace]> <hidden from users>",
+			"Limited to [1] per Civilization <hidden from users>",
+			"Unavailable <before adopting [Autocracy]> <before adopting [Freedom]> <before adopting [Order]> <hidden from users>",
+			"Only available <for [Human player] Civilizations> <hidden from users>" // TODO: Have the AI switch because of public opinion
+		],
+		"civilopediaText": [
+			{ "text": "Ideology", "link": "Building/Ideology" }
 		]
 	},
 
