@@ -36,7 +36,7 @@
 		]
 	},
 
-	// Archaeology: The Artifact is given along with this event, as Unciv lets players close it without choosing
+	// Archaeology
 	{
 		"name": "Archaeological Dig",
 		"text": "Your [Archaeologist] discovered a...",
@@ -45,6 +45,7 @@
 			{
 				"text": "Artifact",
 				"uniques": [
+					"Instantly provides [1] [Artifact] <hidden from users>",
 					"Comment [Will be placed in the next free [Great Work of Art] slot]",
 					"Comment [+2 [Culture]]",
 					"Comment [+2 [Tourism]]"
@@ -98,7 +99,6 @@
 			{
 				"text": "Artifact",
 				"uniques": [
-					"Instantly provides [1] [Artifact]",
 					"Triggers a [Archaeological Dig] event",
 					"Remove [Antiquity Site] resources from this tile"
 				]
@@ -127,7 +127,6 @@
 			{
 				"text": "Artifact",
 				"uniques": [
-					"Instantly provides [1] [Artifact]",
 					"Triggers a [Archaeological Dig] event",
 					"Remove [City ruins] improvements from this tile"
 				]
@@ -1839,43 +1838,10 @@
 		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and more often in later eras. Each civilization will vote for a Resolution or an International Project. Each Delegate is one vote, and allied City-States provide more of them from the Industrial era.",
 		"presentation": "Alert",
 		"choices": [
-			// Popups can't show a calculated number, so there is one choice per game speed, and only the one that applies is shown
 			{
 				"text": "Continue",
 				"uniques": [
-					"Only available <when number of [Speed modifier for [Production]] is equal to [67]> <hidden from users>",
-					"Comment [At this game speed, that is every [20] turns] <Civilopedia link [Wonder/World Congress]>",
-					"Gain a free [World Congress Member] [in capital] <hidden from users>"
-				]
-			},
-			{
-				"text": "Continue",
-				"uniques": [
-					"Only available <when number of [Speed modifier for [Production]] is equal to [100]> <hidden from users>",
-					"Comment [At this game speed, that is every [30] turns] <Civilopedia link [Wonder/World Congress]>",
-					"Gain a free [World Congress Member] [in capital] <hidden from users>"
-				]
-			},
-			{
-				"text": "Continue",
-				"uniques": [
-					"Only available <when number of [Speed modifier for [Production]] is equal to [150]> <hidden from users>",
-					"Comment [At this game speed, that is every [45] turns] <Civilopedia link [Wonder/World Congress]>",
-					"Gain a free [World Congress Member] [in capital] <hidden from users>"
-				]
-			},
-			{
-				"text": "Continue",
-				"uniques": [
-					"Only available <when number of [Speed modifier for [Production]] is equal to [300]> <hidden from users>",
-					"Comment [At this game speed, that is every [90] turns] <Civilopedia link [Wonder/World Congress]>",
-					"Gain a free [World Congress Member] [in capital] <hidden from users>"
-				]
-			},
-			{
-				"text": "Continue",
-				"uniques": [
-					"Only available <when number of [Speed modifier for [Production]] is different than [67]> <when number of [Speed modifier for [Production]] is different than [100]> <when number of [Speed modifier for [Production]] is different than [150]> <when number of [Speed modifier for [Production]] is different than [300]> <hidden from users>",
+					"Comment [Sessions: every [30] turns, [25] from the [Industrial era], [20] from the [Modern era] and [10] from the [Atomic era], adjusted by game speed] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Congress Member] [in capital] <hidden from users>"
 				]
 			}
