@@ -27,9 +27,6 @@
 		"Instantly provides [1] [SS Engine Added] <upon losing a [SS Engine] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
 		"Instantly provides [1] [SS Stasis Chamber Added] <upon losing a [SS Stasis Chamber] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
 
-		// Ask for an Ideology every turn until one is chosen, as the event can be closed
-		"Triggers a [Ideology] event <upon turn start> <if [Ideology] is constructed> <before adopting [Autocracy]> <before adopting [Freedom]> <before adopting [Order]> <hidden from users>",
-
 		// Cultural Victory condition. @see VictoryTypes.json
 		"Provides [1] [Accumulated Culture] <for every [[Culture] Per Turn]>",
 
