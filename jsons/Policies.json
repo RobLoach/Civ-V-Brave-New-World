@@ -705,6 +705,7 @@
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
+			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [1]> <when below [0] [Happiness]> <hidden from users>",
 
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Autocracy].] <hidden from users>",
@@ -985,6 +986,7 @@
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
+			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [1]> <when below [0] [Happiness]> <hidden from users>",
 
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Order].] <hidden from users>",
@@ -1263,6 +1265,7 @@
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
 			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
+			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [1]> <when below [0] [Happiness]> <hidden from users>",
 
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Freedom].] <hidden from users>",

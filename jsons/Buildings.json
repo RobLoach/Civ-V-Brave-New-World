@@ -1987,21 +1987,22 @@
 	},
 
 	{
-		"name": "Switch Ideology", // Bought for free in the capital to open the event, which then removes it
+		"name": "Switch Ideology", // Bought for free in the capital to open the event, which then removes it. The AI gains it from its Ideology
 		"cost": 1,
 		"uniques": [
 			"Comment [Replaces your [Ideology] with another one, and refunds the [Culture] cost of its Tenets]",
 			"Comment [Causes [1] turn of Anarchy, where your cities produce nothing]",
+			"Comment [Only available when more civilizations follow another Ideology]",
 			"Triggers a [Switch to another Ideology] event <hidden from users>",
 			"Unbuildable <hidden from users>",
-			"Shown while unbuilable <in [Capital] cities> <when number of [[Adopted [Autocracy] Policies] + [Adopted [Freedom] Policies] + [Adopted [Order] Policies]] is more than [0]>",
+			// Needs public opinion to favor another Ideology. @see Policies.json
+			"Shown while unbuilable <in [Capital] cities> <when number of [[Adopted [Autocracy] Policies] * (max(max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]), [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]) + [Adopted [Freedom] Policies] * (max(max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]), [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]) + [Adopted [Order] Policies] * (max(max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]), [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations])] is more than [0]>",
 			"Can be purchased for [0] [Gold] [in capital]",
 			"Unsellable <hidden from users>",
 			"Moves to new capital when capital changes <hidden from users>",
 			"Only available <in cities with a [Palace]> <hidden from users>",
 			"Limited to [1] per Civilization <hidden from users>",
-			"Unavailable <before adopting [Autocracy]> <before adopting [Freedom]> <before adopting [Order]> <hidden from users>",
-			"Only available <for [Human player] Civilizations> <hidden from users>" // TODO: Have the AI switch because of public opinion
+			"Only available <when number of [[Adopted [Autocracy] Policies] * (max(max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]), [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]) + [Adopted [Freedom] Policies] * (max(max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]), [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]) + [Adopted [Order] Policies] * (max(max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]), [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations])] is more than [0]> <hidden from users>"
 		],
 		"civilopediaText": [
 			{ "text": "Ideology", "link": "Building/Ideology" }
