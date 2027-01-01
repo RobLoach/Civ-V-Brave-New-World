@@ -131,6 +131,7 @@
 			"Removes removable features when built <hidden from users>",
 
 			// Antiquity Site
+			"Instantly provides [1] [Artifact] <in [Antiquity Site] tiles> <hidden from users>",
 			"Triggers a [Archaeological Dig] event <in [Antiquity Site] tiles> <hidden from users>",
 
 			// Hidden Antiquity Site: Always finds something, compared to a 30% chance in Civ 5 BNW
