@@ -223,7 +223,7 @@
 					"Remove [Switch Ideology] [in capital] <hidden from users>",
 					"Comment [Best Victory Types: ♪Cultural ⚖Diplomatic †Domination]",
 					"Unavailable <after adopting [Autocracy]> <hidden from users>",
-					"[-100]% weight to this choice for AI decisions <when number of [max([Adopted [Freedom] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [0]>"
+					"[-100]% weight to this choice for AI decisions <when number of [max([[Freedom Tourism] resource of [Major] Civilizations], [[Order Tourism] resource of [Major] Civilizations]) - [[Autocracy Tourism] resource of [Major] Civilizations]] is more than [0]>"
 				]
 			},
 			{
@@ -234,7 +234,7 @@
 					"Remove [Switch Ideology] [in capital] <hidden from users>",
 					"Comment [Best Victory Types: ♪Cultural ⚖Diplomatic ⍾Science]",
 					"Unavailable <after adopting [Freedom]> <hidden from users>",
-					"[-100]% weight to this choice for AI decisions <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [0]>"
+					"[-100]% weight to this choice for AI decisions <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Order Tourism] resource of [Major] Civilizations]) - [[Freedom Tourism] resource of [Major] Civilizations]] is more than [0]>"
 				]
 			},
 			{
@@ -245,7 +245,7 @@
 					"Remove [Switch Ideology] [in capital] <hidden from users>",
 					"Comment [Best Victory Types: ♪Cultural †Domination ⍾Science]",
 					"Unavailable <after adopting [Order]> <hidden from users>",
-					"[-100]% weight to this choice for AI decisions <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [0]>"
+					"[-100]% weight to this choice for AI decisions <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Order Tourism] resource of [Major] Civilizations]] is more than [0]>"
 				]
 			},
 			{
@@ -273,6 +273,9 @@
 					"Remove [Ideology: Level 1 Tenet] and refund [100]% of its cost",
 					"Set [Level 1 Policy] to [0]",
 					"Set [Level 2 Policy] to [0]",
+					"Set [Autocracy Tourism] to [0]",
+					"Set [Freedom Tourism] to [0]",
+					"Set [Order Tourism] to [0]",
 
 					// Anarchy. Nullifies Growth instead of Food, so that cities don't starve
 					"Nullifies [Production] [in all cities] <for [1] turns>",

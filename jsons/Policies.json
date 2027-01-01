@@ -700,12 +700,13 @@
 			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
 			"Triggers a [[Ideology]: Free [Autocracy] Tenet] event <when number of [Adopted [Autocracy] Policies by [all] Civilizations] is equal to [2]> <if [Switch Ideology] is not constructed> <hidden from users>",
 
-			// Public Opinion: Compares how many civilizations follow each Ideology
-			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
-			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([Adopted [Order] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Autocracy] Policies by [Major] Civilizations]] is more than [1]> <when below [0] [Happiness]> <hidden from users>",
+			// Public Opinion: Compares the total Tourism of each Ideology. @see TileResources.json
+			"Comment [Public Opinion: Each city has [1] Unhappiness when the total [Tourism] of another Ideology is ahead of yours by [10]% of your [Accumulated Culture], [2] at [30]%, and [3] at [60]%]",
+			"[-1 Happiness] [in all cities] <when number of [max([[Order Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Autocracy Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] / 10]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([[Order Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Autocracy Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 3 / 10]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([[Order Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Autocracy Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 6 / 10]> <hidden from users>",
+			"Set [Autocracy Tourism] to [Tourism] <upon turn start> <hidden from users>",
+			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([[Order Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Autocracy Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 3 / 10]> <when below [0] [Happiness]> <hidden from users>",
 
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Autocracy].] <hidden from users>",
@@ -981,12 +982,13 @@
 			"Triggers a [[Ideology]: Free [Order] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
 			"Triggers a [[Ideology]: Free [Order] Tenet] event <when number of [Adopted [Order] Policies by [all] Civilizations] is equal to [2]> <if [Switch Ideology] is not constructed> <hidden from users>",
 
-			// Public Opinion: Compares how many civilizations follow each Ideology
-			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
-			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Freedom] Policies by [Major] Civilizations]) - [Adopted [Order] Policies by [Major] Civilizations]] is more than [1]> <when below [0] [Happiness]> <hidden from users>",
+			// Public Opinion: Compares the total Tourism of each Ideology. @see TileResources.json
+			"Comment [Public Opinion: Each city has [1] Unhappiness when the total [Tourism] of another Ideology is ahead of yours by [10]% of your [Accumulated Culture], [2] at [30]%, and [3] at [60]%]",
+			"[-1 Happiness] [in all cities] <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Order Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] / 10]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Order Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 3 / 10]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Order Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 6 / 10]> <hidden from users>",
+			"Set [Order Tourism] to [Tourism] <upon turn start> <hidden from users>",
+			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Freedom Tourism] resource of [Major] Civilizations]) - [[Order Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 3 / 10]> <when below [0] [Happiness]> <hidden from users>",
 
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Order].] <hidden from users>",
@@ -1260,12 +1262,13 @@
 			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <if no other Civilization has adopted this> <if [Switch Ideology] is not constructed> <hidden from users>",
 			"Triggers a [[Ideology]: Free [Freedom] Tenet] event <when number of [Adopted [Freedom] Policies by [all] Civilizations] is equal to [2]> <if [Switch Ideology] is not constructed> <hidden from users>",
 
-			// Public Opinion: Compares how many civilizations follow each Ideology
-			"Comment [Public Opinion: Each city has [1] Unhappiness when more civilizations follow another Ideology, [2] when at least 2 more do, and [3] when at least 3 more do]",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [0]> <hidden from users>",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [1]> <hidden from users>",
-			"[-1 Happiness] [in all cities] <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [2]> <hidden from users>",
-			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([Adopted [Autocracy] Policies by [Major] Civilizations], [Adopted [Order] Policies by [Major] Civilizations]) - [Adopted [Freedom] Policies by [Major] Civilizations]] is more than [1]> <when below [0] [Happiness]> <hidden from users>",
+			// Public Opinion: Compares the total Tourism of each Ideology. @see TileResources.json
+			"Comment [Public Opinion: Each city has [1] Unhappiness when the total [Tourism] of another Ideology is ahead of yours by [10]% of your [Accumulated Culture], [2] at [30]%, and [3] at [60]%]",
+			"[-1 Happiness] [in all cities] <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Order Tourism] resource of [Major] Civilizations]) - [[Freedom Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] / 10]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Order Tourism] resource of [Major] Civilizations]) - [[Freedom Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 3 / 10]> <hidden from users>",
+			"[-1 Happiness] [in all cities] <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Order Tourism] resource of [Major] Civilizations]) - [[Freedom Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 6 / 10]> <hidden from users>",
+			"Set [Freedom Tourism] to [Tourism] <upon turn start> <hidden from users>",
+			"Gain a free [Switch Ideology] [in capital] <upon turn start> <for [AI player] Civilizations> <when number of [max([[Autocracy Tourism] resource of [Major] Civilizations], [[Order Tourism] resource of [Major] Civilizations]) - [[Freedom Tourism] resource of [Major] Civilizations]] is more than [[Accumulated Culture] * 3 / 10]> <when below [0] [Happiness]> <hidden from users>",
 
 			// Tells every other civilization who adopted it
 			"Triggers the following global alert: [Their Ideology is now [Freedom].] <hidden from users>",
