@@ -30,7 +30,7 @@
 		"[+2 Gold] <for every [International Trade Route]> <starting from the [Information era]> <hidden from users>",
 		// Entering a war with another civilization ends every route, as they only work with the number of wars they started with
 		// TODO: Only end the routes with that civilization. Unciv can't tell which civilization a route is with
-		"Set [Trade Route Wars] to [[turns] * 3 + ([Trade Route Wars] + 1) % 3] <upon entering a war with [Major] Civilizations> <for [Major] Civilizations> <with [International Trade Route]> <when number of [floor([Trade Route Wars] / 3)] is different than [[turns]]> <hidden from users>",
+		"Set [Trade Route Wars] to [([turns] + 1) * 3 + ([Trade Route Wars] + 1) % 3] <upon entering a war with [Major] Civilizations> <for [Major] Civilizations> <with [International Trade Route]> <when number of [floor([Trade Route Wars] / 3)] is different than [[turns] + 1]> <hidden from users>",
 		// A Trade Route is in use for 30 turns after the unit is used up or lost, which also limits trade missions
 		"Provides [-1] [Trade Route] <upon losing a [non-[{non-[Caravan]} {non-[Cargo Ship]}]] unit> <for [20] turns> <when number of [Speed modifier for [Production]] is less than [100]> <hidden from users>",
 		"Provides [-1] [Trade Route] <upon losing a [non-[{non-[Caravan]} {non-[Cargo Ship]}]] unit> <for [30] turns> <when number of [Speed modifier for [Production]] is equal to [100]> <hidden from users>",

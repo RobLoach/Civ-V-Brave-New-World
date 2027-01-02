@@ -184,7 +184,7 @@
 		]
 	},
 
-	// Trade Route Wars: 3 times the turn a civilization with routes last entered a war, so that it only counts once per turn, plus 0, 1 or 2 in order. @see GlobalUniques.json
+	// Trade Route Wars: 3 times the turn after a civilization with routes last entered a war, so that it only counts once per turn, plus 0, 1 or 2 in order. @see GlobalUniques.json
 	{
 		"name": "Trade Route Wars",
 		"resourceType": "Strategic",
