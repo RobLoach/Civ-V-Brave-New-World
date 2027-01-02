@@ -821,6 +821,7 @@
 		]
 	},
 	// The route only works until Trade Route Wars changes. Unciv ignores the conditions of a timed unique when it starts, so the choice checks them instead. @see GlobalUniques.json
+	// Once it ends, it gives back the Trade Route that losing the unit still has in use
 	{
 		"name": "Trade Route Established",
 		"text": "Trade Route Established",
@@ -831,9 +832,13 @@
 				"uniques": [
 					"Only available <when number of [[Trade Route Wars] % 3] is equal to [0]>",
 					"Provides [1] [International Trade Route] <for [20] turns> <when number of [[Trade Route Wars] % 3] is equal to [0]> <when number of [Speed modifier for [Production]] is less than [100]>",
+					"Provides [1] [Trade Route] <for [20] turns> <when number of [[Trade Route Wars] % 3] is different than [0]> <when number of [Speed modifier for [Production]] is less than [100]>",
 					"Provides [1] [International Trade Route] <for [30] turns> <when number of [[Trade Route Wars] % 3] is equal to [0]> <when number of [Speed modifier for [Production]] is equal to [100]>",
+					"Provides [1] [Trade Route] <for [30] turns> <when number of [[Trade Route Wars] % 3] is different than [0]> <when number of [Speed modifier for [Production]] is equal to [100]>",
 					"Provides [1] [International Trade Route] <for [45] turns> <when number of [[Trade Route Wars] % 3] is equal to [0]> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]>",
-					"Provides [1] [International Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is equal to [0]> <when number of [Speed modifier for [Production]] is more than [299]>"
+					"Provides [1] [Trade Route] <for [45] turns> <when number of [[Trade Route Wars] % 3] is different than [0]> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]>",
+					"Provides [1] [International Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is equal to [0]> <when number of [Speed modifier for [Production]] is more than [299]>",
+					"Provides [1] [Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is different than [0]> <when number of [Speed modifier for [Production]] is more than [299]>"
 				]
 			},
 			{
@@ -841,9 +846,13 @@
 				"uniques": [
 					"Only available <when number of [[Trade Route Wars] % 3] is equal to [1]>",
 					"Provides [1] [International Trade Route] <for [20] turns> <when number of [[Trade Route Wars] % 3] is equal to [1]> <when number of [Speed modifier for [Production]] is less than [100]>",
+					"Provides [1] [Trade Route] <for [20] turns> <when number of [[Trade Route Wars] % 3] is different than [1]> <when number of [Speed modifier for [Production]] is less than [100]>",
 					"Provides [1] [International Trade Route] <for [30] turns> <when number of [[Trade Route Wars] % 3] is equal to [1]> <when number of [Speed modifier for [Production]] is equal to [100]>",
+					"Provides [1] [Trade Route] <for [30] turns> <when number of [[Trade Route Wars] % 3] is different than [1]> <when number of [Speed modifier for [Production]] is equal to [100]>",
 					"Provides [1] [International Trade Route] <for [45] turns> <when number of [[Trade Route Wars] % 3] is equal to [1]> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]>",
-					"Provides [1] [International Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is equal to [1]> <when number of [Speed modifier for [Production]] is more than [299]>"
+					"Provides [1] [Trade Route] <for [45] turns> <when number of [[Trade Route Wars] % 3] is different than [1]> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]>",
+					"Provides [1] [International Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is equal to [1]> <when number of [Speed modifier for [Production]] is more than [299]>",
+					"Provides [1] [Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is different than [1]> <when number of [Speed modifier for [Production]] is more than [299]>"
 				]
 			},
 			{
@@ -851,9 +860,13 @@
 				"uniques": [
 					"Only available <when number of [[Trade Route Wars] % 3] is equal to [2]>",
 					"Provides [1] [International Trade Route] <for [20] turns> <when number of [[Trade Route Wars] % 3] is equal to [2]> <when number of [Speed modifier for [Production]] is less than [100]>",
+					"Provides [1] [Trade Route] <for [20] turns> <when number of [[Trade Route Wars] % 3] is different than [2]> <when number of [Speed modifier for [Production]] is less than [100]>",
 					"Provides [1] [International Trade Route] <for [30] turns> <when number of [[Trade Route Wars] % 3] is equal to [2]> <when number of [Speed modifier for [Production]] is equal to [100]>",
+					"Provides [1] [Trade Route] <for [30] turns> <when number of [[Trade Route Wars] % 3] is different than [2]> <when number of [Speed modifier for [Production]] is equal to [100]>",
 					"Provides [1] [International Trade Route] <for [45] turns> <when number of [[Trade Route Wars] % 3] is equal to [2]> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]>",
-					"Provides [1] [International Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is equal to [2]> <when number of [Speed modifier for [Production]] is more than [299]>"
+					"Provides [1] [Trade Route] <for [45] turns> <when number of [[Trade Route Wars] % 3] is different than [2]> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]>",
+					"Provides [1] [International Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is equal to [2]> <when number of [Speed modifier for [Production]] is more than [299]>",
+					"Provides [1] [Trade Route] <for [90] turns> <when number of [[Trade Route Wars] % 3] is different than [2]> <when number of [Speed modifier for [Production]] is more than [299]>"
 				]
 			}
 		]
