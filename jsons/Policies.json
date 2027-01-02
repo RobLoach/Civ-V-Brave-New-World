@@ -872,6 +872,7 @@
 				"name": "Third Alternative",
 				"uniques": [
 					"[+5 Food, +5 Science] [in capital]",
+					// Listed one by one, as [Strategic] would also double Tourism
 					"[+100]% [Horses] resource production",
 					"[+100]% [Iron] resource production",
 					"[+100]% [Coal] resource production",
