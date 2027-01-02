@@ -11,7 +11,7 @@
 			"[+6 Culture] <before the [Medieval era]>",
 			"[+12 Culture] <starting from the [Medieval era]> <before the [Industrial era]>",
 			"[+26 Culture] <starting from the [Industrial era]>",
-			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
+			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
 			"Provides [1] [Delegates] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
 			"Provides [1] [Delegates] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
 		],
@@ -25,7 +25,7 @@
 		"allyBonusUniques": [
 			"[+2 Food] [in capital]",
 			"[+1 Food] [in all cities]",
-			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
+			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
 			"Provides [1] [Delegates] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
 			"Provides [1] [Delegates] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
 		],
@@ -44,7 +44,7 @@
 			"[+2 Happiness] <before the [Medieval era]>",
 			"[+3 Happiness] <starting from the [Medieval era]>",
 			"Provides a unique luxury",
-			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
+			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
 			"Provides [1] [Delegates] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
 			"Provides [1] [Delegates] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
 		],
@@ -57,7 +57,7 @@
 		],
 		"allyBonusUniques": [
 			"Provides [{non-[Scout]} {Military} {Land}] units every ≈[17] turns",
-			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
+			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
 			"Provides [1] [Delegates] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
 			"Provides [1] [Delegates] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
 		],
@@ -74,7 +74,7 @@
 			"[+6 Faith] <before the [Medieval era]>",
 			"[+12 Faith] <starting from the [Medieval era]> <before the [Industrial era]>",
 			"[+26 Faith] <starting from the [Industrial era]>",
-			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era of the World Congress, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
+			"Comment [City-State allies provide [Delegates]: 1 from the Industrial era, and 2 from the Atomic era] <Civilopedia link [Resource/Delegates]>",
 			"Provides [1] [Delegates] <if [World Congress: Industrial Era] is constructed by anybody> <hidden from users>",
 			"Provides [1] [Delegates] <if [World Congress: Atomic Era] is constructed by anybody> <hidden from users>"
 		],
