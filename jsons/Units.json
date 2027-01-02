@@ -566,7 +566,7 @@
 			"Great Person - [Gold]",
 			"Can undertake a trade mission with City-State, giving a large sum of gold and [60] Influence", // Double Gold, and Double Influence (Double Gold in Nations.json)
 			"Can instantly construct a [Customs house] improvement <by consuming this unit>",
-			"Double movement in [Coast]", // Extra Embarked Movement speed (6 vs 4)
+			"[+2] Movement <for [Embarked] units>",
 			"Unbuildable",
 			"Uncapturable",
             "[This Unit] gets a name from the [Merchant of Venice] group",
