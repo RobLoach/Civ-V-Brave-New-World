@@ -149,6 +149,7 @@
 		"Triggers a [World Congress: World Ideology: Order Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [12]> <hidden from users>",
 		"Triggers a [World Congress: World Ideology: Autocracy Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [13]> <hidden from users>",
 		"Triggers a [World Congress: Embargo City-States Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [14]> <hidden from users>",
+		"Triggers a [World Congress: Scholars in Residence Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [15]> <hidden from users>",
 		"Triggers a [World Congress: Ban Luxury: [Furs] Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [41]> <hidden from users>",
 		"Triggers a [World Congress: Ban Luxury: [Cotton] Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [42]> <hidden from users>",
 		"Triggers a [World Congress: Ban Luxury: [Dyes] Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [43]> <hidden from users>",
@@ -184,6 +185,7 @@
 		"Triggers a [World Congress: World Ideology: Order Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [112]> <hidden from users>",
 		"Triggers a [World Congress: World Ideology: Autocracy Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [113]> <hidden from users>",
 		"Triggers a [World Congress: Embargo City-States Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [114]> <hidden from users>",
+		"Triggers a [World Congress: Scholars in Residence Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [115]> <hidden from users>",
 		"Triggers a [World Congress: Ban Luxury: [Furs] Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [141]> <hidden from users>",
 		"Triggers a [World Congress: Ban Luxury: [Cotton] Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [142]> <hidden from users>",
 		"Triggers a [World Congress: Ban Luxury: [Dyes] Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [143]> <hidden from users>",
@@ -232,6 +234,7 @@
 		"Triggers a [World Congress: World Ideology: Order Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is more than [2]> <for [Major] Civilizations> <if [World Ideology: Order Passed] is constructed by anybody> <when number of [[World Ideology: Order Passed] Buildings] is equal to [0]> <hidden from users>",
 		"Triggers a [World Congress: World Ideology: Autocracy Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is more than [2]> <for [Major] Civilizations> <if [World Ideology: Autocracy Passed] is constructed by anybody> <when number of [[World Ideology: Autocracy Passed] Buildings] is equal to [0]> <hidden from users>",
 		"Triggers a [World Congress: Embargo City-States Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is more than [2]> <for [Major] Civilizations> <if [Embargo City-States Passed] is constructed by anybody> <when number of [[Embargo City-States Passed] Buildings] is equal to [0]> <hidden from users>",
+		"Triggers a [World Congress: Scholars in Residence Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is more than [2]> <for [Major] Civilizations> <if [Scholars in Residence Passed] is constructed by anybody> <when number of [[Scholars in Residence Passed] Buildings] is equal to [0]> <hidden from users>",
 
 		// World Congress Resolutions: The effects of the Resolutions that have passed
 		// https://civilization.fandom.com/wiki/Resolutions_(Civ5)
@@ -256,6 +259,8 @@
 		"Cannot build [Nuclear Missile] units <if [Nuclear Non-Proliferation Passed] is constructed> <hidden from users>",
 		"Cannot build [Caravan] units <if [Embargo City-States Passed] is constructed> <hidden from users>", // They can only trade with City-States. @see Units.json
 		"Cannot build [Cargo Ship] units <if [Embargo City-States Passed] is constructed> <hidden from users>", // They can only trade with City-States. @see Units.json
+		// 20% more quickly is the same as 17% cheaper
+		"[-17]% Science cost of researching [Foreign] Technologies <if [Scholars in Residence Passed] is constructed> <hidden from users>",
 		// Ban Luxury. City-States lose the luxury resource too, as they would still give it to their ally
 		"[-100]% [Furs] resource production <if [Ban Luxury: [Furs] Passed] is constructed by anybody> <hidden from users>",
 		"[-100]% [Cotton] resource production <if [Ban Luxury: [Cotton] Passed] is constructed by anybody> <hidden from users>",

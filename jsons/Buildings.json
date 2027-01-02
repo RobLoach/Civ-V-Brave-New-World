@@ -2073,6 +2073,8 @@
 			{ "text": "Provides [2] [Delegates] to every civilization with that Ideology", "link": "Resource/Delegates" },
 			{ "text": "Embargo City-States", "header": 5 },
 			{ "text": "[Caravan] and [Cargo Ship] units cannot be built or trade with City-States", "link": "Unit/Caravan" },
+			{ "text": "Scholars in Residence", "header": 5 },
+			{ "text": "Technologies are researched [20]% more quickly if at least one other civilization has discovered them", "link": "Tutorial/Science" },
 			{ "text": "Ban Luxury", "header": 5 },
 			{ "text": "Proposed by a civilization that does not have the luxury resource. Several can be banned at once, but never [Jewelry] or [Porcelain]" },
 			{ "text": "No civilization or City-State has this luxury resource, so it gives no Happiness and cannot be traded", "link": "Tutorial/Happiness" },
@@ -2439,6 +2441,16 @@
 	},
 	{
 		"name": "Embargo City-States Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Scholars in Residence Passed", // The Resolution applies to the civilization, which has been told that it passed
 		"uniques": [
 			"Unbuildable",
 			"Unsellable <hidden from users>",

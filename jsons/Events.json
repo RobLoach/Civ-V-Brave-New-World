@@ -1425,6 +1425,7 @@
 	//   12: World Ideology (Order)                112: Repeal
 	//   13: World Ideology (Autocracy)            113: Repeal
 	//   14: Embargo City-States                  114: Repeal
+	//   15: Scholars in Residence                115: Repeal
 	//   41 to 64: Ban Luxury             141 to 164: Repeal
 	//      Furs, Cotton, Dyes, Gems, Gold Ore, Silver, Incense, Ivory, Silk, Spices, Wine, Sugar,
 	//      Marble, Whales, Pearls, Citrus, Copper, Crab, Salt, Truffles, Cocoa, Nutmeg, Cloves, Pepper
@@ -1805,6 +1806,29 @@
 					// With more than its share of the Delegates, it has City-State allies to keep
 					"[+1500]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is more than [[Delegates] resource of [Major] Civilizations]>",
 					"[-99]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is less than [[Delegates] resource of [Major] Civilizations]>",
+					"[-80]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Scholars in Residence",
+				"uniques": [
+					"Only available <if [Scholars in Residence Passed] is not constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 15) * ([[Second Proposal] resource of [Major] Civilizations] - 15)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [15] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Technologies are researched [20]% more quickly if at least one other civilization has discovered them] <Civilopedia link [Tutorial/Science]>",
+					"[+300]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Scholars in Residence]",
+				"uniques": [
+					"Only available <if [Scholars in Residence Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 115) * ([[Second Proposal] resource of [Major] Civilizations] - 115)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [115] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Technologies are researched [20]% more quickly if at least one other civilization has discovered them] <Civilopedia link [Tutorial/Science]>",
 					"[-80]% weight to this choice for AI decisions"
 				]
 			},
@@ -2781,6 +2805,21 @@
 		]
 	},
 	{
+		"name": "World Congress: Scholars in Residence Passed",
+		"text": "[World Congress]\n[Scholars in Residence]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue with [Scholars in Residence]",
+				"uniques": [
+					"Comment [Technologies are researched [20]% more quickly if at least one other civilization has discovered them] <Civilopedia link [Tutorial/Science]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Scholars in Residence Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: Ban Luxury: [Furs] Passed",
 		"text": "[World Congress]\n[Ban Luxury: [Furs]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
@@ -3308,6 +3347,21 @@
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Scholars in Residence Repealed",
+		"text": "[World Congress]\n[Scholars in Residence] Repealed\n\nThis Resolution no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue without [Scholars in Residence]",
+				"uniques": [
+					"Comment [Technologies are researched [20]% more quickly if at least one other civilization has discovered them] <Civilopedia link [Tutorial/Science]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Scholars in Residence Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]
