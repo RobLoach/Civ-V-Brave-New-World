@@ -35,6 +35,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Palace]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -124,6 +125,7 @@
 			"Provides [2] [Tourism] <in cities with a [National Visitor Center]> <hidden from users>",
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>",
 			"Only available <in cities with a [Royal Library]> <hidden from users>",
 			"New [Military] units start with [10] XP [in this city]"
@@ -177,6 +179,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Amphitheater]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -218,6 +221,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Cathedral]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -511,6 +515,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Broadway]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -531,6 +536,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Broadway]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -551,6 +557,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Broadway]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -609,6 +616,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Sydney Opera House]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -629,6 +637,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Sydney Opera House]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -686,6 +695,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Globe Theatre]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -706,6 +716,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Globe Theatre]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -870,6 +881,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [The Louvre]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -898,6 +910,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [The Louvre]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -926,6 +939,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [The Louvre]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -954,6 +968,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [The Louvre]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1177,6 +1192,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Uffizi]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1205,6 +1221,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Uffizi]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1233,6 +1250,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Uffizi]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1286,6 +1304,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Parthenon]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1347,6 +1366,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Sistine Chapel]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1375,6 +1395,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Sistine Chapel]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1469,6 +1490,7 @@
             "Never destroyed when the city is captured <hidden from users>",
             "Unsellable <hidden from users>",
 			"Only available <in cities with a [Museum]> <hidden from users>",
+            "Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
             "Automatically built in all cities where it is buildable <hidden from users>"
         ],
 		"civilopediaText": [
@@ -1497,6 +1519,7 @@
             "Never destroyed when the city is captured <hidden from users>",
             "Unsellable <hidden from users>",
 			"Only available <in cities with a [Museum]> <hidden from users>",
+            "Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
             "Automatically built in all cities where it is buildable <hidden from users>"
         ],
 		"civilopediaText": [
@@ -1537,6 +1560,7 @@
             "Never destroyed when the city is captured <hidden from users>",
             "Unsellable <hidden from users>",
 			"Only available <in cities with a [Opera House]> <hidden from users>",
+            "Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
             "Automatically built in all cities where it is buildable <hidden from users>"
         ],
         "civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1593,6 +1617,7 @@
             "Never destroyed when the city is captured <hidden from users>",
             "Unsellable <hidden from users>",
 			"Only available <in cities with a [Broadcast Tower]> <hidden from users>",
+            "Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
             "Automatically built in all cities where it is buildable <hidden from users>"
         ],
         "civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1629,6 +1654,7 @@
             "Never destroyed when the city is captured <hidden from users>",
             "Unsellable <hidden from users>",
 			"Only available <in cities with a [National Epic]> <hidden from users>",
+            "Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
             "Automatically built in all cities where it is buildable <hidden from users>"
         ],
         "civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1665,6 +1691,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Heroic Epic]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1725,6 +1752,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [The Great Library]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1745,6 +1773,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [The Great Library]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1804,6 +1833,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Oxford University]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1824,6 +1854,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Oxford University]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [{"text": "Great Works", "link": "Tutorial/Great Works"}]
@@ -1890,6 +1921,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Hermitage]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1918,6 +1950,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Hermitage]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
@@ -1946,6 +1979,7 @@
 			"Never destroyed when the city is captured <hidden from users>",
 			"Unsellable <hidden from users>",
 			"Only available <in cities with a [Hermitage]> <hidden from users>",
+			"Unbuildable <for [Human player] Civilizations> <hidden from users>", // Bought for free instead, see GlobalUniques.json
 			"Automatically built in all cities where it is buildable <hidden from users>"
 		],
 		"civilopediaText": [
