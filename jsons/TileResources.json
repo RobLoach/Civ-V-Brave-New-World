@@ -316,32 +316,6 @@
 		]
 	},
 
-	// Banned Luxury: The number of the luxury resource that is banned, or 0. Banned Luxury Count is 1 if there is one. @see GlobalUniques.json
-	{
-		"name": "Banned Luxury",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-	{
-		"name": "Banned Luxury Count",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled <hidden from users>",
-			"Cannot be traded <hidden from users>",
-			"Excluded from map editor",
-			"Not shown on world screen",
-			"Will not be displayed in Civilopedia",
-			"Doesn't generate naturally"
-		]
-	},
-
 	// World Congress Session Turn: The turn of the latest session. @see GlobalUniques.json
 	{
 		"name": "World Congress Session Turn",
