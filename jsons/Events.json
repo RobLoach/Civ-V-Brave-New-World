@@ -3000,7 +3000,7 @@
 	},
 	{
 		"name": "World Congress: Standing Army Tax Repealed",
-		"text": "[World Congress]\n[Standing Army Tax]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Standing Army Tax] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3014,7 +3014,7 @@
 	},
 	{
 		"name": "World Congress: Cultural Heritage Sites Repealed",
-		"text": "[World Congress]\n[Cultural Heritage Sites]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Cultural Heritage Sites] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3028,7 +3028,7 @@
 	},
 	{
 		"name": "World Congress: Natural Heritage Sites Repealed",
-		"text": "[World Congress]\n[Natural Heritage Sites]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Natural Heritage Sites] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3042,7 +3042,7 @@
 	},
 	{
 		"name": "World Congress: Arts Funding Repealed",
-		"text": "[World Congress]\n[Arts Funding]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Arts Funding] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3056,7 +3056,7 @@
 	},
 	{
 		"name": "World Congress: Sciences Funding Repealed",
-		"text": "[World Congress]\n[Sciences Funding]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Sciences Funding] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3070,7 +3070,7 @@
 	},
 	{
 		"name": "World Congress: Historical Landmarks Repealed",
-		"text": "[World Congress]\n[Historical Landmarks]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Historical Landmarks] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3084,7 +3084,7 @@
 	},
 	{
 		"name": "World Congress: Nuclear Non-Proliferation Repealed",
-		"text": "[World Congress]\n[Nuclear Non-Proliferation]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Nuclear Non-Proliferation] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3098,7 +3098,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Freedom Repealed",
-		"text": "[World Congress]\n[World Ideology (Freedom)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Freedom)] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3113,7 +3113,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Order Repealed",
-		"text": "[World Congress]\n[World Ideology (Order)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Order)] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3128,7 +3128,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Autocracy Repealed",
-		"text": "[World Congress]\n[World Ideology (Autocracy)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Autocracy)] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3143,7 +3143,7 @@
 	},
 	{
 		"name": "World Congress: Embargo City-States Repealed",
-		"text": "[World Congress]\n[Embargo City-States]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Embargo City-States] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3157,7 +3157,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury Repealed",
-		"text": "[World Congress]\n[Ban Luxury]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			// One choice per luxury resource, as above
