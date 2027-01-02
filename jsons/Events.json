@@ -1421,9 +1421,9 @@
 	//    8: Sciences Funding                     108: Repeal
 	//    9: Historical Landmarks                 109: Repeal
 	//   10: Nuclear Non-Proliferation            110: Repeal
-	//   11: World Ideology: Freedom              111: Repeal
-	//   12: World Ideology: Order                112: Repeal
-	//   13: World Ideology: Autocracy            113: Repeal
+	//   11: World Ideology (Freedom)              111: Repeal
+	//   12: World Ideology (Order)                112: Repeal
+	//   13: World Ideology (Autocracy)            113: Repeal
 	//   14: Embargo City-States                  114: Repeal
 	// These use the same numbers: First Proposal, Second Proposal and World Congress Result. @see TileResources.json and GlobalUniques.json
 	{
@@ -1670,7 +1670,7 @@
 				]
 			},
 			{
-				"text": "World Ideology: Freedom",
+				"text": "World Ideology (Freedom)",
 				"uniques": [
 					"Only available <when number of [Adopted [Freedom] Policies by [Major] Civilizations] is more than [0]> <if [Radio Discovered] is constructed by anybody> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 11) * ([[Second Proposal] resource of [Major] Civilizations] - 11)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
@@ -1687,7 +1687,7 @@
 				]
 			},
 			{
-				"text": "Repeal [World Ideology: Freedom]",
+				"text": "Repeal [World Ideology (Freedom)]",
 				"uniques": [
 					"Only available <if [World Ideology: Freedom Passed] is constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 111) * ([[Second Proposal] resource of [Major] Civilizations] - 111)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
@@ -1703,7 +1703,7 @@
 				]
 			},
 			{
-				"text": "World Ideology: Order",
+				"text": "World Ideology (Order)",
 				"uniques": [
 					"Only available <when number of [Adopted [Order] Policies by [Major] Civilizations] is more than [0]> <if [Radio Discovered] is constructed by anybody> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 12) * ([[Second Proposal] resource of [Major] Civilizations] - 12)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
@@ -1720,7 +1720,7 @@
 				]
 			},
 			{
-				"text": "Repeal [World Ideology: Order]",
+				"text": "Repeal [World Ideology (Order)]",
 				"uniques": [
 					"Only available <if [World Ideology: Order Passed] is constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 112) * ([[Second Proposal] resource of [Major] Civilizations] - 112)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
@@ -1736,7 +1736,7 @@
 				]
 			},
 			{
-				"text": "World Ideology: Autocracy",
+				"text": "World Ideology (Autocracy)",
 				"uniques": [
 					"Only available <when number of [Adopted [Autocracy] Policies by [Major] Civilizations] is more than [0]> <if [Radio Discovered] is constructed by anybody> <if [World Ideology: Freedom Passed] is not constructed by anybody> <if [World Ideology: Order Passed] is not constructed by anybody> <if [World Ideology: Autocracy Passed] is not constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 13) * ([[Second Proposal] resource of [Major] Civilizations] - 13)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
@@ -1753,7 +1753,7 @@
 				]
 			},
 			{
-				"text": "Repeal [World Ideology: Autocracy]",
+				"text": "Repeal [World Ideology (Autocracy)]",
 				"uniques": [
 					"Only available <if [World Ideology: Autocracy Passed] is constructed by anybody> <hidden from users>",
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 113) * ([[Second Proposal] resource of [Major] Civilizations] - 113)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
@@ -2127,7 +2127,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Freedom Passed",
-		"text": "World Congress: [World Ideology: Freedom]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "World Congress: [World Ideology (Freedom)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2142,7 +2142,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Order Passed",
-		"text": "World Congress: [World Ideology: Order]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "World Congress: [World Ideology (Order)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2157,7 +2157,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Autocracy Passed",
-		"text": "World Congress: [World Ideology: Autocracy]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "World Congress: [World Ideology (Autocracy)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2285,7 +2285,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Freedom Repealed",
-		"text": "World Congress: [World Ideology: Freedom]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "World Congress: [World Ideology (Freedom)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2299,7 +2299,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Order Repealed",
-		"text": "World Congress: [World Ideology: Order]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "World Congress: [World Ideology (Order)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2313,7 +2313,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Autocracy Repealed",
-		"text": "World Congress: [World Ideology: Autocracy]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "World Congress: [World Ideology (Autocracy)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
