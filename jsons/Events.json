@@ -39,7 +39,7 @@
 	// Archaeology
 	{
 		"name": "Archaeological Dig",
-		"text": "Archaeological Dig\n\nYour [Archaeologist] discovered an [Artifact].",
+		"text": "[Archaeological Dig]\n\nYour [Archaeologist] discovered an [Artifact].",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -55,7 +55,7 @@
 	},
 	{
 		"name": "Archaeological Dig - Hidden",
-		"text": "Archaeological Dig\n\nYour [Archaeologist] discovered ancient writing.",
+		"text": "[Archaeological Dig]\n\nYour [Archaeologist] discovered ancient writing.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1387,7 +1387,7 @@
 	// World Congress Option: Asked once, at the start of the game. @see GlobalUniques.json
 	{
 		"name": "World Congress Option",
-		"text": "World Congress\n\nWould you like to play with the World Congress?\n\nCivilizations vote in it on Resolutions that apply to everyone, and on International Projects that reward those who contribute to them. Your choice applies to every civilization, for the whole game.",
+		"text": "[World Congress]\n\nWould you like to play with the World Congress?\n\nCivilizations vote in it on Resolutions that apply to everyone, and on International Projects that reward those who contribute to them. Your choice applies to every civilization, for the whole game.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1428,7 +1428,7 @@
 	// These use the same numbers: First Proposal, Second Proposal and World Congress Result. @see TileResources.json and GlobalUniques.json
 	{
 		"name": "World Congress Session",
-		"text": "World Congress\n\nWhat should the world take on?\n\nInternational Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
+		"text": "[World Congress]\n\nWhat should the world take on?\n\nInternational Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1677,6 +1677,7 @@
 					"Set [World Congress Choice] to [11] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1695,6 +1696,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Freedom]>",
 					"[-96]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1710,6 +1712,7 @@
 					"Set [World Congress Choice] to [12] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Order]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1728,6 +1731,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Order]>",
 					"[-96]% weight to this choice for AI decisions <after adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1743,6 +1747,7 @@
 					"Set [World Congress Choice] to [13] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1761,6 +1766,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Autocracy]>",
 					"[-96]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1813,7 +1819,7 @@
 	},
 	{
 		"name": "World Congress: Proposal",
-		"text": "World Congress\n\nYou may make a proposal for the next session of the World Congress, where every civilization will vote on it.",
+		"text": "[World Congress]\n\nYou may make a proposal for the next session of the World Congress, where every civilization will vote on it.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1845,7 +1851,7 @@
 	// World Leader Vote. @see GlobalUniques.json
 	{
 		"name": "United Nations Founded",
-		"text": "United Nations\n\nThe United Nations has been founded. It regularly holds a World Leader vote, where all of your Delegates vote for you. The civilization elected World Leader achieves a Diplomatic Victory.",
+		"text": "[United Nations]\n\nThe United Nations has been founded. It regularly holds a World Leader vote, where all of your Delegates vote for you. The civilization elected World Leader achieves a Diplomatic Victory.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1860,7 +1866,7 @@
 	},
 	{
 		"name": "World Leader Vote: Rival Warning",
-		"text": "United Nations: World Leader Vote\n\nThere is a World Leader vote in 5 turns, and another civilization has enough Delegates to be elected, or is close to it. That would be a Diplomatic Victory. You can stop it by becoming the ally of its City-States.",
+		"text": "[United Nations]\nWorld Leader Vote\n\nThere is a World Leader vote in 5 turns, and another civilization has enough Delegates to be elected, or is close to it. That would be a Diplomatic Victory. You can stop it by becoming the ally of its City-States.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1873,7 +1879,7 @@
 	},
 	{
 		"name": "World Leader Vote: Own Warning",
-		"text": "United Nations: World Leader Vote\n\nThere is a World Leader vote in 5 turns, and you have enough Delegates to be elected, or are close to it. That would be a Diplomatic Victory. City-State allies provide more Delegates.",
+		"text": "[United Nations]\nWorld Leader Vote\n\nThere is a World Leader vote in 5 turns, and you have enough Delegates to be elected, or are close to it. That would be a Diplomatic Victory. City-State allies provide more Delegates.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1886,7 +1892,7 @@
 	},
 	{
 		"name": "World Leader Vote: First",
-		"text": "United Nations: No World Leader\n\nNo civilization has been elected World Leader. You received the most votes, and gain 2 Delegates for the rest of the game.",
+		"text": "[United Nations]\nNo World Leader\n\nNo civilization has been elected World Leader. You received the most votes, and gain 2 Delegates for the rest of the game.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1899,7 +1905,7 @@
 	},
 	{
 		"name": "World Leader Vote: Second",
-		"text": "United Nations: No World Leader\n\nNo civilization has been elected World Leader. You received the second most votes, and gain 2 Delegates for the rest of the game.",
+		"text": "[United Nations]\nNo World Leader\n\nNo civilization has been elected World Leader. You received the second most votes, and gain 2 Delegates for the rest of the game.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1912,7 +1918,7 @@
 	},
 	{
 		"name": "World Leader Vote: Others",
-		"text": "United Nations: No World Leader\n\nNo civilization has been elected World Leader. The civilizations with the most and second most votes have each gained 2 Delegates.",
+		"text": "[United Nations]\nNo World Leader\n\nNo civilization has been elected World Leader. The civilizations with the most and second most votes have each gained 2 Delegates.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1927,7 +1933,7 @@
 	// World Congress Announcements. @see GlobalUniques.json
 	{
 		"name": "World Congress Founded",
-		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Each civilization votes in its sessions with its Delegates.",
+		"text": "[World Congress]\n\nThe nations of the world have founded the World Congress. Each civilization votes in its sessions with its Delegates.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1941,7 +1947,7 @@
 	},
 	{
 		"name": "World Congress: New Host",
-		"text": "World Congress\n\nYou have the most Delegates, so the World Congress has moved to your capital. The host has extra Delegates.",
+		"text": "[World Congress]\n\nYou have the most Delegates, so the World Congress has moved to your capital. The host has extra Delegates.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1954,7 +1960,7 @@
 	},
 	{
 		"name": "World Congress: Former Host",
-		"text": "World Congress\n\nAnother civilization has more Delegates than you, so you no longer host the World Congress. A new host is chosen when the World Congress enters an era.",
+		"text": "[World Congress]\n\nAnother civilization has more Delegates than you, so you no longer host the World Congress. A new host is chosen when the World Congress enters an era.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1967,7 +1973,7 @@
 	},
 	{
 		"name": "World Congress: World's Fair Passed",
-		"text": "World Congress: [World's Fair]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
+		"text": "[World Congress]\n[World's Fair]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1984,7 +1990,7 @@
 	},
 	{
 		"name": "World Congress: International Games Passed",
-		"text": "World Congress: [International Games]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
+		"text": "[World Congress]\n[International Games]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2001,7 +2007,7 @@
 	},
 	{
 		"name": "World Congress: International Space Station Passed",
-		"text": "World Congress: [International Space Station Project]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
+		"text": "[World Congress]\n[International Space Station Project]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2018,7 +2024,7 @@
 	},
 	{
 		"name": "World Congress: Standing Army Tax Passed",
-		"text": "World Congress: [Standing Army Tax]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Standing Army Tax]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2033,7 +2039,7 @@
 	},
 	{
 		"name": "World Congress: Cultural Heritage Sites Passed",
-		"text": "World Congress: [Cultural Heritage Sites]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Cultural Heritage Sites]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2048,7 +2054,7 @@
 	},
 	{
 		"name": "World Congress: Natural Heritage Sites Passed",
-		"text": "World Congress: [Natural Heritage Sites]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Natural Heritage Sites]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2063,7 +2069,7 @@
 	},
 	{
 		"name": "World Congress: Arts Funding Passed",
-		"text": "World Congress: [Arts Funding]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Arts Funding]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2079,7 +2085,7 @@
 	},
 	{
 		"name": "World Congress: Sciences Funding Passed",
-		"text": "World Congress: [Sciences Funding]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Sciences Funding]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2095,7 +2101,7 @@
 	},
 	{
 		"name": "World Congress: Historical Landmarks Passed",
-		"text": "World Congress: [Historical Landmarks]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Historical Landmarks]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2111,7 +2117,7 @@
 	},
 	{
 		"name": "World Congress: Nuclear Non-Proliferation Passed",
-		"text": "World Congress: [Nuclear Non-Proliferation]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Nuclear Non-Proliferation]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2127,13 +2133,14 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Freedom Passed",
-		"text": "World Congress: [World Ideology (Freedom)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[World Ideology (Freedom)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Freedom Passed] [in capital] <hidden from users>"
 				]
@@ -2142,13 +2149,14 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Order Passed",
-		"text": "World Congress: [World Ideology (Order)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[World Ideology (Order)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Order Passed] [in capital] <hidden from users>"
 				]
@@ -2157,13 +2165,14 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Autocracy Passed",
-		"text": "World Congress: [World Ideology (Autocracy)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[World Ideology (Autocracy)]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Autocracy Passed] [in capital] <hidden from users>"
 				]
@@ -2172,7 +2181,7 @@
 	},
 	{
 		"name": "World Congress: Embargo City-States Passed",
-		"text": "World Congress: [Embargo City-States]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"text": "[World Congress]\n[Embargo City-States]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2187,7 +2196,7 @@
 	},
 	{
 		"name": "World Congress: Standing Army Tax Repealed",
-		"text": "World Congress: [Standing Army Tax]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Standing Army Tax]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2201,7 +2210,7 @@
 	},
 	{
 		"name": "World Congress: Cultural Heritage Sites Repealed",
-		"text": "World Congress: [Cultural Heritage Sites]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Cultural Heritage Sites]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2215,7 +2224,7 @@
 	},
 	{
 		"name": "World Congress: Natural Heritage Sites Repealed",
-		"text": "World Congress: [Natural Heritage Sites]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Natural Heritage Sites]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2229,7 +2238,7 @@
 	},
 	{
 		"name": "World Congress: Arts Funding Repealed",
-		"text": "World Congress: [Arts Funding]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Arts Funding]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2243,7 +2252,7 @@
 	},
 	{
 		"name": "World Congress: Sciences Funding Repealed",
-		"text": "World Congress: [Sciences Funding]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Sciences Funding]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2257,7 +2266,7 @@
 	},
 	{
 		"name": "World Congress: Historical Landmarks Repealed",
-		"text": "World Congress: [Historical Landmarks]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Historical Landmarks]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2271,7 +2280,7 @@
 	},
 	{
 		"name": "World Congress: Nuclear Non-Proliferation Repealed",
-		"text": "World Congress: [Nuclear Non-Proliferation]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Nuclear Non-Proliferation]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2285,12 +2294,13 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Freedom Repealed",
-		"text": "World Congress: [World Ideology (Freedom)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Freedom)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Freedom Passed] [in all cities] <hidden from users>"
 				]
@@ -2299,12 +2309,13 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Order Repealed",
-		"text": "World Congress: [World Ideology (Order)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Order)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Order Passed] [in all cities] <hidden from users>"
 				]
@@ -2313,12 +2324,13 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Autocracy Repealed",
-		"text": "World Congress: [World Ideology (Autocracy)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Autocracy)]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>"
 				]
@@ -2327,7 +2339,7 @@
 	},
 	{
 		"name": "World Congress: Embargo City-States Repealed",
-		"text": "World Congress: [Embargo City-States]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Embargo City-States]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2341,7 +2353,7 @@
 	},
 	{
 		"name": "World Congress: Nothing Passed",
-		"text": "World Congress\n\nNothing has passed in this session of the World Congress, as no option had enough votes.",
+		"text": "[World Congress]\n\nNothing has passed in this session of the World Congress, as no option had enough votes.",
 		"presentation": "Alert",
 		"choices": [
 			{
