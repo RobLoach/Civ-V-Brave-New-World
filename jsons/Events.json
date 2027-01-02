@@ -1906,7 +1906,7 @@
 	// World Congress Announcements. @see GlobalUniques.json
 	{
 		"name": "World Congress Founded",
-		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Every [30] turns, adjusted by game speed, it will hold a session, and more often in later eras. Each civilization will vote for a Resolution or an International Project. Each Delegate is one vote, and allied City-States provide more of them from the Industrial era.",
+		"text": "World Congress\n\nThe nations of the world have founded the World Congress. Each civilization votes in its sessions with its Delegates.",
 		"presentation": "Alert",
 		"choices": [
 			{
