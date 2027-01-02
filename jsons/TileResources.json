@@ -186,6 +186,7 @@
 			{ "text": "The host has 1 extra Delegate, or 2 from the Modern era." },
 			{ "text": "Every City-State ally provides 1 Delegate from the Industrial era, and 2 from the Atomic era." },
 			{ "text": "Every civilization with the World Ideology has 2 more Delegates." },
+			{ "text": "Every civilization with most of its cities following the World Religion has 2 more Delegates." },
 			{ "text": "After every World Leader vote that elects nobody, the civilizations with the most and second most votes have 2 more Delegates." },
 			{ "separator": true },
 			{ "text": "World Congress", "link": "Wonder/World Congress" }

@@ -2073,6 +2073,10 @@
 			{ "text": "Provides [2] [Delegates] to every civilization with that Ideology", "link": "Resource/Delegates" },
 			{ "text": "Embargo City-States", "header": 5 },
 			{ "text": "[Caravan] and [Cargo Ship] units cannot be built or trade with City-States", "link": "Unit/Caravan" },
+			{ "text": "World Religion", "header": 5 },
+			{ "text": "Requires a city to follow that Religion, and no other World Religion" },
+			{ "text": "Provides [2] [Delegates] to every civilization with most of its cities following that Religion", "link": "Resource/Delegates" },
+			{ "text": "[+50]% [Tourism] in the Holy City of that Religion", "link": "Resource/Tourism" },
 			{ "text": "Ban Luxury", "header": 5 },
 			{ "text": "Proposed by a civilization that does not have the luxury resource. Several can be banned at once, but never [Jewelry] or [Porcelain]" },
 			{ "text": "No civilization or City-State has this luxury resource, so it gives no Happiness and cannot be traded", "link": "Tutorial/Happiness" },
@@ -2445,6 +2449,189 @@
 			"Moves to new capital when capital changes <hidden from users>",
 			"Will not be displayed in Civilopedia",
 			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Buddhism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Buddhism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Christianity] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Christianity] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Confucianism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Confucianism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Hinduism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Hinduism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Islam] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Islam] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Judaism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Judaism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Shinto] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Shinto] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Sikhism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Sikhism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Taoism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Taoism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Tengriism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Tengriism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "World Religion: [Zoroastrianism] Passed", // The Resolution applies to the civilization, which has been told that it passed
+		"uniques": [
+			"World Religion Passed",
+			"[+50]% [Tourism] resource production <in [Holy] cities> <in cities with a [Zoroastrianism] religion> <hidden from users>",
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Moves to new capital when capital changes <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]" // Granted and removed only by the World Congress vote, never passively
+		]
+	},
+	{
+		"name": "Follows World Religion", // The city follows the World Religion. Gained and lost through the Religious Census
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]"
+		]
+	},
+	{
+		"name": "Religious Census", // In every city. Says what Religion the city follows, and keeps Follows World Religion up to date. @see GlobalUniques.json
+		"uniques": [
+			"Unbuildable",
+			"Unsellable <hidden from users>",
+			"Will not be displayed in Civilopedia",
+			"Suppress warning [is both granted free and could possibly be removed by triggers]",
+			"Follows Buddhism <in cities with a [Buddhism] religion>",
+			"Follows Christianity <in cities with a [Christianity] religion>",
+			"Follows Confucianism <in cities with a [Confucianism] religion>",
+			"Follows Hinduism <in cities with a [Hinduism] religion>",
+			"Follows Islam <in cities with a [Islam] religion>",
+			"Follows Judaism <in cities with a [Judaism] religion>",
+			"Follows Shinto <in cities with a [Shinto] religion>",
+			"Follows Sikhism <in cities with a [Sikhism] religion>",
+			"Follows Taoism <in cities with a [Taoism] religion>",
+			"Follows Tengriism <in cities with a [Tengriism] religion>",
+			"Follows Zoroastrianism <in cities with a [Zoroastrianism] religion>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Buddhism] Passed] is constructed> <in cities with a [Buddhism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Buddhism] Passed] is constructed> <in cities not following a [Buddhism] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Christianity] Passed] is constructed> <in cities with a [Christianity] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Christianity] Passed] is constructed> <in cities not following a [Christianity] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Confucianism] Passed] is constructed> <in cities with a [Confucianism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Confucianism] Passed] is constructed> <in cities not following a [Confucianism] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Hinduism] Passed] is constructed> <in cities with a [Hinduism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Hinduism] Passed] is constructed> <in cities not following a [Hinduism] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Islam] Passed] is constructed> <in cities with a [Islam] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Islam] Passed] is constructed> <in cities not following a [Islam] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Judaism] Passed] is constructed> <in cities with a [Judaism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Judaism] Passed] is constructed> <in cities not following a [Judaism] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Shinto] Passed] is constructed> <in cities with a [Shinto] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Shinto] Passed] is constructed> <in cities not following a [Shinto] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Sikhism] Passed] is constructed> <in cities with a [Sikhism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Sikhism] Passed] is constructed> <in cities not following a [Sikhism] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Taoism] Passed] is constructed> <in cities with a [Taoism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Taoism] Passed] is constructed> <in cities not following a [Taoism] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Tengriism] Passed] is constructed> <in cities with a [Tengriism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Tengriism] Passed] is constructed> <in cities not following a [Tengriism] religion> <in cities with a [Follows World Religion]> <hidden from users>",
+			"Gain a free [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Zoroastrianism] Passed] is constructed> <in cities with a [Zoroastrianism] religion> <in cities without a [Follows World Religion]> <hidden from users>",
+			"Remove [Follows World Religion] [in this city] <upon turn start> <if [World Religion: [Zoroastrianism] Passed] is constructed> <in cities not following a [Zoroastrianism] religion> <in cities with a [Follows World Religion]> <hidden from users>"
 		]
 	},
 	{
