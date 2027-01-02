@@ -1431,7 +1431,7 @@
 	// These use the same numbers: First Proposal, Second Proposal and World Congress Result. @see TileResources.json and GlobalUniques.json
 	{
 		"name": "World Congress Session",
-		"text": "[World Congress]\n\nWhat should the world take on?\n\nInternational Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
+		"text": "[World Congress]\n\nWhich proposal do you support?\n\nInternational Projects reward every civilization by how much [Production] it contributes, and other Resolutions apply to every civilization until they are repealed.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -2403,7 +2403,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Make a proposal",
 				"uniques": [
 					"Triggers a [World Congress Session] event <hidden from users>"
 				]
