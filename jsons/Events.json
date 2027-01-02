@@ -808,7 +808,7 @@
 	// https://github.com/RobLoach/Civ-V-Brave-New-World/pull/155
 	{
 		"name": "Establish Trade Route",
-		"text": "[Trade Route]\n\nYour [Trade Route] is established. It gives [Gold] and [Science] each turn for [30] turns, adjusted by game speed.",
+		"text": "[Trade Route]\n\nYour [Trade Route] is established. It gives [Gold] and [Science] each turn for [30] turns, adjusted by game speed, and increases your [Tourism].",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -816,6 +816,34 @@
 				"uniques": [
 					"Comment [Trade Route] <Civilopedia link [Resource/Trade Route]>",
 					"Triggers a [Trade Route Established] event <hidden from users>"
+				]
+			}
+		]
+	},
+	// Entering a war ends every route, as Trade Route Wars changes. @see GlobalUniques.json
+	{
+		"name": "End Trade Routes",
+		"text": "End Trade Routes",
+		"presentation": "None",
+		"choices": [
+			{
+				"text": "End Trade Routes",
+				"uniques": [
+					"Set [Trade Route Wars] to [([turns] + 1) * 3 + ([Trade Route Wars] + 1) % 3]",
+					"Triggers a [Trade Routes Ended] event"
+				]
+			}
+		]
+	},
+	{
+		"name": "Trade Routes Ended",
+		"text": "[Trade Route]\n\nEntering a war has ended all of your [Trade Route]s.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Trade Route] <Civilopedia link [Resource/Trade Route]>"
 				]
 			}
 		]
