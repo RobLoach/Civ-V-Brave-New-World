@@ -1818,8 +1818,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Buddhism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Buddhism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Buddhism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Buddhism] is not constructed>"
 				]
 			},
@@ -1832,8 +1831,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Christianity] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Christianity] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Christianity] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Christianity] is not constructed>"
 				]
 			},
@@ -1846,8 +1844,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Confucianism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Confucianism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Confucianism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Confucianism] is not constructed>"
 				]
 			},
@@ -1860,8 +1857,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Hinduism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Hinduism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Hinduism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Hinduism] is not constructed>"
 				]
 			},
@@ -1874,8 +1870,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Islam] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Islam] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Islam] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Islam] is not constructed>"
 				]
 			},
@@ -1888,8 +1883,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Judaism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Judaism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Judaism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Judaism] is not constructed>"
 				]
 			},
@@ -1902,8 +1896,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Shinto] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Shinto] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Shinto] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Shinto] is not constructed>"
 				]
 			},
@@ -1916,8 +1909,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Sikhism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Sikhism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Sikhism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Sikhism] is not constructed>"
 				]
 			},
@@ -1930,8 +1922,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Taoism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Taoism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Taoism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Taoism] is not constructed>"
 				]
 			},
@@ -1944,8 +1935,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Tengriism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Tengriism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Tengriism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Tengriism] is not constructed>"
 				]
 			},
@@ -1958,8 +1948,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Zoroastrianism] is constructed>",
-					"[+300]% weight to this choice for AI decisions <if [Follows Zoroastrianism] is constructed in all [all] cities>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows Zoroastrianism] is constructed in all [all] cities>",
 					"[-94]% weight to this choice for AI decisions <if [Follows Zoroastrianism] is not constructed>"
 				]
 			},
@@ -1973,9 +1962,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1988,9 +1977,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2003,9 +1992,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2018,9 +2007,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2033,9 +2022,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2048,9 +2037,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2063,9 +2052,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2078,9 +2067,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2093,9 +2082,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2108,9 +2097,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2123,9 +2112,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with most of its cities following that Religion] <Civilopedia link [Resource/Delegates]>",
 					"Comment [[+50]% [Tourism] in the Holy City of that Religion] <Civilopedia link [Resource/Tourism]>",
-					"[+300]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
+					"[+1500]% weight to this choice for AI decisions <if [Follows World Religion] is not constructed>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[Follows World Religion] Buildings] * 2] is more than [Cities]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			// Only a civilization without the luxury resource can propose to ban it, while another one has it. Everyone can vote on it. Jewelry and Porcelain are left out, as a Mercantile City-State always has them
