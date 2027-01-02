@@ -268,6 +268,9 @@
 					"Remove [Ideology: Level 1 Tenet] and refund [100]% of its cost",
 					"Set [Level 1 Policy] to [0]",
 					"Set [Level 2 Policy] to [0]",
+					"Set [Autocracy Tourism] to [0]",
+					"Set [Freedom Tourism] to [0]",
+					"Set [Order Tourism] to [0]",
 
 					// Anarchy. Nullifies Growth instead of Food, so that cities don't starve
 					"Nullifies [Production] [in all cities] <for [1] turns>",

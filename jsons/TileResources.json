@@ -601,6 +601,43 @@
 		]
 	},
 
+	// Public Opinion: The Tourism of a civilization that follows the Ideology, as Unciv can't filter civilizations by Ideology. @see Policies.json
+	{
+		"name": "Autocracy Tourism",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Stockpiled",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Doesn't generate naturally",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Freedom Tourism",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Stockpiled",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Doesn't generate naturally",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Order Tourism",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Stockpiled",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Doesn't generate naturally",
+			"Will not be displayed in Civilopedia"
+		]
+	},
 	// Policies: Ideology slot requirements
 	{
 		"name": "Level 1 Policy",
