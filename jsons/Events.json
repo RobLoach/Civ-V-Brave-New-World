@@ -39,7 +39,7 @@
 	// Archaeology
 	{
 		"name": "Archaeological Dig",
-		"text": "Your [Archaeologist] discovered a...",
+		"text": "Archaeological Dig\n\nYour [Archaeologist] discovered an [Artifact].",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -55,7 +55,7 @@
 	},
 	{
 		"name": "Archaeological Dig - Hidden",
-		"text": "Your [Archaeologist] discovered ancient writing...",
+		"text": "Archaeological Dig\n\nYour [Archaeologist] discovered ancient writing.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -71,7 +71,6 @@
 			{
 				"text": "Start Cultural Renaissance",
 				"uniques": [
-					"Comment [The written artifact will be consumed to give the civilization a large one-time [Culture] boost]",
 					"Free Social Policy" // TODO: Equivilant to Culture Bomb in Civ 5
 				]
 			}
