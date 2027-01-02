@@ -142,7 +142,6 @@
         "resourceType": "Strategic",
         "uniques": [
 			"Cannot be traded <hidden from users>",
-			"Stockpiled <hidden from users>",
 			"Excluded from map editor",
 			"Not shown on world screen <without [Trade Route]>",
 			"Doesn't generate naturally"
@@ -151,6 +150,8 @@
 			{
 				"text": "A [Trade Route] is required in order for a [Caravan] or [Cargo Ship] to establish a trade connection with other civilizations or City-States."
 			},
+			{ "text": "To establish one, move the unit into the land of a civilization that you are not at war with. The unit is used up, and the route gives [Gold] and [Science] each turn for [30] turns, adjusted by game speed. It gives more in later eras." },
+			{ "text": "The [Trade Route] is in use until the route ends. It is also in use for as long after a trade mission, or if the unit is lost." },
 			{ "separator": true },
 				{ "text": "Caravan", "link": "Unit/Caravan" },
 				{ "text": "Cargo Ship", "link": "Unit/Cargo Ship" },
@@ -168,6 +169,19 @@
 				{ "text": "Petra", "link": "Wonder/Petra" }
 		]
     },
+
+	// International Trade Route: One for each route that a civilization has. @see GlobalUniques.json
+	{
+		"name": "International Trade Route",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Cannot be traded <hidden from users>",
+			"Excluded from map editor",
+			"Not shown on world screen",
+			"Will not be displayed in Civilopedia",
+			"Doesn't generate naturally"
+		]
+	},
 
 	// World Congress Delegates. @see GlobalUniques.json
 	{

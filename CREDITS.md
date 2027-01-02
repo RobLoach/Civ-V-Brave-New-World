@@ -4,6 +4,7 @@
 
 - [ravignir](https://github.com/ravignir)
 - [chris03-dev](https://codeberg.org/chris03-dev)
+- [HungLTL](https://github.com/HungLTL) for the Trade Routes
 - [RobLoach](https://github.com/robloach)
 
 ## Art

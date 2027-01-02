@@ -804,6 +804,26 @@
 		]
 	},
 
+	// Caravan and Cargo Ship: One-click version of the Trade Routes by HungLTL. @see Units.json
+	// https://github.com/RobLoach/Civ-V-Brave-New-World/pull/155
+	{
+		"name": "Establish Trade Route",
+		"text": "[Trade Route]\n\nYour [Trade Route] is established. It gives [Gold] and [Science] each turn for [30] turns, adjusted by game speed.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "Continue",
+				"uniques": [
+					"Comment [Trade Route] <Civilopedia link [Resource/Trade Route]>",
+					"Provides [1] [International Trade Route] <for [20] turns> <when number of [Speed modifier for [Production]] is less than [100]> <hidden from users>",
+					"Provides [1] [International Trade Route] <for [30] turns> <when number of [Speed modifier for [Production]] is equal to [100]> <hidden from users>",
+					"Provides [1] [International Trade Route] <for [45] turns> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]> <hidden from users>",
+					"Provides [1] [International Trade Route] <for [90] turns> <when number of [Speed modifier for [Production]] is more than [299]> <hidden from users>"
+				]
+			}
+		]
+	},
+
 	// Great Musician: Concert Tour @see Units.json
 	{
 		"name": "Perform Concert Tour",
@@ -1785,7 +1805,7 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 14) * ([[Second Proposal] resource of [Major] Civilizations] - 14)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [14] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
+					"Comment [[Caravan] and [Cargo Ship] units cannot trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					// The AI rarely builds Caravans and Cargo Ships, so it has nothing to gain from this
 					// It hurts rivals that have more City-State allies, which give Delegates
 					"[+800]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is less than [[Delegates] resource of [Major] Civilizations]>",
@@ -1801,7 +1821,7 @@
 					"Set [World Congress Choice] to [114] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
-					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
+					"Comment [[Caravan] and [Cargo Ship] units cannot trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					// With more than its share of the Delegates, it has City-State allies to keep
 					"[+1500]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is more than [[Delegates] resource of [Major] Civilizations]>",
 					"[-99]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is less than [[Delegates] resource of [Major] Civilizations]>",
@@ -2773,7 +2793,7 @@
 			{
 				"text": "Continue with [Embargo City-States]",
 				"uniques": [
-					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
+					"Comment [[Caravan] and [Cargo Ship] units cannot trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Embargo City-States Passed] [in capital] <hidden from users>"
 				]
@@ -3305,7 +3325,7 @@
 			{
 				"text": "Continue without [Embargo City-States]",
 				"uniques": [
-					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
+					"Comment [[Caravan] and [Cargo Ship] units cannot trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>"
 				]
