@@ -120,6 +120,8 @@
 		"civilopediaText": [
 			{ "text": "Great Works are the creations of [Great Artist]s, [Great Writer]s, and [Great Musician]s. They can also be acquired via conquest, or after your civilization develops its interest in ancient [Artifact]s and starts digging them up from the ruins of the past." },
 			{},
+			{ "text": "Choose where each Great Work goes by buying an empty slot in a city. This is free, and takes no [Production]." },
+			{},
 			{ "text": "Resources", "header": 3 },
 				{ "text": "Great Work of Writing", "link": "Resource/Great Work of Writing" },
 				{ "text": "Great Work of Art", "link": "Resource/Great Work of Art" },
