@@ -3006,6 +3006,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Standing Army Tax Passed] [in all cities] <hidden from users>"
 				]
@@ -3020,6 +3021,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Cultural Heritage Sites Passed] [in all cities] <hidden from users>"
 				]
@@ -3034,6 +3036,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Natural Heritage Sites Passed] [in all cities] <hidden from users>"
 				]
@@ -3048,6 +3051,8 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Arts Funding Passed] [in all cities] <hidden from users>"
 				]
@@ -3062,6 +3067,8 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Sciences Funding Passed] [in all cities] <hidden from users>"
 				]
@@ -3076,6 +3083,8 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
+					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Historical Landmarks Passed] [in all cities] <hidden from users>"
 				]
@@ -3090,6 +3099,8 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
+					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Nuclear Non-Proliferation Passed] [in all cities] <hidden from users>"
 				]
@@ -3104,6 +3115,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Freedom Passed] [in all cities] <hidden from users>"
@@ -3119,6 +3131,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Order Passed] [in all cities] <hidden from users>"
@@ -3134,6 +3147,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>"
@@ -3149,6 +3163,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>"
 				]
