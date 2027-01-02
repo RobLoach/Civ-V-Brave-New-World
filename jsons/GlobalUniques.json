@@ -20,6 +20,27 @@
 		// Great Admirals can always traverse ocean tiles
 		"Enables [Great Admiral] units to enter ocean tiles <hidden from users>",
 
+		// Trade Routes: What each route with another civilization gives. @see Events.json
+		"[+4 Gold, +1 Science] <for every [International Trade Route]> <hidden from users>",
+		"[+1 Gold] <for every [International Trade Route]> <starting from the [Medieval era]> <hidden from users>",
+		"[+2 Gold, +1 Science] <for every [International Trade Route]> <starting from the [Renaissance era]> <hidden from users>",
+		"[+2 Gold] <for every [International Trade Route]> <starting from the [Industrial era]> <hidden from users>",
+		"[+2 Gold, +1 Science] <for every [International Trade Route]> <starting from the [Modern era]> <hidden from users>",
+		"[+1 Gold] <for every [International Trade Route]> <starting from the [Atomic era]> <hidden from users>",
+		"[+2 Gold] <for every [International Trade Route]> <starting from the [Information era]> <hidden from users>",
+		// Up to +25% Tourism, scaled like Open Borders above. Unciv can't tell which civilization a route is with, so this counts
+		// the routes instead, and stops at one for each of the other Civilizations.
+		"[+1]% [Tourism] resource production <for every [25 * [International Trade Route] / ([Remaining [Major] Civilizations] - 1)]> <when number of [International Trade Route] is less than [[Remaining [Major] Civilizations] - 1]> <hidden from users>",
+		"[+25]% [Tourism] resource production <with [International Trade Route]> <when number of [International Trade Route] is more than [[Remaining [Major] Civilizations] - 2]> <hidden from users>",
+		// Entering a war with another civilization ends every route, as they only work with the number of wars they started with
+		// TODO: Only end the routes with that civilization. Unciv can't tell which civilization a route is with
+		"Triggers a [End Trade Routes] event <upon entering a war with [Major] Civilizations> <for [Major] Civilizations> <with [International Trade Route]> <when number of [floor([Trade Route Wars] / 3)] is different than [[turns] + 1]> <hidden from users>", // @see Events.json
+		// A Trade Route is in use for 30 turns after the unit is used up or lost, which also limits trade missions
+		"Provides [-1] [Trade Route] <upon losing a [non-[{non-[Caravan]} {non-[Cargo Ship]}]] unit> <for [20] turns> <when number of [Speed modifier for [Production]] is less than [100]> <hidden from users>",
+		"Provides [-1] [Trade Route] <upon losing a [non-[{non-[Caravan]} {non-[Cargo Ship]}]] unit> <for [30] turns> <when number of [Speed modifier for [Production]] is equal to [100]> <hidden from users>",
+		"Provides [-1] [Trade Route] <upon losing a [non-[{non-[Caravan]} {non-[Cargo Ship]}]] unit> <for [45] turns> <when number of [Speed modifier for [Production]] is more than [100]> <when number of [Speed modifier for [Production]] is less than [300]> <hidden from users>",
+		"Provides [-1] [Trade Route] <upon losing a [non-[{non-[Caravan]} {non-[Cargo Ship]}]] unit> <for [90] turns> <when number of [Speed modifier for [Production]] is more than [299]> <hidden from users>",
+
 		// Count the parts added to the spaceship, so that a Great Engineer can't get more than it needs. @see Events.json
 		"Instantly provides [1] [SS Booster Added] <upon losing a [SS Booster] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
 		"Instantly provides [1] [SS Cockpit Added] <upon losing a [SS Cockpit] unit> <in [City center] tiles> <in [Capital] cities> <hidden from users>",
@@ -254,8 +275,6 @@
 		"[+4 Culture] from every [Landmark] <if [Historical Landmarks Passed] is constructed> <hidden from users>",
 		"Cannot build [Atomic Bomb] units <if [Nuclear Non-Proliferation Passed] is constructed> <hidden from users>",
 		"Cannot build [Nuclear Missile] units <if [Nuclear Non-Proliferation Passed] is constructed> <hidden from users>",
-		"Cannot build [Caravan] units <if [Embargo City-States Passed] is constructed> <hidden from users>", // They can only trade with City-States. @see Units.json
-		"Cannot build [Cargo Ship] units <if [Embargo City-States Passed] is constructed> <hidden from users>", // They can only trade with City-States. @see Units.json
 		// Ban Luxury. City-States lose the luxury resource too, as they would still give it to their ally
 		"[-100]% [Furs] resource production <if [Ban Luxury: [Furs] Passed] is constructed by anybody> <hidden from users>",
 		"[-100]% [Cotton] resource production <if [Ban Luxury: [Cotton] Passed] is constructed by anybody> <hidden from users>",
