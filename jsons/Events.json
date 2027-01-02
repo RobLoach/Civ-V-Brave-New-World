@@ -1499,9 +1499,9 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
-					"[+800]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
+					"[+1500]% weight to this choice for AI decisions <when number of [[Military] Units] is more than [[Cities] * 2]>",
 					"[-94]% weight to this choice for AI decisions <when number of [[Military] Units] is less than [[Cities] * 2]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1526,9 +1526,9 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
-					"[+300]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is less than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
+					"[+1500]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is less than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
 					"[-99]% weight to this choice for AI decisions <when number of [[[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings] * [Remaining [Major] Civilizations]] is more than [[{World Wonder} {non-[World Congress]} {non-[United Nations]} {non-[International Space Station]}] Buildings by [Major] Civilizations]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1552,8 +1552,9 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
+					"[+1500]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is equal to [0]>",
 					"[-99]% weight to this choice for AI decisions <when number of [Worked [Natural Wonder] Tiles] is more than [0]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1579,9 +1580,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"[+800]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
+					"[+1500]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
 					"[-94]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1607,9 +1608,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
-					"[+800]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
+					"[+1500]% weight to this choice for AI decisions <when number of [[[Culture] Per Turn] * 4] is more than [[Science] Per Turn]>",
 					"[-94]% weight to this choice for AI decisions <when number of [[Science] Per Turn] is more than [[[Culture] Per Turn] * 4]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1635,9 +1636,9 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
-					"[+300]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>",
+					"[+1500]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is equal to [0]>",
 					"[-99]% weight to this choice for AI decisions <when number of [Worked [Great Improvement] Tiles] is more than [0]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1669,7 +1670,7 @@
 					"[-99]% weight to this choice for AI decisions <if [Manhattan Project] is not constructed>",
 					"[+200]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					"[-94]% weight to this choice for AI decisions <after adopting [Freedom]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1704,7 +1705,7 @@
 					"[-96]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
 					"[-99]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Freedom]} {non-[America]} {non-[Austria]} {non-[The Netherlands]} {non-[Ethiopia]} {non-[India]} {non-[Korea]} {non-[Polynesia]}]] Civilizations>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1739,7 +1740,7 @@
 					"[-96]% weight to this choice for AI decisions <after adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
 					"[-99]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Order]} {non-[Babylon]} {non-[China]} {non-[Denmark]} {non-[The Ottomans]} {non-[Rome]} {non-[Russia]}]] Civilizations>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1774,7 +1775,7 @@
 					"[-96]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
 					"[-99]% weight to this choice for AI decisions <before adopting [Freedom]> <before adopting [Order]> <before adopting [Autocracy]> <for [non-[{non-[Preferred Ideology: Autocracy]} {non-[Aztecs]} {non-[Greece]} {non-[The Huns]} {non-[Mongolia]} {non-[Songhai]}]] Civilizations>",
-					"[-95]% weight to this choice for AI decisions"
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -1786,7 +1787,10 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					// The AI rarely builds Caravans and Cargo Ships, so it has nothing to gain from this
-					"[-94]% weight to this choice for AI decisions"
+					// It hurts rivals that have more City-State allies, which give Delegates
+					"[+800]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is less than [[Delegates] resource of [Major] Civilizations]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is more than [[Delegates] resource of [Major] Civilizations]>",
+					"[-94]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>"
 				]
 			},
 			{
@@ -1798,8 +1802,10 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
-					"[+800]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>",
-					"[-95]% weight to this choice for AI decisions"
+					// With more than its share of the Delegates, it has City-State allies to keep
+					"[+1500]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is more than [[Delegates] resource of [Major] Civilizations]>",
+					"[-99]% weight to this choice for AI decisions <when number of [[Delegates] * [Remaining [Major] Civilizations]] is less than [[Delegates] resource of [Major] Civilizations]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			// Only a civilization without the luxury resource can propose to ban it, while another one has it. Everyone can vote on it. Jewelry and Porcelain are left out, as a Mercantile City-State always has them
@@ -2122,8 +2128,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 141) * ([[Second Proposal] resource of [Major] Civilizations] - 141)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [141] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2133,8 +2139,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 142) * ([[Second Proposal] resource of [Major] Civilizations] - 142)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [142] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2144,8 +2150,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 143) * ([[Second Proposal] resource of [Major] Civilizations] - 143)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [143] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2155,8 +2161,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 144) * ([[Second Proposal] resource of [Major] Civilizations] - 144)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [144] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2166,8 +2172,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 145) * ([[Second Proposal] resource of [Major] Civilizations] - 145)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [145] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2177,8 +2183,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 146) * ([[Second Proposal] resource of [Major] Civilizations] - 146)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [146] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2188,8 +2194,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 147) * ([[Second Proposal] resource of [Major] Civilizations] - 147)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [147] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2199,8 +2205,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 148) * ([[Second Proposal] resource of [Major] Civilizations] - 148)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [148] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2210,8 +2216,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 149) * ([[Second Proposal] resource of [Major] Civilizations] - 149)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [149] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2221,8 +2227,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 150) * ([[Second Proposal] resource of [Major] Civilizations] - 150)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [150] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2232,8 +2238,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 151) * ([[Second Proposal] resource of [Major] Civilizations] - 151)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [151] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2243,8 +2249,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 152) * ([[Second Proposal] resource of [Major] Civilizations] - 152)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [152] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2254,8 +2260,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 153) * ([[Second Proposal] resource of [Major] Civilizations] - 153)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [153] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2265,8 +2271,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 154) * ([[Second Proposal] resource of [Major] Civilizations] - 154)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [154] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2276,8 +2282,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 155) * ([[Second Proposal] resource of [Major] Civilizations] - 155)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [155] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2287,8 +2293,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 156) * ([[Second Proposal] resource of [Major] Civilizations] - 156)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [156] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2298,8 +2304,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 157) * ([[Second Proposal] resource of [Major] Civilizations] - 157)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [157] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2309,8 +2315,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 158) * ([[Second Proposal] resource of [Major] Civilizations] - 158)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [158] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2320,8 +2326,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 159) * ([[Second Proposal] resource of [Major] Civilizations] - 159)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [159] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2331,8 +2337,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 160) * ([[Second Proposal] resource of [Major] Civilizations] - 160)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [160] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2342,8 +2348,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 161) * ([[Second Proposal] resource of [Major] Civilizations] - 161)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [161] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2353,8 +2359,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 162) * ([[Second Proposal] resource of [Major] Civilizations] - 162)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [162] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2364,8 +2370,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 163) * ([[Second Proposal] resource of [Major] Civilizations] - 163)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [163] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
@@ -2375,8 +2381,8 @@
 					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 164) * ([[Second Proposal] resource of [Major] Civilizations] - 164)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
 					"Set [World Congress Choice] to [164] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
-					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
-					"[-95]% weight to this choice for AI decisions"
+					"[+1500]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-80]% weight to this choice for AI decisions"
 				]
 			},
 			{
