@@ -1860,7 +1860,7 @@
 	},
 	{
 		"name": "World Leader Vote: Rival Warning",
-		"text": "United Nations\n\nThere is a World Leader vote in 5 turns, and another civilization has enough Delegates to be elected, or is close to it. That would be a Diplomatic Victory. You can stop it by becoming the ally of its City-States.",
+		"text": "United Nations: World Leader Vote\n\nThere is a World Leader vote in 5 turns, and another civilization has enough Delegates to be elected, or is close to it. That would be a Diplomatic Victory. You can stop it by becoming the ally of its City-States.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1873,7 +1873,7 @@
 	},
 	{
 		"name": "World Leader Vote: Own Warning",
-		"text": "United Nations\n\nThere is a World Leader vote in 5 turns, and you have enough Delegates to be elected, or are close to it. That would be a Diplomatic Victory. City-State allies provide more Delegates.",
+		"text": "United Nations: World Leader Vote\n\nThere is a World Leader vote in 5 turns, and you have enough Delegates to be elected, or are close to it. That would be a Diplomatic Victory. City-State allies provide more Delegates.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1886,7 +1886,7 @@
 	},
 	{
 		"name": "World Leader Vote: First",
-		"text": "United Nations\n\nNo civilization has been elected World Leader. You received the most votes, and gain 2 Delegates for the rest of the game.",
+		"text": "United Nations: No World Leader\n\nNo civilization has been elected World Leader. You received the most votes, and gain 2 Delegates for the rest of the game.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1899,7 +1899,7 @@
 	},
 	{
 		"name": "World Leader Vote: Second",
-		"text": "United Nations\n\nNo civilization has been elected World Leader. You received the second most votes, and gain 2 Delegates for the rest of the game.",
+		"text": "United Nations: No World Leader\n\nNo civilization has been elected World Leader. You received the second most votes, and gain 2 Delegates for the rest of the game.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -1912,7 +1912,7 @@
 	},
 	{
 		"name": "World Leader Vote: Others",
-		"text": "United Nations\n\nNo civilization has been elected World Leader. The civilizations with the most and second most votes have each gained 2 Delegates.",
+		"text": "United Nations: No World Leader\n\nNo civilization has been elected World Leader. The civilizations with the most and second most votes have each gained 2 Delegates.",
 		"presentation": "Alert",
 		"choices": [
 			{
