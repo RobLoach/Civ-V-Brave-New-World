@@ -1425,6 +1425,9 @@
 	//   12: World Ideology (Order)                112: Repeal
 	//   13: World Ideology (Autocracy)            113: Repeal
 	//   14: Embargo City-States                  114: Repeal
+	//   41 to 64: Ban Luxury             141 to 164: Repeal
+	//      Furs, Cotton, Dyes, Gems, Gold Ore, Silver, Incense, Ivory, Silk, Spices, Wine, Sugar,
+	//      Marble, Whales, Pearls, Citrus, Copper, Crab, Salt, Truffles, Cocoa, Nutmeg, Cloves, Pepper
 	// These use the same numbers: First Proposal, Second Proposal and World Congress Result. @see TileResources.json and GlobalUniques.json
 	{
 		"name": "World Congress Session",
@@ -1796,6 +1799,583 @@
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"[+800]% weight to this choice for AI decisions <when number of [[[Caravan] Units] + [[Cargo Ship] Units]] is more than [0]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			// Only a civilization without the luxury resource can propose to ban it, while another one has it. Everyone can vote on it. Jewelry and Porcelain are left out, as a Mercantile City-State always has them
+			{
+				"text": "Ban Luxury: [Furs]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Furs] Passed] is not constructed by anybody> <when number of [[Furs] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Furs] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 41) * ([[Second Proposal] resource of [Major] Civilizations] - 41)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [41] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Furs]>",
+					"[-98]% weight to this choice for AI decisions <with [Furs]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Furs] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Cotton]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Cotton] Passed] is not constructed by anybody> <when number of [[Cotton] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Cotton] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 42) * ([[Second Proposal] resource of [Major] Civilizations] - 42)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [42] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Cotton]>",
+					"[-98]% weight to this choice for AI decisions <with [Cotton]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Cotton] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Dyes]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Dyes] Passed] is not constructed by anybody> <when number of [[Dyes] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Dyes] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 43) * ([[Second Proposal] resource of [Major] Civilizations] - 43)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [43] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Dyes]>",
+					"[-98]% weight to this choice for AI decisions <with [Dyes]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Dyes] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Gems]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Gems] Passed] is not constructed by anybody> <when number of [[Gems] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Gems] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 44) * ([[Second Proposal] resource of [Major] Civilizations] - 44)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [44] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Gems]>",
+					"[-98]% weight to this choice for AI decisions <with [Gems]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Gems] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Gold Ore]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Gold Ore] Passed] is not constructed by anybody> <when number of [[Gold Ore] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Gold Ore] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 45) * ([[Second Proposal] resource of [Major] Civilizations] - 45)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [45] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Gold Ore]>",
+					"[-98]% weight to this choice for AI decisions <with [Gold Ore]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Gold Ore] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Silver]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Silver] Passed] is not constructed by anybody> <when number of [[Silver] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Silver] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 46) * ([[Second Proposal] resource of [Major] Civilizations] - 46)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [46] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Silver]>",
+					"[-98]% weight to this choice for AI decisions <with [Silver]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Silver] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Incense]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Incense] Passed] is not constructed by anybody> <when number of [[Incense] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Incense] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 47) * ([[Second Proposal] resource of [Major] Civilizations] - 47)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [47] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Incense]>",
+					"[-98]% weight to this choice for AI decisions <with [Incense]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Incense] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Ivory]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Ivory] Passed] is not constructed by anybody> <when number of [[Ivory] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Ivory] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 48) * ([[Second Proposal] resource of [Major] Civilizations] - 48)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [48] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Ivory]>",
+					"[-98]% weight to this choice for AI decisions <with [Ivory]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Ivory] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Silk]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Silk] Passed] is not constructed by anybody> <when number of [[Silk] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Silk] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 49) * ([[Second Proposal] resource of [Major] Civilizations] - 49)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [49] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Silk]>",
+					"[-98]% weight to this choice for AI decisions <with [Silk]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Silk] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Spices]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Spices] Passed] is not constructed by anybody> <when number of [[Spices] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Spices] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 50) * ([[Second Proposal] resource of [Major] Civilizations] - 50)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [50] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Spices]>",
+					"[-98]% weight to this choice for AI decisions <with [Spices]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Spices] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Wine]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Wine] Passed] is not constructed by anybody> <when number of [[Wine] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Wine] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 51) * ([[Second Proposal] resource of [Major] Civilizations] - 51)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [51] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Wine]>",
+					"[-98]% weight to this choice for AI decisions <with [Wine]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Wine] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Sugar]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Sugar] Passed] is not constructed by anybody> <when number of [[Sugar] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Sugar] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 52) * ([[Second Proposal] resource of [Major] Civilizations] - 52)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [52] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Sugar]>",
+					"[-98]% weight to this choice for AI decisions <with [Sugar]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Sugar] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Marble]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Marble] Passed] is not constructed by anybody> <when number of [[Marble] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Marble] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 53) * ([[Second Proposal] resource of [Major] Civilizations] - 53)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [53] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Marble]>",
+					"[-98]% weight to this choice for AI decisions <with [Marble]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Marble] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Whales]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Whales] Passed] is not constructed by anybody> <when number of [[Whales] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Whales] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 54) * ([[Second Proposal] resource of [Major] Civilizations] - 54)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [54] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Whales]>",
+					"[-98]% weight to this choice for AI decisions <with [Whales]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Whales] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Pearls]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Pearls] Passed] is not constructed by anybody> <when number of [[Pearls] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Pearls] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 55) * ([[Second Proposal] resource of [Major] Civilizations] - 55)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [55] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Pearls]>",
+					"[-98]% weight to this choice for AI decisions <with [Pearls]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Pearls] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Citrus]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Citrus] Passed] is not constructed by anybody> <when number of [[Citrus] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Citrus] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 56) * ([[Second Proposal] resource of [Major] Civilizations] - 56)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [56] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Citrus]>",
+					"[-98]% weight to this choice for AI decisions <with [Citrus]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Citrus] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Copper]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Copper] Passed] is not constructed by anybody> <when number of [[Copper] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Copper] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 57) * ([[Second Proposal] resource of [Major] Civilizations] - 57)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [57] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Copper]>",
+					"[-98]% weight to this choice for AI decisions <with [Copper]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Copper] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Crab]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Crab] Passed] is not constructed by anybody> <when number of [[Crab] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Crab] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 58) * ([[Second Proposal] resource of [Major] Civilizations] - 58)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [58] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Crab]>",
+					"[-98]% weight to this choice for AI decisions <with [Crab]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Crab] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Salt]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Salt] Passed] is not constructed by anybody> <when number of [[Salt] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Salt] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 59) * ([[Second Proposal] resource of [Major] Civilizations] - 59)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [59] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Salt]>",
+					"[-98]% weight to this choice for AI decisions <with [Salt]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Salt] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Truffles]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Truffles] Passed] is not constructed by anybody> <when number of [[Truffles] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Truffles] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 60) * ([[Second Proposal] resource of [Major] Civilizations] - 60)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [60] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Truffles]>",
+					"[-98]% weight to this choice for AI decisions <with [Truffles]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Truffles] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Cocoa]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Cocoa] Passed] is not constructed by anybody> <when number of [[Cocoa] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Cocoa] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 61) * ([[Second Proposal] resource of [Major] Civilizations] - 61)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [61] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Cocoa]>",
+					"[-98]% weight to this choice for AI decisions <with [Cocoa]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Cocoa] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Nutmeg]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Nutmeg] Passed] is not constructed by anybody> <when number of [[Nutmeg] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Nutmeg] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 62) * ([[Second Proposal] resource of [Major] Civilizations] - 62)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [62] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Nutmeg]>",
+					"[-98]% weight to this choice for AI decisions <with [Nutmeg]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Nutmeg] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Cloves]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Cloves] Passed] is not constructed by anybody> <when number of [[Cloves] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Cloves] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 63) * ([[Second Proposal] resource of [Major] Civilizations] - 63)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [63] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Cloves]>",
+					"[-98]% weight to this choice for AI decisions <with [Cloves]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Cloves] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Ban Luxury: [Pepper]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Pepper] Passed] is not constructed by anybody> <when number of [[Pepper] * abs([turns] - [World Congress Session Turn])] is equal to [0]> <when number of [[[Pepper] resource of [Major] Civilizations] + max(0, 1 - abs([turns] - [World Congress Session Turn]))] is more than [0]> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 64) * ([[Second Proposal] resource of [Major] Civilizations] - 64)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [64] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+300]% weight to this choice for AI decisions <without [Pepper]>",
+					"[-98]% weight to this choice for AI decisions <with [Pepper]>",
+					"[+900]% weight to this choice for AI decisions <when number of [[Pepper] resource of [Hostile] Civilizations] is more than [0]>",
+					"[-90]% weight to this choice for AI decisions <when number of [[turns] - [World Congress Session Turn]] is different than [0]>"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Furs]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Furs] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 141) * ([[Second Proposal] resource of [Major] Civilizations] - 141)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [141] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Cotton]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Cotton] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 142) * ([[Second Proposal] resource of [Major] Civilizations] - 142)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [142] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Dyes]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Dyes] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 143) * ([[Second Proposal] resource of [Major] Civilizations] - 143)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [143] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Gems]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Gems] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 144) * ([[Second Proposal] resource of [Major] Civilizations] - 144)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [144] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Gold Ore]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Gold Ore] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 145) * ([[Second Proposal] resource of [Major] Civilizations] - 145)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [145] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Silver]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Silver] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 146) * ([[Second Proposal] resource of [Major] Civilizations] - 146)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [146] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Incense]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Incense] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 147) * ([[Second Proposal] resource of [Major] Civilizations] - 147)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [147] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Ivory]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Ivory] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 148) * ([[Second Proposal] resource of [Major] Civilizations] - 148)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [148] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Silk]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Silk] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 149) * ([[Second Proposal] resource of [Major] Civilizations] - 149)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [149] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Spices]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Spices] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 150) * ([[Second Proposal] resource of [Major] Civilizations] - 150)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [150] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Wine]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Wine] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 151) * ([[Second Proposal] resource of [Major] Civilizations] - 151)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [151] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Sugar]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Sugar] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 152) * ([[Second Proposal] resource of [Major] Civilizations] - 152)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [152] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Marble]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Marble] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 153) * ([[Second Proposal] resource of [Major] Civilizations] - 153)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [153] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Whales]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Whales] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 154) * ([[Second Proposal] resource of [Major] Civilizations] - 154)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [154] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Pearls]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Pearls] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 155) * ([[Second Proposal] resource of [Major] Civilizations] - 155)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [155] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Citrus]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Citrus] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 156) * ([[Second Proposal] resource of [Major] Civilizations] - 156)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [156] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Copper]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Copper] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 157) * ([[Second Proposal] resource of [Major] Civilizations] - 157)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [157] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Crab]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Crab] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 158) * ([[Second Proposal] resource of [Major] Civilizations] - 158)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [158] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Salt]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Salt] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 159) * ([[Second Proposal] resource of [Major] Civilizations] - 159)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [159] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Truffles]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Truffles] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 160) * ([[Second Proposal] resource of [Major] Civilizations] - 160)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [160] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Cocoa]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Cocoa] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 161) * ([[Second Proposal] resource of [Major] Civilizations] - 161)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [161] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Nutmeg]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Nutmeg] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 162) * ([[Second Proposal] resource of [Major] Civilizations] - 162)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [162] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Cloves]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Cloves] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 163) * ([[Second Proposal] resource of [Major] Civilizations] - 163)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [163] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
+					"[-95]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Repeal [Ban Luxury: [Pepper]]",
+				"uniques": [
+					"Only available <if [Ban Luxury: [Pepper] Passed] is constructed by anybody> <hidden from users>",
+					"Only available <when number of [min(1, abs(([[First Proposal] resource of [Major] Civilizations] - 164) * ([[Second Proposal] resource of [Major] Civilizations] - 164)))] is equal to [min(1, abs([turns] - [World Congress Session Turn]))]> <hidden from users>",
+					"Set [World Congress Choice] to [164] <hidden from users>",
+					"Triggers a [World Congress Choice] event <hidden from users>",
+					"[+800]% weight to this choice for AI decisions <when below [5] [Happiness]>",
 					"[-95]% weight to this choice for AI decisions"
 				]
 			},
@@ -2195,6 +2775,230 @@
 		]
 	},
 	{
+		"name": "World Congress: Ban Luxury Passed",
+		"text": "[World Congress]\n[Ban Luxury]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
+			// One choice per luxury resource, and only the one that applies is shown. Unciv needs each to have its own text
+			{
+				"text": "Continue without [Furs]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [41]> <hidden from users>",
+					"Comment [Furs] <Civilopedia link [Resource/Furs]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Furs] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Cotton]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [42]> <hidden from users>",
+					"Comment [Cotton] <Civilopedia link [Resource/Cotton]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Cotton] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Dyes]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [43]> <hidden from users>",
+					"Comment [Dyes] <Civilopedia link [Resource/Dyes]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Dyes] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Gems]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [44]> <hidden from users>",
+					"Comment [Gems] <Civilopedia link [Resource/Gems]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Gems] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Gold Ore]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [45]> <hidden from users>",
+					"Comment [Gold Ore] <Civilopedia link [Resource/Gold Ore]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Gold Ore] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Silver]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [46]> <hidden from users>",
+					"Comment [Silver] <Civilopedia link [Resource/Silver]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Silver] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Incense]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [47]> <hidden from users>",
+					"Comment [Incense] <Civilopedia link [Resource/Incense]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Incense] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Ivory]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [48]> <hidden from users>",
+					"Comment [Ivory] <Civilopedia link [Resource/Ivory]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Ivory] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Silk]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [49]> <hidden from users>",
+					"Comment [Silk] <Civilopedia link [Resource/Silk]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Silk] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Spices]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [50]> <hidden from users>",
+					"Comment [Spices] <Civilopedia link [Resource/Spices]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Spices] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Wine]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [51]> <hidden from users>",
+					"Comment [Wine] <Civilopedia link [Resource/Wine]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Wine] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Sugar]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [52]> <hidden from users>",
+					"Comment [Sugar] <Civilopedia link [Resource/Sugar]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Sugar] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Marble]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [53]> <hidden from users>",
+					"Comment [Marble] <Civilopedia link [Resource/Marble]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Marble] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Whales]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [54]> <hidden from users>",
+					"Comment [Whales] <Civilopedia link [Resource/Whales]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Whales] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Pearls]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [55]> <hidden from users>",
+					"Comment [Pearls] <Civilopedia link [Resource/Pearls]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Pearls] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Citrus]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [56]> <hidden from users>",
+					"Comment [Citrus] <Civilopedia link [Resource/Citrus]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Citrus] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Copper]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [57]> <hidden from users>",
+					"Comment [Copper] <Civilopedia link [Resource/Copper]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Copper] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Crab]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [58]> <hidden from users>",
+					"Comment [Crab] <Civilopedia link [Resource/Crab]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Crab] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Salt]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [59]> <hidden from users>",
+					"Comment [Salt] <Civilopedia link [Resource/Salt]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Salt] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Truffles]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [60]> <hidden from users>",
+					"Comment [Truffles] <Civilopedia link [Resource/Truffles]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Truffles] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Cocoa]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [61]> <hidden from users>",
+					"Comment [Cocoa] <Civilopedia link [Resource/Cocoa]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Cocoa] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Nutmeg]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [62]> <hidden from users>",
+					"Comment [Nutmeg] <Civilopedia link [Resource/Nutmeg]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Nutmeg] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Cloves]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [63]> <hidden from users>",
+					"Comment [Cloves] <Civilopedia link [Resource/Cloves]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Cloves] Passed] [in capital] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue without [Pepper]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [64]> <hidden from users>",
+					"Comment [Pepper] <Civilopedia link [Resource/Pepper]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Gain a free [Ban Luxury: [Pepper] Passed] [in capital] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
 		"name": "World Congress: Standing Army Tax Repealed",
 		"text": "[World Congress]\n[Standing Army Tax]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
 		"presentation": "Alert",
@@ -2347,6 +3151,230 @@
 				"uniques": [
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [Embargo City-States Passed] [in all cities] <hidden from users>"
+				]
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury Repealed",
+		"text": "[World Congress]\n[Ban Luxury]\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"presentation": "Alert",
+		"choices": [
+			// One choice per luxury resource, as above
+			{
+				"text": "Continue with [Furs]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [141]> <hidden from users>",
+					"Comment [Furs] <Civilopedia link [Resource/Furs]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Furs] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Cotton]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [142]> <hidden from users>",
+					"Comment [Cotton] <Civilopedia link [Resource/Cotton]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Cotton] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Dyes]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [143]> <hidden from users>",
+					"Comment [Dyes] <Civilopedia link [Resource/Dyes]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Dyes] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Gems]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [144]> <hidden from users>",
+					"Comment [Gems] <Civilopedia link [Resource/Gems]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Gems] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Gold Ore]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [145]> <hidden from users>",
+					"Comment [Gold Ore] <Civilopedia link [Resource/Gold Ore]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Gold Ore] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Silver]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [146]> <hidden from users>",
+					"Comment [Silver] <Civilopedia link [Resource/Silver]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Silver] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Incense]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [147]> <hidden from users>",
+					"Comment [Incense] <Civilopedia link [Resource/Incense]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Incense] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Ivory]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [148]> <hidden from users>",
+					"Comment [Ivory] <Civilopedia link [Resource/Ivory]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Ivory] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Silk]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [149]> <hidden from users>",
+					"Comment [Silk] <Civilopedia link [Resource/Silk]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Silk] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Spices]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [150]> <hidden from users>",
+					"Comment [Spices] <Civilopedia link [Resource/Spices]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Spices] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Wine]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [151]> <hidden from users>",
+					"Comment [Wine] <Civilopedia link [Resource/Wine]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Wine] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Sugar]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [152]> <hidden from users>",
+					"Comment [Sugar] <Civilopedia link [Resource/Sugar]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Sugar] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Marble]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [153]> <hidden from users>",
+					"Comment [Marble] <Civilopedia link [Resource/Marble]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Marble] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Whales]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [154]> <hidden from users>",
+					"Comment [Whales] <Civilopedia link [Resource/Whales]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Whales] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Pearls]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [155]> <hidden from users>",
+					"Comment [Pearls] <Civilopedia link [Resource/Pearls]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Pearls] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Citrus]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [156]> <hidden from users>",
+					"Comment [Citrus] <Civilopedia link [Resource/Citrus]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Citrus] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Copper]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [157]> <hidden from users>",
+					"Comment [Copper] <Civilopedia link [Resource/Copper]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Copper] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Crab]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [158]> <hidden from users>",
+					"Comment [Crab] <Civilopedia link [Resource/Crab]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Crab] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Salt]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [159]> <hidden from users>",
+					"Comment [Salt] <Civilopedia link [Resource/Salt]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Salt] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Truffles]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [160]> <hidden from users>",
+					"Comment [Truffles] <Civilopedia link [Resource/Truffles]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Truffles] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Cocoa]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [161]> <hidden from users>",
+					"Comment [Cocoa] <Civilopedia link [Resource/Cocoa]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Cocoa] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Nutmeg]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [162]> <hidden from users>",
+					"Comment [Nutmeg] <Civilopedia link [Resource/Nutmeg]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Nutmeg] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Cloves]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [163]> <hidden from users>",
+					"Comment [Cloves] <Civilopedia link [Resource/Cloves]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Cloves] Passed] [in all cities] <hidden from users>"
+				]
+			},
+			{
+				"text": "Continue with [Pepper]",
+				"uniques": [
+					"Only available <when number of [World Congress Result] is equal to [164]> <hidden from users>",
+					"Comment [Pepper] <Civilopedia link [Resource/Pepper]>",
+					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Remove [Ban Luxury: [Pepper] Passed] [in all cities] <hidden from users>"
 				]
 			}
 		]

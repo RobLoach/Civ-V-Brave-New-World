@@ -149,6 +149,7 @@
 		"Triggers a [World Congress: World Ideology: Order Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [12]> <hidden from users>",
 		"Triggers a [World Congress: World Ideology: Autocracy Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [13]> <hidden from users>",
 		"Triggers a [World Congress: Embargo City-States Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [14]> <hidden from users>",
+		"Triggers a [World Congress: Ban Luxury Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is more than [40]> <when number of [World Congress Result] is less than [65]> <hidden from users>",
 		"Triggers a [World Congress: Standing Army Tax Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [104]> <hidden from users>",
 		"Triggers a [World Congress: Cultural Heritage Sites Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [105]> <hidden from users>",
 		"Triggers a [World Congress: Natural Heritage Sites Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [106]> <hidden from users>",
@@ -160,6 +161,7 @@
 		"Triggers a [World Congress: World Ideology: Order Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [112]> <hidden from users>",
 		"Triggers a [World Congress: World Ideology: Autocracy Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [113]> <hidden from users>",
 		"Triggers a [World Congress: Embargo City-States Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [114]> <hidden from users>",
+		"Triggers a [World Congress: Ban Luxury Repealed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is more than [140]> <when number of [World Congress Result] is less than [165]> <hidden from users>",
 		"Triggers a [World Congress: Nothing Passed] event <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <when number of [World Congress Result] is equal to [0]> <when number of [[First Proposal Vote] + [Second Proposal Vote] + [No Proposal Vote]] is more than [0]> <hidden from users>",
 		// Then the next proposals can start
 		"Set [First Proposal] to [0] <upon turn start> <when number of [[turns] - [World Congress Session Turn]] is equal to [2]> <for [Major] Civilizations> <hidden from users>",
@@ -208,6 +210,31 @@
 		"Cannot build [Nuclear Missile] units <if [Nuclear Non-Proliferation Passed] is constructed> <hidden from users>",
 		"Cannot build [Caravan] units <if [Embargo City-States Passed] is constructed> <hidden from users>", // They can only trade with City-States. @see Units.json
 		"Cannot build [Cargo Ship] units <if [Embargo City-States Passed] is constructed> <hidden from users>", // They can only trade with City-States. @see Units.json
+		// Ban Luxury. City-States lose the luxury resource too, as they would still give it to their ally
+		"[-100]% [Furs] resource production <if [Ban Luxury: [Furs] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Cotton] resource production <if [Ban Luxury: [Cotton] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Dyes] resource production <if [Ban Luxury: [Dyes] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Gems] resource production <if [Ban Luxury: [Gems] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Gold Ore] resource production <if [Ban Luxury: [Gold Ore] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Silver] resource production <if [Ban Luxury: [Silver] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Incense] resource production <if [Ban Luxury: [Incense] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Ivory] resource production <if [Ban Luxury: [Ivory] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Silk] resource production <if [Ban Luxury: [Silk] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Spices] resource production <if [Ban Luxury: [Spices] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Wine] resource production <if [Ban Luxury: [Wine] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Sugar] resource production <if [Ban Luxury: [Sugar] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Marble] resource production <if [Ban Luxury: [Marble] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Whales] resource production <if [Ban Luxury: [Whales] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Pearls] resource production <if [Ban Luxury: [Pearls] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Citrus] resource production <if [Ban Luxury: [Citrus] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Copper] resource production <if [Ban Luxury: [Copper] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Crab] resource production <if [Ban Luxury: [Crab] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Salt] resource production <if [Ban Luxury: [Salt] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Truffles] resource production <if [Ban Luxury: [Truffles] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Cocoa] resource production <if [Ban Luxury: [Cocoa] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Nutmeg] resource production <if [Ban Luxury: [Nutmeg] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Cloves] resource production <if [Ban Luxury: [Cloves] Passed] is constructed by anybody> <hidden from users>",
+		"[-100]% [Pepper] resource production <if [Ban Luxury: [Pepper] Passed] is constructed by anybody> <hidden from users>",
 
 		// World Congress Proposals: Available once any civilization discovers the technology. TODO: Replace these buildings with a Unciv unique: https://github.com/RobLoach/Civ-V-Brave-New-World/issues/340
 		"Gain a free [Radio Discovered] [in capital] <upon turn start> <for [Major] Civilizations> <after discovering [Radio]> <if [World Congress] is constructed by anybody> <if [Radio Discovered] is not constructed by anybody> <hidden from users>",
