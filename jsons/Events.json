@@ -1677,6 +1677,7 @@
 					"Set [World Congress Choice] to [11] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1695,6 +1696,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Freedom]>",
 					"[-96]% weight to this choice for AI decisions <after adopting [Freedom]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1710,6 +1712,7 @@
 					"Set [World Congress Choice] to [12] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Order]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1728,6 +1731,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Order]>",
 					"[-96]% weight to this choice for AI decisions <after adopting [Order]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1743,6 +1747,7 @@
 					"Set [World Congress Choice] to [13] <hidden from users>",
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"[+1500]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					"[-96]% weight to this choice for AI decisions <before adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -1761,6 +1766,7 @@
 					"Triggers a [World Congress Choice] event <hidden from users>",
 					"Comment [Ends this Resolution:] <Civilopedia link [Wonder/World Congress]>",
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"[+1500]% weight to this choice for AI decisions <before adopting [Autocracy]>",
 					"[-96]% weight to this choice for AI decisions <after adopting [Autocracy]>",
 					// Before it adopts an Ideology, the AI goes by the one that it prefers. The filter is any of these civilizations. @see Policies.json
@@ -2134,6 +2140,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Freedom Passed] [in capital] <hidden from users>"
 				]
@@ -2149,6 +2156,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Order Passed] [in capital] <hidden from users>"
 				]
@@ -2164,6 +2172,7 @@
 				"text": "Continue",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [World Ideology: Autocracy Passed] [in capital] <hidden from users>"
 				]
@@ -2291,6 +2300,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Freedom Passed] [in all cities] <hidden from users>"
 				]
@@ -2305,6 +2315,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Order] <Civilopedia link [Policy/Order]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Order Passed] [in all cities] <hidden from users>"
 				]
@@ -2319,6 +2330,7 @@
 			{
 				"text": "Continue",
 				"uniques": [
+					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Remove [World Ideology: Autocracy Passed] [in all cities] <hidden from users>"
 				]
