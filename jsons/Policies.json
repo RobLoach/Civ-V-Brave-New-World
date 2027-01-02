@@ -651,9 +651,11 @@
 			{
 				"name": "Cultural Exchange",
 				"uniques": [
-					// TODO: Only the Open Borders part is implemented below.
+					// TODO: Only the Open Borders and Trade Routes parts are implemented below.
 					"Comment [Increases the Tourism modifier for shared religion, trade routes, and open borders by 15% each]",
-					"[+15]% [Tourism] resource production", // TODO: +15% Tourism when you have a active Trade Routes
+					"[+1]% [Tourism] resource production <for every [15 * [International Trade Route] / ([Remaining [Major] Civilizations] - 1)]> <when number of [International Trade Route] is less than [[Remaining [Major] Civilizations] - 1]> <hidden from users>", // @see GlobalUniques.json
+					"[+15]% [Tourism] resource production <with [International Trade Route]> <when number of [International Trade Route] is more than [[Remaining [Major] Civilizations] - 2]> <hidden from users>",
+					"[+15]% [Tourism] resource production <for [AI player] Civilizations> <hidden from users>", // Unciv's AI does not use Caravans and Cargo Ships
 					// TODO: Sharing a Religion should give +15% Tourism
 					"[+1]% [Tourism] resource production <for every [15 * [Remaining [Open Borders] Civilizations] / ([Remaining [Major] Civilizations] - 1)]> <hidden from users>", // @see GlobalUniques.json
 					//"[+15]% [Tourism] resource production <when number of [[{in foreign cities} {in cities following our religion}] Cities] is more than [0]> <hidden from users>",
