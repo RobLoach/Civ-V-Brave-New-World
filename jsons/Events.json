@@ -2557,7 +2557,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Contribute to [World's Fair]",
 				"uniques": [
 					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
@@ -2574,7 +2574,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Contribute to [International Games]",
 				"uniques": [
 					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
 					"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
@@ -2591,7 +2591,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Contribute to [International Space Station Project]",
 				"uniques": [
 					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
 					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
@@ -2775,222 +2775,358 @@
 		]
 	},
 	{
-		"name": "World Congress: Ban Luxury Passed",
-		"text": "[World Congress]\n[Ban Luxury]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"name": "World Congress: Ban Luxury: [Furs] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Furs]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
 		"presentation": "Alert",
 		"choices": [
-			// One choice per luxury resource, and only the one that applies is shown. Unciv needs each to have its own text
 			{
 				"text": "Continue without [Furs]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [41]> <hidden from users>",
 					"Comment [Furs] <Civilopedia link [Resource/Furs]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Furs] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Cotton] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Cotton]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Cotton]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [42]> <hidden from users>",
 					"Comment [Cotton] <Civilopedia link [Resource/Cotton]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Cotton] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Dyes] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Dyes]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Dyes]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [43]> <hidden from users>",
 					"Comment [Dyes] <Civilopedia link [Resource/Dyes]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Dyes] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Gems] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Gems]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Gems]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [44]> <hidden from users>",
 					"Comment [Gems] <Civilopedia link [Resource/Gems]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Gems] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Gold Ore] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Gold Ore]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Gold Ore]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [45]> <hidden from users>",
 					"Comment [Gold Ore] <Civilopedia link [Resource/Gold Ore]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Gold Ore] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Silver] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Silver]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Silver]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [46]> <hidden from users>",
 					"Comment [Silver] <Civilopedia link [Resource/Silver]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Silver] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Incense] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Incense]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Incense]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [47]> <hidden from users>",
 					"Comment [Incense] <Civilopedia link [Resource/Incense]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Incense] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Ivory] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Ivory]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Ivory]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [48]> <hidden from users>",
 					"Comment [Ivory] <Civilopedia link [Resource/Ivory]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Ivory] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Silk] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Silk]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Silk]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [49]> <hidden from users>",
 					"Comment [Silk] <Civilopedia link [Resource/Silk]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Silk] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Spices] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Spices]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Spices]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [50]> <hidden from users>",
 					"Comment [Spices] <Civilopedia link [Resource/Spices]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Spices] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Wine] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Wine]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Wine]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [51]> <hidden from users>",
 					"Comment [Wine] <Civilopedia link [Resource/Wine]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Wine] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Sugar] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Sugar]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Sugar]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [52]> <hidden from users>",
 					"Comment [Sugar] <Civilopedia link [Resource/Sugar]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Sugar] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Marble] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Marble]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Marble]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [53]> <hidden from users>",
 					"Comment [Marble] <Civilopedia link [Resource/Marble]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Marble] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Whales] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Whales]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Whales]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [54]> <hidden from users>",
 					"Comment [Whales] <Civilopedia link [Resource/Whales]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Whales] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Pearls] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Pearls]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Pearls]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [55]> <hidden from users>",
 					"Comment [Pearls] <Civilopedia link [Resource/Pearls]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Pearls] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Citrus] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Citrus]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Citrus]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [56]> <hidden from users>",
 					"Comment [Citrus] <Civilopedia link [Resource/Citrus]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Citrus] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Copper] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Copper]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Copper]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [57]> <hidden from users>",
 					"Comment [Copper] <Civilopedia link [Resource/Copper]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Copper] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Crab] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Crab]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Crab]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [58]> <hidden from users>",
 					"Comment [Crab] <Civilopedia link [Resource/Crab]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Crab] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Salt] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Salt]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Salt]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [59]> <hidden from users>",
 					"Comment [Salt] <Civilopedia link [Resource/Salt]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Salt] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Truffles] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Truffles]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Truffles]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [60]> <hidden from users>",
 					"Comment [Truffles] <Civilopedia link [Resource/Truffles]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Truffles] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Cocoa] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Cocoa]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Cocoa]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [61]> <hidden from users>",
 					"Comment [Cocoa] <Civilopedia link [Resource/Cocoa]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Cocoa] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Nutmeg] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Nutmeg]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Nutmeg]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [62]> <hidden from users>",
 					"Comment [Nutmeg] <Civilopedia link [Resource/Nutmeg]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Nutmeg] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Cloves] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Cloves]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Cloves]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [63]> <hidden from users>",
 					"Comment [Cloves] <Civilopedia link [Resource/Cloves]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Cloves] Passed] [in capital] <hidden from users>"
 				]
-			},
+			}
+		]
+	},
+	{
+		"name": "World Congress: Ban Luxury: [Pepper] Passed",
+		"text": "[World Congress]\n[Ban Luxury: [Pepper]]\n\nThis Resolution has passed. It applies to every civilization until it is repealed.",
+		"presentation": "Alert",
+		"choices": [
 			{
 				"text": "Continue without [Pepper]",
 				"uniques": [
-					"Only available <when number of [World Congress Result] is equal to [64]> <hidden from users>",
 					"Comment [Pepper] <Civilopedia link [Resource/Pepper]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
 					"Gain a free [Ban Luxury: [Pepper] Passed] [in capital] <hidden from users>"
