@@ -3136,7 +3136,7 @@
 	},
 	{
 		"name": "World Congress: Standing Army Tax Repealed",
-		"text": "[World Congress]\n[Standing Army Tax] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Standing Army Tax] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3151,7 +3151,7 @@
 	},
 	{
 		"name": "World Congress: Cultural Heritage Sites Repealed",
-		"text": "[World Congress]\n[Cultural Heritage Sites] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Cultural Heritage Sites] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3166,7 +3166,7 @@
 	},
 	{
 		"name": "World Congress: Natural Heritage Sites Repealed",
-		"text": "[World Congress]\n[Natural Heritage Sites] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Natural Heritage Sites] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3181,7 +3181,7 @@
 	},
 	{
 		"name": "World Congress: Arts Funding Repealed",
-		"text": "[World Congress]\n[Arts Funding] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Arts Funding] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3197,7 +3197,7 @@
 	},
 	{
 		"name": "World Congress: Sciences Funding Repealed",
-		"text": "[World Congress]\n[Sciences Funding] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Sciences Funding] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3213,7 +3213,7 @@
 	},
 	{
 		"name": "World Congress: Historical Landmarks Repealed",
-		"text": "[World Congress]\n[Historical Landmarks] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Historical Landmarks] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3229,7 +3229,7 @@
 	},
 	{
 		"name": "World Congress: Nuclear Non-Proliferation Repealed",
-		"text": "[World Congress]\n[Nuclear Non-Proliferation] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Nuclear Non-Proliferation] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3245,7 +3245,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Freedom Repealed",
-		"text": "[World Congress]\n[World Ideology (Freedom)] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Freedom)] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3261,7 +3261,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Order Repealed",
-		"text": "[World Congress]\n[World Ideology (Order)] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Order)] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3277,7 +3277,7 @@
 	},
 	{
 		"name": "World Congress: World Ideology: Autocracy Repealed",
-		"text": "[World Congress]\n[World Ideology (Autocracy)] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[World Ideology (Autocracy)] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3293,7 +3293,7 @@
 	},
 	{
 		"name": "World Congress: Embargo City-States Repealed",
-		"text": "[World Congress]\n[Embargo City-States] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Embargo City-States] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3308,7 +3308,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Furs] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Furs]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Furs]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3323,7 +3323,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Cotton] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Cotton]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Cotton]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3338,7 +3338,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Dyes] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Dyes]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Dyes]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3353,7 +3353,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Gems] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Gems]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Gems]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3368,7 +3368,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Gold Ore] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Gold Ore]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Gold Ore]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3383,7 +3383,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Silver] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Silver]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Silver]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3398,7 +3398,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Incense] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Incense]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Incense]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3413,7 +3413,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Ivory] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Ivory]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Ivory]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3428,7 +3428,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Silk] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Silk]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Silk]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3443,7 +3443,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Spices] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Spices]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Spices]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3458,7 +3458,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Wine] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Wine]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Wine]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3473,7 +3473,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Sugar] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Sugar]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Sugar]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3488,7 +3488,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Marble] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Marble]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Marble]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3503,7 +3503,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Whales] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Whales]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Whales]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3518,7 +3518,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Pearls] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Pearls]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Pearls]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3533,7 +3533,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Citrus] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Citrus]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Citrus]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3548,7 +3548,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Copper] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Copper]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Copper]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3563,7 +3563,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Crab] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Crab]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Crab]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3578,7 +3578,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Salt] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Salt]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Salt]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3593,7 +3593,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Truffles] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Truffles]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Truffles]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3608,7 +3608,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Cocoa] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Cocoa]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Cocoa]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3623,7 +3623,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Nutmeg] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Nutmeg]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Nutmeg]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3638,7 +3638,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Cloves] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Cloves]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Cloves]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
@@ -3653,7 +3653,7 @@
 	},
 	{
 		"name": "World Congress: Ban Luxury: [Pepper] Repealed",
-		"text": "[World Congress]\n[Ban Luxury: [Pepper]] Repealed\n\nThis Resolution has been repealed. It no longer applies to any civilization.",
+		"text": "[World Congress]\n[Ban Luxury: [Pepper]] Repealed\n\nThis Resolution no longer applies to any civilization.",
 		"presentation": "Alert",
 		"choices": [
 			{
