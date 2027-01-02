@@ -1946,13 +1946,16 @@
 	},
 	{
 		"name": "World Congress: World's Fair Passed",
-		"text": "World Congress: [World's Fair]\n\nThe World Congress has passed the Resolution for the [World's Fair]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"text": "World Congress: [World's Fair]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Hosted Fair (highest contributor): [+100]% [Culture] for [20] turns, adjusted by game speed] <Civilopedia link [Tutorial/Culture and Policies]>",
+					"Comment [Groundbreaking Invention (a full share of the cost): Free Social Policy] <Civilopedia link [Tutorial/Culture and Policies]>",
+					"Comment [Exhibitor (half a share of the cost): [500] [Golden Age points], adjusted by game speed] <Civilopedia link [Tutorial/Golden Age]>",
+					"Comment [World's Fair] <Civilopedia link [Wonder/World's Fair]>",
 					"Gain a free [World's Fair Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1960,13 +1963,16 @@
 	},
 	{
 		"name": "World Congress: International Games Passed",
-		"text": "World Congress: [International Games]\n\nThe World Congress has passed the Resolution for the [International Games]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"text": "World Congress: [International Games]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Hosted Games (highest contributor): [+100]% [Tourism] for [20] turns, adjusted by game speed, and a Free Social Policy] <Civilopedia link [Resource/Tourism]>",
+					"Comment [Won Medals (a full share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
+					"Comment [Parade of Nations (half a share of the cost): [+3 Happiness]] <Civilopedia link [Tutorial/Happiness]>",
+					"Comment [International Games] <Civilopedia link [Wonder/International Games]>",
 					"Gain a free [International Games Passed] [in capital] <hidden from users>"
 				]
 			}
@@ -1974,13 +1980,16 @@
 	},
 	{
 		"name": "World Congress: International Space Station Passed",
-		"text": "World Congress: [International Space Station Project]\n\nThe World Congress has passed the Resolution for the [International Space Station Project]. Every civilization can now contribute [Production] towards it, and will be rewarded by how much it contributed.",
+		"text": "World Congress: [International Space Station Project]\n\nThis International Project has passed. Every civilization can now build it in its cities, and will be rewarded by how much [Production] it contributes.",
 		"presentation": "Alert",
 		"choices": [
 			{
 				"text": "Continue",
 				"uniques": [
-					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
+					"Comment [Mission Control (highest contributor): The International Space Station appears in the capital] <Civilopedia link [Wonder/International Space Station]>",
+					"Comment [Crew on Board (a full share of the cost): Free [Great Scientist]] <Civilopedia link [Unit/Great Scientist]>",
+					"Comment [Constructed Parts (half a share of the cost): [1500] [Science], adjusted by game speed] <Civilopedia link [Tutorial/Science]>",
+					"Comment [International Space Station Project] <Civilopedia link [Wonder/International Space Station Project]>",
 					"Gain a free [International Space Station Passed] [in capital] <hidden from users>"
 				]
 			}
