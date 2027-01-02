@@ -281,7 +281,7 @@
 		]
 	},
 	{
-		"name": "[Ideology]: Free [Autocracy] Tenet",
+		"name": "[Ideology]: Free [Autocracy] Tenet", // The comments describe each Tenet. @see Policies.json
 		"text": "[Ideology]: Free [Autocracy] Tenet",
 		"presentation": "Alert",
 		"choices": [
@@ -289,6 +289,7 @@
 				"text": "Elite Forces",
 				"uniques": [
 					"Adopt [Elite Forces]",
+					"Comment [[+25]% Strength for [Wounded] units when attacking]",
 					"Only available <before adopting [Elite Forces]> <hidden from users>",
 					"[-10]% weight to this choice for AI decisions"
 				]
@@ -297,6 +298,7 @@
 				"text": "Mobilization",
 				"uniques": [
 					"Adopt [Mobilization]",
+					"Comment [[Gold] cost of purchasing [Military] units [-33]%]",
 					"Only available <before adopting [Mobilization]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -305,6 +307,7 @@
 				"text": "United Front",
 				"uniques": [
 					"Adopt [United Front]",
+					"Comment [Militaristic City-States grant units [2] times as fast when you are at war with a common nation]",
 					"Only available <before adopting [United Front]> <hidden from users>",
 					"[-10]% weight to this choice for AI decisions",
 					"[-90]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [3]>"
@@ -314,6 +317,7 @@
 				"text": "Futurism",
 				"uniques": [
 					"Adopt [Futurism]",
+					"Comment [[250] [Tourism] for every [Great Writer], [Great Artist] and [Great Musician] you gain]",
 					"Only available <before adopting [Futurism]> <hidden from users>",
 					"[-100]% weight to this choice for AI decisions <when [Cultural] Victory is disabled>",
 					"[+10]% weight to this choice for AI decisions"
@@ -323,6 +327,7 @@
 				"text": "Industrial Espionage",
 				"uniques": [
 					"Adopt [Industrial Espionage]",
+					"Comment [[+50]% spy effectiveness [in enemy cities]]",
 					"Only available <before adopting [Industrial Espionage]> <hidden from users>",
 					"[-100]% weight to this choice for AI decisions <when espionage is disabled>"
 				]
@@ -331,6 +336,7 @@
 				"text": "Fortified Borders",
 				"uniques": [
 					"Adopt [Fortified Borders]",
+					"Comment [[+1 Happiness] from every [Castle], [Arsenal] and [Military Base]]",
 					"Only available <before adopting [Fortified Borders]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -339,6 +345,7 @@
 				"text": "Universal Healthcare (Autocracy)",
 				"uniques": [
 					"Adopt [Universal Healthcare (Autocracy)]",
+					"Comment [[+1 Happiness] from all [National Wonder] buildings]",
 					"Only available <before adopting [Universal Healthcare (Autocracy)]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -354,6 +361,7 @@
 				"text": "Hero of the People",
 				"uniques": [
 					"Adopt [Hero of the People]",
+					"Comment [[+25]% Great Person generation [in your cities]]",
 					"Only available <before adopting [Hero of the People]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -362,6 +370,8 @@
 				"text": "Socialist Realism",
 				"uniques": [
 					"Adopt [Socialist Realism]",
+					"Comment [[+100]% Production when constructing [Monument] buildings [in your cities]]",
+					"Comment [[+2 Happiness] from all [Monument] buildings]",
 					"Only available <before adopting [Socialist Realism]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -370,6 +380,7 @@
 				"text": "Skyscrapers",
 				"uniques": [
 					"Adopt [Skyscrapers]",
+					"Comment [[Gold] cost of purchasing [All] buildings [-33]%]",
 					"Only available <before adopting [Skyscrapers]> <hidden from users>"
 				]
 			},
@@ -377,6 +388,7 @@
 				"text": "Patriotic War",
 				"uniques": [
 					"Adopt [Patriotic War]",
+					"Comment [[+15]% Strength when attacking in [Friendly Land]]",
 					"[+10]% weight to this choice for AI decisions",
 					"Only available <before adopting [Patriotic War]> <hidden from users>"
 				]
@@ -385,6 +397,7 @@
 				"text": "Double Agents",
 				"uniques": [
 					"Adopt [Double Agents]",
+					"Comment [[+100]% counterintelligence effectiveness [in all cities]]",
 					"Only available <before adopting [Double Agents]> <hidden from users>",
 					"[-20]% weight to this choice for AI decisions",
 					"[-80]% weight to this choice for AI decisions <when espionage is disabled>"
@@ -394,6 +407,7 @@
 				"text": "Young Pioneers",
 				"uniques": [
 					"Adopt [Young Pioneers]",
+					"Comment [[+1 Happiness] from every [Workshop], [Factory], [Solar Plant], [Nuclear Plant] and [Hydro Plant]]",
 					"Only available <before adopting [Young Pioneers]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -402,6 +416,7 @@
 				"text": "Universal Healthcare (Order)",
 				"uniques": [
 					"Adopt [Universal Healthcare (Order)]",
+					"Comment [[+1 Happiness] from all [National Wonder] buildings]",
 					"Only available <before adopting [Universal Healthcare (Order)]> <hidden from users>"
 				]
 			}
@@ -416,6 +431,7 @@
 				"text": "Avant Garde",
 				"uniques": [
 					"Adopt [Avant Garde]",
+					"Comment [[+25]% Great Person generation [in your cities]]",
 					"Only available <before adopting [Avant Garde]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -424,6 +440,7 @@
 				"text": "Creative Expression",
 				"uniques": [
 					"Adopt [Creative Expression]",
+					"Comment [[+1 Culture] from all [Great Work] buildings]",
 					"Only available <before adopting [Creative Expression]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -432,6 +449,7 @@
 				"text": "Civil Society",
 				"uniques": [
 					"Adopt [Civil Society]",
+					"Comment [[-50]% Food consumption by [Specialists] [in your cities]]",
 					"Only available <before adopting [Civil Society]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -440,6 +458,7 @@
 				"text": "Covert Action",
 				"uniques": [
 					"Adopt [Covert Action]",
+					"Comment [[+100]% spy effectiveness [in City-State cities]]",
 					"Only available <before adopting [Covert Action]> <hidden from users>",
 					"[-20]% weight to this choice for AI decisions",
 					"[-40]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>",
@@ -450,6 +469,7 @@
 				"text": "Capitalism",
 				"uniques": [
 					"Adopt [Capitalism]",
+					"Comment [[+1 Happiness] from every [Mint], [Bank] and [Stock Exchange]]",
 					"Only available <before adopting [Capitalism]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
@@ -458,6 +478,7 @@
 				"text": "Economic Union",
 				"uniques": [
 					"Adopt [Economic Union]",
+					"Comment [[+1 Gold] from each Trade Route]",
 					"Only available <before adopting [Economic Union]> <hidden from users>",
 					"[-10]% weight to this choice for AI decisions"
 				]
@@ -466,6 +487,7 @@
 				"text": "Universal Healthcare (Freedom)",
 				"uniques": [
 					"Adopt [Universal Healthcare (Freedom)]",
+					"Comment [[+1 Happiness] from all [National Wonder] buildings]",
 					"Only available <before adopting [Universal Healthcare (Freedom)]> <hidden from users>",
 					"[+10]% weight to this choice for AI decisions"
 				]
