@@ -2608,7 +2608,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Standing Army Tax]",
 				"uniques": [
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -2623,7 +2623,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Cultural Heritage Sites]",
 				"uniques": [
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -2638,7 +2638,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Natural Heritage Sites]",
 				"uniques": [
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -2653,7 +2653,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Arts Funding]",
 				"uniques": [
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -2669,7 +2669,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Sciences Funding]",
 				"uniques": [
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -2685,7 +2685,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Historical Landmarks]",
 				"uniques": [
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
@@ -2701,7 +2701,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Nuclear Non-Proliferation]",
 				"uniques": [
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
@@ -2717,7 +2717,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [World Ideology (Freedom)]",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
@@ -2733,7 +2733,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [World Ideology (Order)]",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Order] <Civilopedia link [Policy/Order]>",
@@ -2749,7 +2749,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [World Ideology (Autocracy)]",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
@@ -2765,7 +2765,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Embargo City-States]",
 				"uniques": [
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3004,7 +3004,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Standing Army Tax]",
 				"uniques": [
 					"Comment [[+25]% unit maintenance costs] <Civilopedia link [Tutorial/Gold]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3019,7 +3019,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Cultural Heritage Sites]",
 				"uniques": [
 					"Comment [[+3 Culture] from every [World Wonder]] <Civilopedia link [Tutorial/Culture and Policies]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3034,7 +3034,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Natural Heritage Sites]",
 				"uniques": [
 					"Comment [[+5 Culture] from every [Natural Wonder]] <Civilopedia link [Tutorial/Natural Wonders]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3049,7 +3049,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Arts Funding]",
 				"uniques": [
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -3065,7 +3065,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Sciences Funding]",
 				"uniques": [
 					"Comment [[Great Scientist], [Great Engineer] and [Great Merchant] are earned [33]% faster] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[Great Writer], [Great Artist] and [Great Musician] are earned [33]% slower] <Civilopedia link [Tutorial/Great People]>",
@@ -3081,7 +3081,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Historical Landmarks]",
 				"uniques": [
 					"Comment [[+2 Culture] from every [Great Improvement]] <Civilopedia link [Tutorial/Great People]>",
 					"Comment [[+4 Culture] from every [Landmark]] <Civilopedia link [Improvement/Landmark]>",
@@ -3097,7 +3097,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Nuclear Non-Proliferation]",
 				"uniques": [
 					"Comment [Cannot build [Atomic Bomb] units] <Civilopedia link [Unit/Atomic Bomb]>",
 					"Comment [Cannot build [Nuclear Missile] units] <Civilopedia link [Unit/Nuclear Missile]>",
@@ -3113,7 +3113,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [World Ideology (Freedom)]",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Freedom]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Freedom] <Civilopedia link [Policy/Freedom]>",
@@ -3129,7 +3129,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [World Ideology (Order)]",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Order]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Order] <Civilopedia link [Policy/Order]>",
@@ -3145,7 +3145,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [World Ideology (Autocracy)]",
 				"uniques": [
 					"Comment [Provides [2] [Delegates] to every civilization with [Autocracy]] <Civilopedia link [Resource/Delegates]>",
 					"Comment [Autocracy] <Civilopedia link [Policy/Autocracy]>",
@@ -3161,7 +3161,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue without [Embargo City-States]",
 				"uniques": [
 					"Comment [[Caravan] and [Cargo Ship] units cannot be built or trade with City-States] <Civilopedia link [Unit/Caravan]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3176,7 +3176,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Furs]",
 				"uniques": [
 					"Comment [Furs] <Civilopedia link [Resource/Furs]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3191,7 +3191,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Cotton]",
 				"uniques": [
 					"Comment [Cotton] <Civilopedia link [Resource/Cotton]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3206,7 +3206,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Dyes]",
 				"uniques": [
 					"Comment [Dyes] <Civilopedia link [Resource/Dyes]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3221,7 +3221,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Gems]",
 				"uniques": [
 					"Comment [Gems] <Civilopedia link [Resource/Gems]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3236,7 +3236,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Gold Ore]",
 				"uniques": [
 					"Comment [Gold Ore] <Civilopedia link [Resource/Gold Ore]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3251,7 +3251,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Silver]",
 				"uniques": [
 					"Comment [Silver] <Civilopedia link [Resource/Silver]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3266,7 +3266,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Incense]",
 				"uniques": [
 					"Comment [Incense] <Civilopedia link [Resource/Incense]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3281,7 +3281,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Ivory]",
 				"uniques": [
 					"Comment [Ivory] <Civilopedia link [Resource/Ivory]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3296,7 +3296,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Silk]",
 				"uniques": [
 					"Comment [Silk] <Civilopedia link [Resource/Silk]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3311,7 +3311,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Spices]",
 				"uniques": [
 					"Comment [Spices] <Civilopedia link [Resource/Spices]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3326,7 +3326,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Wine]",
 				"uniques": [
 					"Comment [Wine] <Civilopedia link [Resource/Wine]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3341,7 +3341,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Sugar]",
 				"uniques": [
 					"Comment [Sugar] <Civilopedia link [Resource/Sugar]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3356,7 +3356,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Marble]",
 				"uniques": [
 					"Comment [Marble] <Civilopedia link [Resource/Marble]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3371,7 +3371,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Whales]",
 				"uniques": [
 					"Comment [Whales] <Civilopedia link [Resource/Whales]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3386,7 +3386,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Pearls]",
 				"uniques": [
 					"Comment [Pearls] <Civilopedia link [Resource/Pearls]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3401,7 +3401,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Citrus]",
 				"uniques": [
 					"Comment [Citrus] <Civilopedia link [Resource/Citrus]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3416,7 +3416,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Copper]",
 				"uniques": [
 					"Comment [Copper] <Civilopedia link [Resource/Copper]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3431,7 +3431,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Crab]",
 				"uniques": [
 					"Comment [Crab] <Civilopedia link [Resource/Crab]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3446,7 +3446,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Salt]",
 				"uniques": [
 					"Comment [Salt] <Civilopedia link [Resource/Salt]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3461,7 +3461,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Truffles]",
 				"uniques": [
 					"Comment [Truffles] <Civilopedia link [Resource/Truffles]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3476,7 +3476,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Cocoa]",
 				"uniques": [
 					"Comment [Cocoa] <Civilopedia link [Resource/Cocoa]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3491,7 +3491,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Nutmeg]",
 				"uniques": [
 					"Comment [Nutmeg] <Civilopedia link [Resource/Nutmeg]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3506,7 +3506,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Cloves]",
 				"uniques": [
 					"Comment [Cloves] <Civilopedia link [Resource/Cloves]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
@@ -3521,7 +3521,7 @@
 		"presentation": "Alert",
 		"choices": [
 			{
-				"text": "Continue",
+				"text": "Continue with [Pepper]",
 				"uniques": [
 					"Comment [Pepper] <Civilopedia link [Resource/Pepper]>",
 					"Comment [World Congress] <Civilopedia link [Wonder/World Congress]>",
